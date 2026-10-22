@@ -1,0 +1,2454 @@
+{
+  "Biology": [
+    {
+      "id": "Q_SS3_BIO_001",
+      "question_text": "Which of the following describes a courtship display performed by male animals to attract a mate?",
+      "correct_option": "D",
+      "correct_text": "Displaying colourful plumage or distinctive mating calls",
+      "target_dist_key": "B",
+      "target_dist_text": "Abandoning established feeding territories permanently",
+      "all_options": {
+        "A": "Ceasing all physiological hormonal secretion",
+        "B": "Abandoning established feeding territories permanently",
+        "C": "Entering a prolonged state of winter hibernation",
+        "D": "Displaying colourful plumage or distinctive mating calls"
+      }
+    },
+    {
+      "id": "Q_SS3_BIO_004",
+      "question_text": "Territorial behaviour among male lizards and antelopes during breeding serves primarily to:",
+      "correct_option": "B",
+      "correct_text": "Ensure exclusive access to mates and vital nesting resources",
+      "target_dist_key": "A",
+      "target_dist_text": "Facilitate cross-species hybridisation in wild habitats",
+      "all_options": {
+        "A": "Facilitate cross-species hybridisation in wild habitats",
+        "B": "Ensure exclusive access to mates and vital nesting resources",
+        "C": "Eliminate the need for internal gamete transfer",
+        "D": "Stimulate rapid somatic cell division through mitosis"
+      }
+    },
+    {
+      "id": "Q_SS3_BIO_007",
+      "question_text": "Gregor Mendel's Law of Segregation states that during gamete formation:",
+      "correct_option": "C",
+      "correct_text": "Allele pairs separate so that each gamete carries only one allele",
+      "target_dist_key": "D",
+      "target_dist_text": "Genes located on the same chromosome always assort together",
+      "all_options": {
+        "A": "Dominant genes convert recessive genes into dominant forms",
+        "B": "Non-homologous chromosomes fuse permanently together",
+        "C": "Allele pairs separate so that each gamete carries only one allele",
+        "D": "Genes located on the same chromosome always assort together"
+      }
+    },
+    {
+      "id": "Q_SS3_BIO_013",
+      "question_text": "Which of the following is an example of discontinuous variation in humans?",
+      "correct_option": "B",
+      "correct_text": "ABO blood group system",
+      "target_dist_key": "C",
+      "target_dist_text": "Skin pigmentation",
+      "all_options": {
+        "A": "Adult body height",
+        "B": "ABO blood group system",
+        "C": "Skin pigmentation",
+        "D": "Body weight"
+      }
+    }
+  ],
+  "Chemistry": [
+    {
+      "id": "Q_SS3_CHM_003",
+      "question_text": "The alkaline hydrolysis of fats and vegetable oils with sodium hydroxide solution produces soap and:",
+      "correct_option": "D",
+      "correct_text": "Glycerol (propane-1,2,3-triol)",
+      "target_dist_key": "B",
+      "target_dist_text": "Ethanol (ethyl alcohol)",
+      "all_options": {
+        "A": "Ethanoic acid",
+        "B": "Ethanol (ethyl alcohol)",
+        "C": "Glucose monosaccharide",
+        "D": "Glycerol (propane-1,2,3-triol)"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_006",
+      "question_text": "Which agency in Nigeria is legally responsible for regulating and controlling the manufacture, importation, and sale of drugs and food products?",
+      "correct_option": "B",
+      "correct_text": "NAFDAC",
+      "target_dist_key": "D",
+      "target_dist_text": "NEMA",
+      "all_options": {
+        "A": "EFCC",
+        "B": "NAFDAC",
+        "C": "FRSC",
+        "D": "NEMA"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_007",
+      "question_text": "Paracetamol and acetylsalicylic acid (aspirin) are classified pharmacologically as:",
+      "correct_option": "A",
+      "correct_text": "Analgesics and antipyretics",
+      "target_dist_key": "C",
+      "target_dist_text": "Broad-spectrum antibiotics",
+      "all_options": {
+        "A": "Analgesics and antipyretics",
+        "B": "Narcotic hallucinogens",
+        "C": "Broad-spectrum antibiotics",
+        "D": "General anaesthetics"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_008",
+      "question_text": "Repeated non-medical misuse of central nervous system depressants or stimulants leading to physiological tolerance and withdrawal symptoms is known as:",
+      "correct_option": "B",
+      "correct_text": "Drug addiction (dependence)",
+      "target_dist_key": "D",
+      "target_dist_text": "Biological magnification",
+      "all_options": {
+        "A": "Chemotherapy",
+        "B": "Drug addiction (dependence)",
+        "C": "Immune tolerance",
+        "D": "Biological magnification"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_010",
+      "question_text": "Synthetic detergents are generally preferred over ordinary soaps for washing in hard water because they:",
+      "correct_option": "D",
+      "correct_text": "Do not form insoluble scum with calcium and magnesium ions",
+      "target_dist_key": "C",
+      "target_dist_text": "Release toxic chlorine gas during the washing process",
+      "all_options": {
+        "A": "Acidify the wash water to dissolve grease instantly",
+        "B": "Are completely insoluble in cold domestic water",
+        "C": "Release toxic chlorine gas during the washing process",
+        "D": "Do not form insoluble scum with calcium and magnesium ions"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_011",
+      "question_text": "In the dyeing of textile fabrics, a mordant is a chemical compound used to:",
+      "correct_option": "D",
+      "correct_text": "Fix the dye chemically to the fibres so it resists washing",
+      "target_dist_key": "C",
+      "target_dist_text": "Neutralise volatile solvents present in synthetic yarn",
+      "all_options": {
+        "A": "Prevent polymerisation of cellulosic monomers",
+        "B": "Bleach the natural colour of cotton before spinning",
+        "C": "Neutralise volatile solvents present in synthetic yarn",
+        "D": "Fix the dye chemically to the fibres so it resists washing"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_012",
+      "question_text": "Which chemical compound is the primary active ingredient in ordinary household chlorine bleach?",
+      "correct_option": "C",
+      "correct_text": "Sodium hypochlorite (NaOCl)",
+      "target_dist_key": "B",
+      "target_dist_text": "Sodium carbonate (Na2CO3)",
+      "all_options": {
+        "A": "Ammonium nitrate (NH4NO3)",
+        "B": "Sodium carbonate (Na2CO3)",
+        "C": "Sodium hypochlorite (NaOCl)",
+        "D": "Calcium sulfate (CaSO4)"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_014",
+      "question_text": "The thinning of the stratospheric ozone layer is predominantly caused by atmospheric emissions of:",
+      "correct_option": "D",
+      "correct_text": "Chlorofluorocarbons (CFCs)",
+      "target_dist_key": "A",
+      "target_dist_text": "Water vapour",
+      "all_options": {
+        "A": "Water vapour",
+        "B": "Helium gas",
+        "C": "Argon gas",
+        "D": "Chlorofluorocarbons (CFCs)"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_015",
+      "question_text": "Acid rain with pH below 5.6 is primarily caused by atmospheric dissolution of which pairs of industrial gases?",
+      "correct_option": "A",
+      "correct_text": "Sulfur dioxide (SO2) and nitrogen oxides (NOx)",
+      "target_dist_key": "C",
+      "target_dist_text": "Oxygen (O2) and carbon monoxide (CO)",
+      "all_options": {
+        "A": "Sulfur dioxide (SO2) and nitrogen oxides (NOx)",
+        "B": "Methane (CH4) and hydrogen gas (H2)",
+        "C": "Oxygen (O2) and carbon monoxide (CO)",
+        "D": "Ammonia (NH3) and neon (Ne)"
+      }
+    },
+    {
+      "id": "Q_SS3_CHM_019",
+      "question_text": "Which valuable co-products are obtained from the industrial electrolysis of concentrated sodium chloride solution (brine) in a diaphragm cell?",
+      "correct_option": "B",
+      "correct_text": "Chlorine gas (Cl2) and sodium hydroxide (NaOH)",
+      "target_dist_key": "D",
+      "target_dist_text": "Sulfur dioxide and calcium chloride",
+      "all_options": {
+        "A": "Oxygen gas and metallic sodium",
+        "B": "Chlorine gas (Cl2) and sodium hydroxide (NaOH)",
+        "C": "Hydrochloric acid and nitrogen gas",
+        "D": "Sulfur dioxide and calcium chloride"
+      }
+    }
+  ],
+  "Physics": [
+    {
+      "id": "Q_SS3_PHY_001",
+      "question_text": "The law of conservation of energy states that:",
+      "correct_option": "C",
+      "correct_text": "Energy cannot be created or destroyed, but can only be converted from one form to another",
+      "target_dist_key": "A",
+      "target_dist_text": "Thermal energy can be created out of nothing provided temperatures exceed absolute zero",
+      "all_options": {
+        "A": "Thermal energy can be created out of nothing provided temperatures exceed absolute zero",
+        "B": "Mechanical energy in any closed system always increases spontaneously with time",
+        "C": "Energy cannot be created or destroyed, but can only be converted from one form to another",
+        "D": "Total energy in an isolated system fluctuates directly with atmospheric pressure"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_002",
+      "question_text": "In an electric generator, the primary energy conversion taking place is from:",
+      "correct_option": "B",
+      "correct_text": "Mechanical energy to electrical energy",
+      "target_dist_key": "D",
+      "target_dist_text": "Solar energy to electrostatic energy",
+      "all_options": {
+        "A": "Electrical energy to chemical energy",
+        "B": "Mechanical energy to electrical energy",
+        "C": "Thermal energy to nuclear energy",
+        "D": "Solar energy to electrostatic energy"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_003",
+      "question_text": "A photovoltaic solar panel converts solar radiant energy directly into electrical energy through the:",
+      "correct_option": "C",
+      "correct_text": "Photoelectric effect in semiconductor materials",
+      "target_dist_key": "A",
+      "target_dist_text": "Thermal expansion of mercury capillary tubes",
+      "all_options": {
+        "A": "Thermal expansion of mercury capillary tubes",
+        "B": "Combustion of silicon hydride vapours",
+        "C": "Photoelectric effect in semiconductor materials",
+        "D": "Nuclear fission of quartz crystals"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_004",
+      "question_text": "An electric iron rated at 1000 W converts electrical energy into heat. How much energy is dissipated as heat in 5 minutes?",
+      "correct_option": "C",
+      "correct_text": "300,000 J (300 kJ)",
+      "target_dist_key": "D",
+      "target_dist_text": "12,000 J",
+      "all_options": {
+        "A": "50,000 J",
+        "B": "5,000 J",
+        "C": "300,000 J (300 kJ)",
+        "D": "12,000 J"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_005",
+      "question_text": "Why is electrical power transmitted across long distances at very high voltages over the national grid?",
+      "correct_option": "C",
+      "correct_text": "To reduce current and minimize I2R power losses in transmission cables",
+      "target_dist_key": "B",
+      "target_dist_text": "To accelerate the velocity of light along aluminum conductors",
+      "all_options": {
+        "A": "To enable electricity to flow through wooden support poles",
+        "B": "To accelerate the velocity of light along aluminum conductors",
+        "C": "To reduce current and minimize I2R power losses in transmission cables",
+        "D": "To eliminate the need for earth wires at local sub-stations"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_008",
+      "question_text": "The iron core of a power transmission transformer is laminated in thin sheets rather than being solid in order to:",
+      "correct_option": "B",
+      "correct_text": "Minimize energy losses caused by induced eddy currents",
+      "target_dist_key": "C",
+      "target_dist_text": "Prevent copper corrosion from atmospheric moisture",
+      "all_options": {
+        "A": "Increase magnetic resistance to the primary flux",
+        "B": "Minimize energy losses caused by induced eddy currents",
+        "C": "Prevent copper corrosion from atmospheric moisture",
+        "D": "Reduce the total weight of copper windings"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_009",
+      "question_text": "The velocity ratio (V.R.) of a simple machine is defined as the ratio of the:",
+      "correct_option": "B",
+      "correct_text": "Distance moved by effort to distance moved by load",
+      "target_dist_key": "D",
+      "target_dist_text": "Frictional resistance to mechanical advantage",
+      "all_options": {
+        "A": "Load overcome to effort applied",
+        "B": "Distance moved by effort to distance moved by load",
+        "C": "Useful work output to total work input",
+        "D": "Frictional resistance to mechanical advantage"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_010",
+      "question_text": "Why can the efficiency of a practical real-world machine never reach 100%?",
+      "correct_option": "D",
+      "correct_text": "Some work input is always lost in overcoming friction and moving parts",
+      "target_dist_key": "C",
+      "target_dist_text": "Atmospheric air pressure prevents full mechanical advantage",
+      "all_options": {
+        "A": "Effort applied always moves faster than the speed of sound",
+        "B": "The velocity ratio of real machines always approaches zero",
+        "C": "Atmospheric air pressure prevents full mechanical advantage",
+        "D": "Some work input is always lost in overcoming friction and moving parts"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_013",
+      "question_text": "Applying lubricating oil or grease to machine bearings is done primarily to:",
+      "correct_option": "A",
+      "correct_text": "Reduce friction and minimize wear of contacting surfaces",
+      "target_dist_key": "B",
+      "target_dist_text": "Increase thermal conductivity across insulating gaskets",
+      "all_options": {
+        "A": "Reduce friction and minimize wear of contacting surfaces",
+        "B": "Increase thermal conductivity across insulating gaskets",
+        "C": "Multiply the mechanical velocity ratio indefinitely",
+        "D": "Prevent electrical current from charging the chassis"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_016",
+      "question_text": "Why must machine operators promptly replace worn rubber seals and gaskets in hydraulic systems?",
+      "correct_option": "C",
+      "correct_text": "To prevent leakage of hydraulic fluid and maintain system operating pressure",
+      "target_dist_key": "A",
+      "target_dist_text": "To eliminate the need for an effort piston in the system",
+      "all_options": {
+        "A": "To eliminate the need for an effort piston in the system",
+        "B": "To increase the boiling point of the hydraulic fluid",
+        "C": "To prevent leakage of hydraulic fluid and maintain system operating pressure",
+        "D": "To stop metallic parts from conducting electric charges"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_018",
+      "question_text": "The sequence of energy transformations that occurs in a hydroelectric power plant is:",
+      "correct_option": "A",
+      "correct_text": "Potential energy -> Kinetic energy -> Mechanical energy -> Electrical energy",
+      "target_dist_key": "B",
+      "target_dist_text": "Chemical energy -> Nuclear energy -> Thermal energy -> Electrical energy",
+      "all_options": {
+        "A": "Potential energy -> Kinetic energy -> Mechanical energy -> Electrical energy",
+        "B": "Chemical energy -> Nuclear energy -> Thermal energy -> Electrical energy",
+        "C": "Electrical energy -> Magnetic energy -> Potential energy -> Heat",
+        "D": "Solar energy -> Chemical energy -> Radiant energy -> Kinetic energy"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_019",
+      "question_text": "Why are hydroelectric dam walls built considerably thicker at the bottom than at the top?",
+      "correct_option": "D",
+      "correct_text": "Liquid pressure increases directly with increasing water depth (P = h * rho * g)",
+      "target_dist_key": "A",
+      "target_dist_text": "Water temperature at the dam bed is high enough to melt thin concrete",
+      "all_options": {
+        "A": "Water temperature at the dam bed is high enough to melt thin concrete",
+        "B": "Water density decreases sharply near the bottom of a reservoir",
+        "C": "To provide convenient space for road transport on top of the dam",
+        "D": "Liquid pressure increases directly with increasing water depth (P = h * rho * g)"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_020",
+      "question_text": "An environmental disadvantage associated with the construction of large hydroelectric dams is the:",
+      "correct_option": "A",
+      "correct_text": "Inundation of upstream ecosystems and displacement of local settlements",
+      "target_dist_key": "D",
+      "target_dist_text": "Permanent reduction in the gravitational field strength of the region",
+      "all_options": {
+        "A": "Inundation of upstream ecosystems and displacement of local settlements",
+        "B": "Continuous emission of greenhouse sulfur dioxide into the atmosphere",
+        "C": "Depletion of radioactive uranium reserves in the earth's crust",
+        "D": "Permanent reduction in the gravitational field strength of the region"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_021",
+      "question_text": "Rocket propulsion in space operates on the fundamental physical principle of:",
+      "correct_option": "B",
+      "correct_text": "Newton's third law of motion (action and reaction)",
+      "target_dist_key": "D",
+      "target_dist_text": "Boyle's law of isothermal gas compression",
+      "all_options": {
+        "A": "Archimedes' principle of buoyancy",
+        "B": "Newton's third law of motion (action and reaction)",
+        "C": "Ohm's law of electrical conduction",
+        "D": "Boyle's law of isothermal gas compression"
+      }
+    },
+    {
+      "id": "Q_SS3_PHY_022",
+      "question_text": "A geostationary satellite appears stationary relative to an observer on the Earth's equator because its orbital period is:",
+      "correct_option": "A",
+      "correct_text": "Exactly 24 hours, matching the Earth's rotational period",
+      "target_dist_key": "B",
+      "target_dist_text": "12 hours exactly",
+      "all_options": {
+        "A": "Exactly 24 hours, matching the Earth's rotational period",
+        "B": "12 hours exactly",
+        "C": "365 days",
+        "D": "90 minutes"
+      }
+    }
+  ],
+  "Agricultural Science": [
+    {
+      "id": "Q_SS3_AGR_002",
+      "question_text": "The primary objective of crop improvement programs in Nigeria is to:",
+      "correct_option": "D",
+      "correct_text": "Develop high-yielding, pest-resistant, and early-maturing crop varieties",
+      "target_dist_key": "C",
+      "target_dist_text": "Ensure that plants do not produce floral reproductive organs",
+      "all_options": {
+        "A": "Convert all domestic crops into biennial woody trees",
+        "B": "Eliminate the need for water during seed germination",
+        "C": "Ensure that plants do not produce floral reproductive organs",
+        "D": "Develop high-yielding, pest-resistant, and early-maturing crop varieties"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_004",
+      "question_text": "Why must introduced exotic crop plants undergo strict quarantine inspection at points of entry into Nigeria?",
+      "correct_option": "B",
+      "correct_text": "To prevent the introduction of foreign pests, diseases, and noxious weeds",
+      "target_dist_key": "A",
+      "target_dist_text": "To ensure that all introduced seeds lose their germination viability",
+      "all_options": {
+        "A": "To ensure that all introduced seeds lose their germination viability",
+        "B": "To prevent the introduction of foreign pests, diseases, and noxious weeds",
+        "C": "To extract mineral nutrients from plant leaves for analysis",
+        "D": "To verify that the plants do not absorb atmospheric nitrogen"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_006",
+      "question_text": "The technique of collecting semen from a proven superior male animal and depositing it into the female reproductive tract without natural mating is called:",
+      "correct_option": "D",
+      "correct_text": "Artificial insemination",
+      "target_dist_key": "A",
+      "target_dist_text": "Embryonic cleavage",
+      "all_options": {
+        "A": "Embryonic cleavage",
+        "B": "Castration",
+        "C": "Candling",
+        "D": "Artificial insemination"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_007",
+      "question_text": "Crossing an imported temperate dairy bull (e.g., Holstein-Friesian) with a local zebu cow (e.g., White Fulani) aims primarily to:",
+      "correct_option": "A",
+      "correct_text": "Combine high milk yield with local heat and tick resistance (heterosis)",
+      "target_dist_key": "C",
+      "target_dist_text": "Eliminate the need for vaccination and balanced concentrate feeding",
+      "all_options": {
+        "A": "Combine high milk yield with local heat and tick resistance (heterosis)",
+        "B": "Produce hornless cattle unable to defend against farm predators",
+        "C": "Eliminate the need for vaccination and balanced concentrate feeding",
+        "D": "Shorten the cow's gestation period from 9 months to 3 weeks"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_008",
+      "question_text": "A major operational limitation of artificial insemination in livestock farming in rural areas is:",
+      "correct_option": "C",
+      "correct_text": "Requirement for specialized veterinary skills and liquid nitrogen cold storage",
+      "target_dist_key": "A",
+      "target_dist_text": "Immediate death of all semen upon contact with sterile glass tubes",
+      "all_options": {
+        "A": "Immediate death of all semen upon contact with sterile glass tubes",
+        "B": "Inability of female animals to produce viable ova",
+        "C": "Requirement for specialized veterinary skills and liquid nitrogen cold storage",
+        "D": "Permanent infertility induced in all treated cows"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_011",
+      "question_text": "Anthrax is a deadly zoonotic disease of cattle caused by Bacillus anthracis. A crucial diagnostic sign in a carcass is:",
+      "correct_option": "B",
+      "correct_text": "Discharge of dark, uncoagulated tar-like blood from natural body orifices",
+      "target_dist_key": "A",
+      "target_dist_text": "Complete absence of body stiffness (rigor mortis) after several days",
+      "all_options": {
+        "A": "Complete absence of body stiffness (rigor mortis) after several days",
+        "B": "Discharge of dark, uncoagulated tar-like blood from natural body orifices",
+        "C": "Rapid sprouting of fungal mycelia on the outer horns",
+        "D": "Excessive lactation in non-pregnant female animals"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_012",
+      "question_text": "Why must livestock farmers practice rotational grazing to control endoparasites like stomach worms and liver flukes?",
+      "correct_option": "B",
+      "correct_text": "It breaks the life cycle of parasites by starving infective larvae on rested pastures",
+      "target_dist_key": "A",
+      "target_dist_text": "It enables forage grasses to synthesize synthetic anthelmintic chemicals",
+      "all_options": {
+        "A": "It enables forage grasses to synthesize synthetic anthelmintic chemicals",
+        "B": "It breaks the life cycle of parasites by starving infective larvae on rested pastures",
+        "C": "It permanently raises soil salinity to sterilize grazing fields",
+        "D": "It eliminates the need for ruminants to chew cud"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_014",
+      "question_text": "Which freshwater fish species is most widely cultured in fish ponds across Nigeria due to its rapid growth and hardy nature?",
+      "correct_option": "A",
+      "correct_text": "African catfish (Clarias gariepinus)",
+      "target_dist_key": "D",
+      "target_dist_text": "Pacific salmon",
+      "all_options": {
+        "A": "African catfish (Clarias gariepinus)",
+        "B": "Atlantic cod",
+        "C": "Rainbow trout",
+        "D": "Pacific salmon"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_015",
+      "question_text": "Applying agricultural lime (calcium carbonate) to the bottom of an excavated earthen fish pond before filling it with water helps to:",
+      "correct_option": "A",
+      "correct_text": "Neutralise soil acidity, improve water alkalinity, and destroy pond parasites",
+      "target_dist_key": "D",
+      "target_dist_text": "Prevent sunlight from penetrating into the water column",
+      "all_options": {
+        "A": "Neutralise soil acidity, improve water alkalinity, and destroy pond parasites",
+        "B": "Acidify the water to prevent plankton reproduction",
+        "C": "Attract predatory wild water birds to the pond margins",
+        "D": "Prevent sunlight from penetrating into the water column"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_016",
+      "question_text": "Why must fish farmers routinely monitor the dissolved oxygen (DO) concentration in commercial fish ponds?",
+      "correct_option": "D",
+      "correct_text": "Low dissolved oxygen causes suffocation, reduced feeding, and fish mortality",
+      "target_dist_key": "C",
+      "target_dist_text": "High dissolved oxygen causes fish bones to dissolve completely",
+      "all_options": {
+        "A": "Oxygen promotes the rapid accumulation of un-ionized ammonia",
+        "B": "Fish cannot digest dietary protein in the presence of oxygen",
+        "C": "High dissolved oxygen causes fish bones to dissolve completely",
+        "D": "Low dissolved oxygen causes suffocation, reduced feeding, and fish mortality"
+      }
+    },
+    {
+      "id": "Q_SS3_AGR_018",
+      "question_text": "In a honeybee colony, the sole function of the fertile queen bee is to:",
+      "correct_option": "D",
+      "correct_text": "Lay eggs to sustain and expand the colony population",
+      "target_dist_key": "C",
+      "target_dist_text": "Build wax combs and guard the hive entrance",
+      "all_options": {
+        "A": "Aerate the hive by rapid wing fanning",
+        "B": "Forage for flower nectar and tree pollen",
+        "C": "Build wax combs and guard the hive entrance",
+        "D": "Lay eggs to sustain and expand the colony population"
+      }
+    }
+  ],
+  "English Language": [
+    {
+      "id": "Q_SS3_ENG_001",
+      "question_text": "The traditional ceremony at which a newly selected community monarch is formally invested with royal authority is called an:",
+      "correct_option": "D",
+      "correct_text": "Coronation (or installation)",
+      "target_dist_key": "A",
+      "target_dist_text": "Excommunication",
+      "all_options": {
+        "A": "Excommunication",
+        "B": "Inquest",
+        "C": "Adjournment",
+        "D": "Coronation (or installation)"
+      }
+    },
+    {
+      "id": "Q_SS3_ENG_008",
+      "question_text": "In listing items in a sentence (e.g., 'She bought oranges, mangoes, pineapples, and bananas'), what intonation pattern is used?",
+      "correct_option": "A",
+      "correct_text": "Rising tune on non-final items and a falling tune on the final item",
+      "target_dist_key": "C",
+      "target_dist_text": "Rising tune on the final item only and falling on the rest",
+      "all_options": {
+        "A": "Rising tune on non-final items and a falling tune on the final item",
+        "B": "Falling tune on all items without exception",
+        "C": "Rising tune on the final item only and falling on the rest",
+        "D": "Level pitch on every syllable in the sentence"
+      }
+    },
+    {
+      "id": "Q_SS3_ENG_011",
+      "question_text": "In the sentence 'Professor Adeyemi, our distinguished guest lecturer, addressed the students', what is the grammatical function of the underlined phrase 'our distinguished guest lecturer'?",
+      "correct_option": "D",
+      "correct_text": "Noun phrase in apposition to 'Professor Adeyemi'",
+      "target_dist_key": "A",
+      "target_dist_text": "Object complement of 'students'",
+      "all_options": {
+        "A": "Object complement of 'students'",
+        "B": "Adverbial modifier of time",
+        "C": "Indirect object of the verb",
+        "D": "Noun phrase in apposition to 'Professor Adeyemi'"
+      }
+    },
+    {
+      "id": "Q_SS3_ENG_012",
+      "question_text": "In the sentence 'The school board appointed Mr. Okon the principal', what grammatical role does the noun phrase 'the principal' perform?",
+      "correct_option": "D",
+      "correct_text": "Object complement modifying 'Mr. Okon'",
+      "target_dist_key": "A",
+      "target_dist_text": "Adverbial clause of condition",
+      "all_options": {
+        "A": "Adverbial clause of condition",
+        "B": "Subject of the sentence",
+        "C": "Direct object of 'appointed'",
+        "D": "Object complement modifying 'Mr. Okon'"
+      }
+    },
+    {
+      "id": "Q_SS3_ENG_013",
+      "question_text": "The primary aim of an expository essay is to:",
+      "correct_option": "A",
+      "correct_text": "Explain, inform, and clarify a topic objectively to the reader",
+      "target_dist_key": "C",
+      "target_dist_text": "Persuade an audience using aggressive emotional appeals",
+      "all_options": {
+        "A": "Explain, inform, and clarify a topic objectively to the reader",
+        "B": "Narrate a suspenseful fictional detective story",
+        "C": "Persuade an audience using aggressive emotional appeals",
+        "D": "Express personal lyric poetic sentiments"
+      }
+    },
+    {
+      "id": "Q_SS3_ENG_016",
+      "question_text": "Which transitional cohesive device is best suited to introduce an additional supporting argument in an expository essay?",
+      "correct_option": "C",
+      "correct_text": "Furthermore (or In addition)",
+      "target_dist_key": "D",
+      "target_dist_text": "Notwithstanding",
+      "all_options": {
+        "A": "Conversely",
+        "B": "Nevertheless",
+        "C": "Furthermore (or In addition)",
+        "D": "Notwithstanding"
+      }
+    },
+    {
+      "id": "Q_SS3_ENG_019",
+      "question_text": "A comprehension question that requires a candidate to deduce an author's unstated attitude or hidden implication tests:",
+      "correct_option": "C",
+      "correct_text": "Inferential comprehension",
+      "target_dist_key": "D",
+      "target_dist_text": "Surface transcription",
+      "all_options": {
+        "A": "Mechanical word count",
+        "B": "Literal recall",
+        "C": "Inferential comprehension",
+        "D": "Surface transcription"
+      }
+    },
+    {
+      "id": "Q_SS3_ENG_020",
+      "question_text": "In reading comprehension passages on topical issues, the term 'register' refers to:",
+      "correct_option": "C",
+      "correct_text": "The specialized vocabulary and style appropriate to a particular field or profession",
+      "target_dist_key": "B",
+      "target_dist_text": "The attendance sheet signed by candidates before reading",
+      "all_options": {
+        "A": "The musical pitch of the speaker's vocal cords",
+        "B": "The attendance sheet signed by candidates before reading",
+        "C": "The specialized vocabulary and style appropriate to a particular field or profession",
+        "D": "The number of paragraphs contained in an article"
+      }
+    }
+  ],
+  "Literature in English": [
+    {
+      "id": "Q_SS3_LIT_001",
+      "question_text": "William Shakespeare's historical tragedy 'Antony and Cleopatra' is set against the backdrop of which two contrasting civilizations?",
+      "correct_option": "A",
+      "correct_text": "Imperial Rome and Ptolemaic Egypt",
+      "target_dist_key": "C",
+      "target_dist_text": "Renaissance Venice and Cyprus",
+      "all_options": {
+        "A": "Imperial Rome and Ptolemaic Egypt",
+        "B": "Classical Greece and Persia",
+        "C": "Renaissance Venice and Cyprus",
+        "D": "Medieval England and France"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_003",
+      "question_text": "The primary historical source text utilized by William Shakespeare for writing 'Antony and Cleopatra' was:",
+      "correct_option": "C",
+      "correct_text": "Sir Thomas North's translation of Plutarch's 'Lives of the Noble Grecians and Romans'",
+      "target_dist_key": "B",
+      "target_dist_text": "Holinshed's Chronicles of England, Scotland, and Ireland",
+      "all_options": {
+        "A": "Homer's Iliad and Odyssey",
+        "B": "Holinshed's Chronicles of England, Scotland, and Ireland",
+        "C": "Sir Thomas North's translation of Plutarch's 'Lives of the Noble Grecians and Romans'",
+        "D": "Virgil's Aeneid"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_004",
+      "question_text": "In the thematic structure of 'Antony and Cleopatra', Rome represents:",
+      "correct_option": "A",
+      "correct_text": "Discipline, military duty, and calculated political pragmatism",
+      "target_dist_key": "B",
+      "target_dist_text": "Boundless pleasure, exotic luxury, and emotional abandonment",
+      "all_options": {
+        "A": "Discipline, military duty, and calculated political pragmatism",
+        "B": "Boundless pleasure, exotic luxury, and emotional abandonment",
+        "C": "Religious mysticism and agrarian isolation",
+        "D": "Democracy and absolute social egalitarianism"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_005",
+      "question_text": "Who is the ruler of Egypt whose captivating beauty and wit hold Mark Antony enthralled in Alexandria?",
+      "correct_option": "A",
+      "correct_text": "Cleopatra",
+      "target_dist_key": "D",
+      "target_dist_text": "Charmian",
+      "all_options": {
+        "A": "Cleopatra",
+        "B": "Octavia",
+        "C": "Fulvia",
+        "D": "Charmian"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_006",
+      "question_text": "Which character serves as Mark Antony's closest and most realistic military confidant, offering cynical commentary throughout the play?",
+      "correct_option": "B",
+      "correct_text": "Domitius Enobarbus",
+      "target_dist_key": "C",
+      "target_dist_text": "Agrippa",
+      "all_options": {
+        "A": "Lepidus",
+        "B": "Domitius Enobarbus",
+        "C": "Agrippa",
+        "D": "Alexas"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_007",
+      "question_text": "Octavius Caesar is portrayed in the play primarily as a leader who is:",
+      "correct_option": "A",
+      "correct_text": "Cold, disciplined, ambitious, and politically calculated",
+      "target_dist_key": "D",
+      "target_dist_text": "Cowardly in military command and dependent on Antony",
+      "all_options": {
+        "A": "Cold, disciplined, ambitious, and politically calculated",
+        "B": "Impulsive, emotional, and easily swayed by romance",
+        "C": "Submissive to Egyptian customs and religious rites",
+        "D": "Cowardly in military command and dependent on Antony"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_008",
+      "question_text": "Charmian and Iras in 'Antony and Cleopatra' are best described as:",
+      "correct_option": "A",
+      "correct_text": "Cleopatra's devoted and loyal Egyptian handmaidens",
+      "target_dist_key": "B",
+      "target_dist_text": "Roman spies reporting secretly to Octavius Caesar",
+      "all_options": {
+        "A": "Cleopatra's devoted and loyal Egyptian handmaidens",
+        "B": "Roman spies reporting secretly to Octavius Caesar",
+        "C": "Octavia's aristocratic attendants in Rome",
+        "D": "Commanders of Pompey's naval pirate fleet"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_010",
+      "question_text": "What urgent news from Rome in Act I compels Mark Antony to tear himself away from Cleopatra and return to Italy?",
+      "correct_option": "A",
+      "correct_text": "The death of his wife Fulvia and the rising threat of Pompey's rebellion",
+      "target_dist_key": "D",
+      "target_dist_text": "The immediate collapse of the Roman Senate building",
+      "all_options": {
+        "A": "The death of his wife Fulvia and the rising threat of Pompey's rebellion",
+        "B": "The burning of the royal library of Alexandria",
+        "C": "The coronation of Cleopatra as Empress of the world",
+        "D": "The immediate collapse of the Roman Senate building"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_011",
+      "question_text": "In Act I, Scene 2, the Egyptian soothsayer summoned by Charmian and Iras foretells that:",
+      "correct_option": "A",
+      "correct_text": "Their fortunes will outlive their youth and they will love without limit",
+      "target_dist_key": "C",
+      "target_dist_text": "Cleopatra will marry Octavius Caesar in Alexandria",
+      "all_options": {
+        "A": "Their fortunes will outlive their youth and they will love without limit",
+        "B": "They will conquer Rome alongside Mark Antony",
+        "C": "Cleopatra will marry Octavius Caesar in Alexandria",
+        "D": "Egypt will become a cold and barren desert"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_012",
+      "question_text": "In Act I, Scene 4, what is Octavius Caesar's chief grievance against Mark Antony?",
+      "correct_option": "B",
+      "correct_text": "That Antony is wasting precious time in drunken revelry while Rome faces military peril",
+      "target_dist_key": "D",
+      "target_dist_text": "That Antony ordered the execution of Lepidus without consulting him",
+      "all_options": {
+        "A": "That Antony has secretly poisoned the drinking water of Rome",
+        "B": "That Antony is wasting precious time in drunken revelry while Rome faces military peril",
+        "C": "That Antony refuses to surrender his share of Egyptian gold",
+        "D": "That Antony ordered the execution of Lepidus without consulting him"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_013",
+      "question_text": "To cement a political reconciliation between Antony and Caesar in Act II, Agrippa proposes that Antony should marry:",
+      "correct_option": "C",
+      "correct_text": "Octavia, the virtuous sister of Octavius Caesar",
+      "target_dist_key": "B",
+      "target_dist_text": "Charmian, the handmaiden of Cleopatra",
+      "all_options": {
+        "A": "Calpurnia, the widow of Julius Caesar",
+        "B": "Charmian, the handmaiden of Cleopatra",
+        "C": "Octavia, the virtuous sister of Octavius Caesar",
+        "D": "Cornelia, daughter of Pompey"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_014",
+      "question_text": "In Act II, Scene 2, Enobarbus famously describes Cleopatra's barge on the River Cydnus, stating:",
+      "correct_option": "C",
+      "correct_text": "'The barge she sat in, like a burnish'd throne, / Burn'd on the water...'",
+      "target_dist_key": "B",
+      "target_dist_text": "'A ruined hull tossed by the raging storms of the sea...'",
+      "all_options": {
+        "A": "'A fortress built of cold Roman marble and bronze...'",
+        "B": "'A ruined hull tossed by the raging storms of the sea...'",
+        "C": "'The barge she sat in, like a burnish'd throne, / Burn'd on the water...'",
+        "D": "'An empty shadow drifting through the underworld...'"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_015",
+      "question_text": "When the messenger arrives in Alexandria in Act II, Scene 5 with news of Antony's marriage to Octavia, how does Cleopatra react?",
+      "correct_option": "D",
+      "correct_text": "She flies into a violent rage, striking the messenger and threatening his life",
+      "target_dist_key": "C",
+      "target_dist_text": "She instantly renounces the Egyptian throne and departs into exile",
+      "all_options": {
+        "A": "She orders Enobarbus to be executed for treason",
+        "B": "She calmly blesses the union and sends expensive wedding gifts",
+        "C": "She instantly renounces the Egyptian throne and departs into exile",
+        "D": "She flies into a violent rage, striking the messenger and threatening his life"
+      }
+    },
+    {
+      "id": "Q_SS3_LIT_016",
+      "question_text": "During the feast aboard Pompey's galley in Act II, Scene 7, Menas secretly proposes to Pompey to:",
+      "correct_option": "B",
+      "correct_text": "Cut the ship's cable and slit the throats of the three triumvirs to make Pompey sole lord of the world",
+      "target_dist_key": "A",
+      "target_dist_text": "Surrender all naval forces unconditionally to Octavius Caesar",
+      "all_options": {
+        "A": "Surrender all naval forces unconditionally to Octavius Caesar",
+        "B": "Cut the ship's cable and slit the throats of the three triumvirs to make Pompey sole lord of the world",
+        "C": "Poison Antony's cup with Egyptian snake venom",
+        "D": "Set fire to the harbor of Alexandria"
+      }
+    }
+  ],
+  "Christian Religious Studies": [
+    {
+      "id": "Q_SS3_CRS_001",
+      "question_text": "According to the Apostle Paul in Romans 13:1-7, Christians are commanded to obey civil authorities because:",
+      "correct_option": "D",
+      "correct_text": "All governing authorities are instituted by God to maintain public order",
+      "target_dist_key": "A",
+      "target_dist_text": "Obedience to secular rulers replaces the need for personal prayer",
+      "all_options": {
+        "A": "Obedience to secular rulers replaces the need for personal prayer",
+        "B": "Rulers possess divine immunity from all earthly mistakes",
+        "C": "Civil governments provide free monetary grants to church members",
+        "D": "All governing authorities are instituted by God to maintain public order"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_002",
+      "question_text": "When the Pharisees questioned Jesus about paying taxes to the Roman Emperor, Jesus replied:",
+      "correct_option": "D",
+      "correct_text": "'Render therefore to Caesar the things that are Caesar\u2019s, and to God the things that are God\u2019s'",
+      "target_dist_key": "B",
+      "target_dist_text": "'Refuse all taxation because all gold belongs exclusively to the temple'",
+      "all_options": {
+        "A": "'Only pay half of the tax demanded by tax collectors'",
+        "B": "'Refuse all taxation because all gold belongs exclusively to the temple'",
+        "C": "'Taxes should only be paid by foreigners and aliens'",
+        "D": "'Render therefore to Caesar the things that are Caesar\u2019s, and to God the things that are God\u2019s'"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_003",
+      "question_text": "Which of the following represents an essential civic responsibility of a Christian in national development?",
+      "correct_option": "A",
+      "correct_text": "Voting conscientiously in democratic elections and paying legitimate taxes",
+      "target_dist_key": "B",
+      "target_dist_text": "Inciting violent protests against political leaders",
+      "all_options": {
+        "A": "Voting conscientiously in democratic elections and paying legitimate taxes",
+        "B": "Inciting violent protests against political leaders",
+        "C": "Evading customs duties on imported personal goods",
+        "D": "Refusing to recite the national anthem or pledge"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_005",
+      "question_text": "The human immunodeficiency virus (HIV) attacks and progressively destroys which vital system in the human body?",
+      "correct_option": "B",
+      "correct_text": "Immune system (specifically CD4 T-lymphocytes)",
+      "target_dist_key": "D",
+      "target_dist_text": "Outer epidermal layer of skin",
+      "all_options": {
+        "A": "Skeletal framework",
+        "B": "Immune system (specifically CD4 T-lymphocytes)",
+        "C": "Digestive stomach lining",
+        "D": "Outer epidermal layer of skin"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_007",
+      "question_text": "Which of the following is a medically proven mode of HIV transmission?",
+      "correct_option": "B",
+      "correct_text": "Unscreened blood transfusions and sharing contaminated sharp instruments",
+      "target_dist_key": "D",
+      "target_dist_text": "Sitting next to an infected person in a church service",
+      "all_options": {
+        "A": "Shaking hands and hugging in public fellowship",
+        "B": "Unscreened blood transfusions and sharing contaminated sharp instruments",
+        "C": "Sharing drinking cups or eating from the same plate",
+        "D": "Sitting next to an infected person in a church service"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_008",
+      "question_text": "From a biblical standpoint, complete sexual abstinence before marriage and mutual marital fidelity serve as:",
+      "correct_option": "A",
+      "correct_text": "Godly moral standards that also completely prevent the sexual transmission of HIV",
+      "target_dist_key": "B",
+      "target_dist_text": "Outdated traditions with no relevance to modern health",
+      "all_options": {
+        "A": "Godly moral standards that also completely prevent the sexual transmission of HIV",
+        "B": "Outdated traditions with no relevance to modern health",
+        "C": "Practices meant only for ordained priests and monks",
+        "D": "Barriers to personal social fulfillment"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_009",
+      "question_text": "What is the Christian attitude toward persons living with HIV/AIDS (PLWHA)?",
+      "correct_option": "D",
+      "correct_text": "Showing love, compassion, medical support, and pastoral care without stigmatization",
+      "target_dist_key": "B",
+      "target_dist_text": "Excommunicating and banishing them from the community",
+      "all_options": {
+        "A": "Refusing to touch or speak with them",
+        "B": "Excommunicating and banishing them from the community",
+        "C": "Publicly condemning and humiliating them as sinners",
+        "D": "Showing love, compassion, medical support, and pastoral care without stigmatization"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_010",
+      "question_text": "Which parable of Jesus illustrates practical, sacrificial love and healthcare assistance to an injured outcast?",
+      "correct_option": "B",
+      "correct_text": "The Parable of the Good Samaritan (Luke 10:25-37)",
+      "target_dist_key": "A",
+      "target_dist_text": "The Parable of the Prodigal Son",
+      "all_options": {
+        "A": "The Parable of the Prodigal Son",
+        "B": "The Parable of the Good Samaritan (Luke 10:25-37)",
+        "C": "The Parable of the Sower",
+        "D": "The Parable of the Ten Virgins"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_011",
+      "question_text": "Why is social stigmatization and discrimination against HIV-positive individuals harmful to public health?",
+      "correct_option": "B",
+      "correct_text": "It drives people underground, preventing voluntary testing and life-saving antiretroviral treatment",
+      "target_dist_key": "D",
+      "target_dist_text": "It accelerates the scientific development of viral vaccines",
+      "all_options": {
+        "A": "It immediately cures the viral infection without medication",
+        "B": "It drives people underground, preventing voluntary testing and life-saving antiretroviral treatment",
+        "C": "It eliminates all opportunistic infections in society",
+        "D": "It accelerates the scientific development of viral vaccines"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_012",
+      "question_text": "In Jesus' ministry, how did He treat social outcasts suffering from leprosy, which was then considered highly contagious?",
+      "correct_option": "C",
+      "correct_text": "He reached out, touched them with compassion, and healed them",
+      "target_dist_key": "D",
+      "target_dist_text": "He demanded heavy financial tithes before speaking with them",
+      "all_options": {
+        "A": "He fled from them to avoid contracting ceremonial defilement",
+        "B": "He commanded the crowd to stone them out of the city",
+        "C": "He reached out, touched them with compassion, and healed them",
+        "D": "He demanded heavy financial tithes before speaking with them"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_013",
+      "question_text": "In the Parable of the Talents (Matthew 25:14-30), the master commended the servants who:",
+      "correct_option": "B",
+      "correct_text": "Diligently traded with their talents and doubled their investments",
+      "target_dist_key": "D",
+      "target_dist_text": "Complained that the master was a harsh and demanding man",
+      "all_options": {
+        "A": "Buried their talents securely in the earth to avoid risk",
+        "B": "Diligently traded with their talents and doubled their investments",
+        "C": "Gave away their master's money to rival merchants",
+        "D": "Complained that the master was a harsh and demanding man"
+      }
+    },
+    {
+      "id": "Q_SS3_CRS_015",
+      "question_text": "How did Joseph demonstrate personal responsibility and self-actualization while serving in Potiphar's house and in prison?",
+      "correct_option": "A",
+      "correct_text": "Through integrity, diligence, and excellent administrative leadership under God's guidance",
+      "target_dist_key": "C",
+      "target_dist_text": "By stealing grain from Egyptian storehouses to enrich himself",
+      "all_options": {
+        "A": "Through integrity, diligence, and excellent administrative leadership under God's guidance",
+        "B": "By organizing an armed rebellion against Pharaoh's court",
+        "C": "By stealing grain from Egyptian storehouses to enrich himself",
+        "D": "By pretending to be mute and uneducated"
+      }
+    }
+  ],
+  "Citizenship and Heritage Studies": [
+    {
+      "id": "Q_SS3_CHS_003",
+      "question_text": "Which of the following is a fundamental civic obligation required of every responsible adult citizen in Nigeria?",
+      "correct_option": "D",
+      "correct_text": "Prompt and honest payment of legitimate taxes and rates",
+      "target_dist_key": "C",
+      "target_dist_text": "Serving in the national armed forces during peacetime",
+      "all_options": {
+        "A": "Holding public political office in local government",
+        "B": "Belonging compulsorily to the ruling political party",
+        "C": "Serving in the national armed forces during peacetime",
+        "D": "Prompt and honest payment of legitimate taxes and rates"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_004",
+      "question_text": "The doctrine of the Rule of Law asserts that:",
+      "correct_option": "A",
+      "correct_text": "All citizens, including government officials, are subject and accountable to the law",
+      "target_dist_key": "B",
+      "target_dist_text": "The executive arm of government possesses power above the constitution",
+      "all_options": {
+        "A": "All citizens, including government officials, are subject and accountable to the law",
+        "B": "The executive arm of government possesses power above the constitution",
+        "C": "Only wealthy landowners enjoy full legal immunity in courts",
+        "D": "Military decrees automatically override constitutional provisions"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_006",
+      "question_text": "The motto inscribed on Nigeria's national Coat of Arms is:",
+      "correct_option": "A",
+      "correct_text": "Unity and Faith, Peace and Progress",
+      "target_dist_key": "C",
+      "target_dist_text": "Peace, Justice and Prosperity",
+      "all_options": {
+        "A": "Unity and Faith, Peace and Progress",
+        "B": "Forward Ever, Backward Never",
+        "C": "Peace, Justice and Prosperity",
+        "D": "One Nation, One Destiny"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_008",
+      "question_text": "National symbols such as the national anthem, pledge, and currency foster national unity primarily by:",
+      "correct_option": "D",
+      "correct_text": "Instilling a shared collective identity that transcends ethnic and religious differences",
+      "target_dist_key": "B",
+      "target_dist_text": "Abolishing local languages and indigenous cultural dresses",
+      "all_options": {
+        "A": "Exempting citizens from paying judicial court fees",
+        "B": "Abolishing local languages and indigenous cultural dresses",
+        "C": "Preventing international travel across national borders",
+        "D": "Instilling a shared collective identity that transcends ethnic and religious differences"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_011",
+      "question_text": "Global citizenship involves recognizing that individuals have moral and ethical responsibilities that extend beyond national borders to encompass:",
+      "correct_option": "B",
+      "correct_text": "Universal human rights, environmental sustainability, and international solidarity",
+      "target_dist_key": "C",
+      "target_dist_text": "Replacing national judicial courts with private multi-national arbiters",
+      "all_options": {
+        "A": "Promoting military dominance of developing nations by world superpowers",
+        "B": "Universal human rights, environmental sustainability, and international solidarity",
+        "C": "Replacing national judicial courts with private multi-national arbiters",
+        "D": "Imposing uniform religious traditions across all continents"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_012",
+      "question_text": "Which diplomatic mechanism involves settling an international dispute through a binding decision made by an impartial legal tribunal such as the International Court of Justice (ICJ)?",
+      "correct_option": "A",
+      "correct_text": "Judicial settlement (adjudication)",
+      "target_dist_key": "D",
+      "target_dist_text": "Diplomatic boycott",
+      "all_options": {
+        "A": "Judicial settlement (adjudication)",
+        "B": "Economic blockade",
+        "C": "Gunboat diplomacy",
+        "D": "Diplomatic boycott"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_013",
+      "question_text": "The principle of natural justice expressed in the Latin maxim 'Audi alteram partem' means:",
+      "correct_option": "D",
+      "correct_text": "Hear the other party (no person should be condemned unheard)",
+      "target_dist_key": "A",
+      "target_dist_text": "Ignorance of the law is no excuse",
+      "all_options": {
+        "A": "Ignorance of the law is no excuse",
+        "B": "Let the buyer beware",
+        "C": "No one can judge their own case",
+        "D": "Hear the other party (no person should be condemned unheard)"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_014",
+      "question_text": "The statutory commission established by the Federal Government to investigate administrative injustices and unfair treatment of citizens by public agencies is the:",
+      "correct_option": "A",
+      "correct_text": "Public Complaints Commission (Ombudsman)",
+      "target_dist_key": "D",
+      "target_dist_text": "National Inland Waterways Authority",
+      "all_options": {
+        "A": "Public Complaints Commission (Ombudsman)",
+        "B": "National Population Commission",
+        "C": "Federal Road Safety Corps",
+        "D": "National Inland Waterways Authority"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_015",
+      "question_text": "Social justice in a democratic society is best promoted when the state ensures that:",
+      "correct_option": "D",
+      "correct_text": "National resources, educational opportunities, and basic healthcare are equitably distributed",
+      "target_dist_key": "B",
+      "target_dist_text": "Only children of high-ranking military officers receive university scholarships",
+      "all_options": {
+        "A": "Commercial banks are exempted from paying government regulatory fees",
+        "B": "Only children of high-ranking military officers receive university scholarships",
+        "C": "Citizens who express critical political opinions are imprisoned without trial",
+        "D": "National resources, educational opportunities, and basic healthcare are equitably distributed"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_016",
+      "question_text": "Why is judicial independence essential for safeguarding fundamental human rights and ensuring justice in Nigeria?",
+      "correct_option": "C",
+      "correct_text": "It enables judges to deliver impartial verdicts without fear or interference from the executive arm",
+      "target_dist_key": "A",
+      "target_dist_text": "It exempts judicial officers from obeying national criminal laws",
+      "all_options": {
+        "A": "It exempts judicial officers from obeying national criminal laws",
+        "B": "It allows judges to amend national tax laws unilaterally",
+        "C": "It enables judges to deliver impartial verdicts without fear or interference from the executive arm",
+        "D": "It empowers the judiciary to conduct national census counts"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_019",
+      "question_text": "How do traditional institutions (such as Emirs, Obas, and Obis) contribute positively to modern democratic governance in Nigeria?",
+      "correct_option": "C",
+      "correct_text": "By mediating local community conflicts and promoting cultural preservation and community mobilization",
+      "target_dist_key": "D",
+      "target_dist_text": "By passing federal statutory legislation in the National Assembly",
+      "all_options": {
+        "A": "By collecting foreign import tariffs on international flights",
+        "B": "By commanding private armies to suppress democratic elections",
+        "C": "By mediating local community conflicts and promoting cultural preservation and community mobilization",
+        "D": "By passing federal statutory legislation in the National Assembly"
+      }
+    },
+    {
+      "id": "Q_SS3_CHS_021",
+      "question_text": "Civic entrepreneurship refers to the practice of:",
+      "correct_option": "A",
+      "correct_text": "Applying entrepreneurial innovation and community leadership to solve pressing public social problems",
+      "target_dist_key": "B",
+      "target_dist_text": "Running illegal black market businesses to evade municipal taxes",
+      "all_options": {
+        "A": "Applying entrepreneurial innovation and community leadership to solve pressing public social problems",
+        "B": "Running illegal black market businesses to evade municipal taxes",
+        "C": "Lobbying politicians to win monopolistic government contracts",
+        "D": "Smuggling contrabands through national sea borders"
+      }
+    }
+  ],
+  "Government": [
+    {
+      "id": "Q_SS3_GOV_001",
+      "question_text": "Who became Nigeria's first military Head of State following the collapse of the First Republic in January 1966?",
+      "correct_option": "B",
+      "correct_text": "Major General J.T.U. Aguiyi-Ironsi",
+      "target_dist_key": "D",
+      "target_dist_text": "Major General Muhammadu Buhari",
+      "all_options": {
+        "A": "General Yakubu Gowon",
+        "B": "Major General J.T.U. Aguiyi-Ironsi",
+        "C": "General Murtala Ramat Muhammed",
+        "D": "Major General Muhammadu Buhari"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_004",
+      "question_text": "Which of the following was a major criticism of military governance in Nigeria?",
+      "correct_option": "B",
+      "correct_text": "Suspension of constitutional democratic rights and centralization of federal power",
+      "target_dist_key": "C",
+      "target_dist_text": "Weak enforcement of national environmental sanitation directives",
+      "all_options": {
+        "A": "Excessive frequency of competitive democratic elections",
+        "B": "Suspension of constitutional democratic rights and centralization of federal power",
+        "C": "Weak enforcement of national environmental sanitation directives",
+        "D": "Refusal to create new states or local government councils"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_007",
+      "question_text": "A major underlying cause of recurring inter-ethnic and boundary conflicts in multi-ethnic developing nations is:",
+      "correct_option": "D",
+      "correct_text": "Perceived marginalization, unequal revenue allocation, and competition over scarce land resources",
+      "target_dist_key": "C",
+      "target_dist_text": "Adoption of solar energy streetlights in rural villages",
+      "all_options": {
+        "A": "Uniform enforcement of federal statutory traffic rules",
+        "B": "Excessive abundance of free secondary school textbooks",
+        "C": "Adoption of solar energy streetlights in rural villages",
+        "D": "Perceived marginalization, unequal revenue allocation, and competition over scarce land resources"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_008",
+      "question_text": "Why is political negotiation considered superior to military suppression in resolving domestic civil conflicts?",
+      "correct_option": "D",
+      "correct_text": "It addresses root structural grievances and creates sustainable long-term peace without bloodshed",
+      "target_dist_key": "C",
+      "target_dist_text": "It forces one side to surrender all private properties permanently",
+      "all_options": {
+        "A": "It dissolves the state judiciary completely",
+        "B": "It immediately triples the national defence budget",
+        "C": "It forces one side to surrender all private properties permanently",
+        "D": "It addresses root structural grievances and creates sustainable long-term peace without bloodshed"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_010",
+      "question_text": "The primary objective of peace education in secondary school curricula is to:",
+      "correct_option": "C",
+      "correct_text": "Equip young citizens with values of tolerance, non-violence, and peaceful conflict resolution",
+      "target_dist_key": "A",
+      "target_dist_text": "Encourage students to belong to aggressive vigilante gangs",
+      "all_options": {
+        "A": "Encourage students to belong to aggressive vigilante gangs",
+        "B": "Train students in military infantry combat tactics",
+        "C": "Equip young citizens with values of tolerance, non-violence, and peaceful conflict resolution",
+        "D": "Teach students how to manufacture weapons"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_011",
+      "question_text": "'Positive Peace' exists in a society when there is:",
+      "correct_option": "C",
+      "correct_text": "Genuine social justice, equity, respect for human rights, and absence of structural violence",
+      "target_dist_key": "B",
+      "target_dist_text": "Heavy military occupation that forces citizens into silence",
+      "all_options": {
+        "A": "Imposition of an indefinite dusk-to-dawn curfew",
+        "B": "Heavy military occupation that forces citizens into silence",
+        "C": "Genuine social justice, equity, respect for human rights, and absence of structural violence",
+        "D": "Outlawing of all political associations and newspapers"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_012",
+      "question_text": "Which international day is observed globally on September 21 each year to promote world peace and non-violence?",
+      "correct_option": "C",
+      "correct_text": "International Day of Peace",
+      "target_dist_key": "D",
+      "target_dist_text": "Human Rights Day",
+      "all_options": {
+        "A": "Earth Day",
+        "B": "World Health Day",
+        "C": "International Day of Peace",
+        "D": "Human Rights Day"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_013",
+      "question_text": "The increasing worldwide integration of national economies, cultures, and communication networks is known as:",
+      "correct_option": "A",
+      "correct_text": "Globalization",
+      "target_dist_key": "D",
+      "target_dist_text": "Isolationism",
+      "all_options": {
+        "A": "Globalization",
+        "B": "Feudalism",
+        "C": "Autarky",
+        "D": "Isolationism"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_015",
+      "question_text": "A major economic advantage that developing nations like Nigeria derive from global interdependence is:",
+      "correct_option": "D",
+      "correct_text": "Access to foreign direct investment (FDI), advanced technologies, and wider export markets",
+      "target_dist_key": "C",
+      "target_dist_text": "Automatic conversion of local currency into foreign gold reserves",
+      "all_options": {
+        "A": "Total elimination of global commodity price fluctuations",
+        "B": "Immediate cancellation of all internal domestic public debt",
+        "C": "Automatic conversion of local currency into foreign gold reserves",
+        "D": "Access to foreign direct investment (FDI), advanced technologies, and wider export markets"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_016",
+      "question_text": "A significant challenge posed by economic globalization to infant industries in developing African nations is:",
+      "correct_option": "A",
+      "correct_text": "Intense competition from cheaper, subsidized manufactured imports that can stifle local industrialization",
+      "target_dist_key": "C",
+      "target_dist_text": "Prohibition of merchant ships from docking in local seaports",
+      "all_options": {
+        "A": "Intense competition from cheaper, subsidized manufactured imports that can stifle local industrialization",
+        "B": "Complete absence of international internet connectivity",
+        "C": "Prohibition of merchant ships from docking in local seaports",
+        "D": "Forced adoption of archaic manual agricultural implements"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_017",
+      "question_text": "Foreign policy is best defined as:",
+      "correct_option": "D",
+      "correct_text": "A state's defined goals, strategies, and actions in conducting interactions with other sovereign nations",
+      "target_dist_key": "B",
+      "target_dist_text": "The rules governing the recruitment of domestic civil servants",
+      "all_options": {
+        "A": "The constitutional procedure for electing the Senate President",
+        "B": "The rules governing the recruitment of domestic civil servants",
+        "C": "The annual budgetary estimate of local government councils",
+        "D": "A state's defined goals, strategies, and actions in conducting interactions with other sovereign nations"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_018",
+      "question_text": "During the Cold War era following independence in 1960, Nigeria officially declared a foreign policy stance of:",
+      "correct_option": "D",
+      "correct_text": "Non-alignment (neutrality between Western and Eastern power blocs)",
+      "target_dist_key": "A",
+      "target_dist_text": "Aggressive territorial conquest of West African neighbors",
+      "all_options": {
+        "A": "Aggressive territorial conquest of West African neighbors",
+        "B": "Total military alliance with the Warsaw Pact",
+        "C": "Subservience to the Soviet Union",
+        "D": "Non-alignment (neutrality between Western and Eastern power blocs)"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_019",
+      "question_text": "Which of the following domestic factors exerts a major influence on the formulation of Nigeria's foreign policy?",
+      "correct_option": "C",
+      "correct_text": "Size of population, natural resource endowment (crude oil), and national economic strength",
+      "target_dist_key": "A",
+      "target_dist_text": "The number of private motor vehicles registered annually",
+      "all_options": {
+        "A": "The number of private motor vehicles registered annually",
+        "B": "The architectural design of the presidential villa",
+        "C": "Size of population, natural resource endowment (crude oil), and national economic strength",
+        "D": "The speed limit enforced on municipal state highways"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_020",
+      "question_text": "The principle of 'non-interference in the internal affairs of other sovereign states' in Nigeria's foreign policy means that Nigeria:",
+      "correct_option": "A",
+      "correct_text": "Respects the sovereignty and territorial integrity of other nations without intervening in their domestic governance",
+      "target_dist_key": "D",
+      "target_dist_text": "Prohibits Nigerian citizens from visiting foreign countries",
+      "all_options": {
+        "A": "Respects the sovereignty and territorial integrity of other nations without intervening in their domestic governance",
+        "B": "Refuses to sign any international trade agreements",
+        "C": "Will never accept foreign ambassadors in Abuja",
+        "D": "Prohibits Nigerian citizens from visiting foreign countries"
+      }
+    },
+    {
+      "id": "Q_SS3_GOV_021",
+      "question_text": "The defining permanent philosophy of Nigeria's foreign policy, articulated since independence, is:",
+      "correct_option": "A",
+      "correct_text": "Africa as the centrepiece of Nigeria's foreign policy",
+      "target_dist_key": "D",
+      "target_dist_text": "South American commercial solidarity",
+      "all_options": {
+        "A": "Africa as the centrepiece of Nigeria's foreign policy",
+        "B": "Asia-first economic expansion",
+        "C": "European imperial integration",
+        "D": "South American commercial solidarity"
+      }
+    }
+  ],
+  "Geography": [
+    {
+      "id": "Q_SS3_GEO_001",
+      "question_text": "Denudation is the comprehensive geographical term that encompasses:",
+      "correct_option": "B",
+      "correct_text": "The weathering, erosion, transportation, and wearing away of the Earth's surface",
+      "target_dist_key": "D",
+      "target_dist_text": "The seismic measurement of deep continental earthquakes",
+      "all_options": {
+        "A": "The volcanic eruption of basaltic lava from the mantle",
+        "B": "The weathering, erosion, transportation, and wearing away of the Earth's surface",
+        "C": "The folding of tectonic plates to create fold mountains",
+        "D": "The seismic measurement of deep continental earthquakes"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_002",
+      "question_text": "Which of the following is the most active and widespread agent of denudation in humid tropical regions like southern Nigeria?",
+      "correct_option": "D",
+      "correct_text": "Running water (rivers and surface runoff)",
+      "target_dist_key": "C",
+      "target_dist_text": "Desert sand dunes and wind",
+      "all_options": {
+        "A": "Permafrost frost-heave",
+        "B": "Glacial ice sheets",
+        "C": "Desert sand dunes and wind",
+        "D": "Running water (rivers and surface runoff)"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_006",
+      "question_text": "In arid desert environments with extreme diurnal temperature variations, peeling off of outer rock layers in sheets is called:",
+      "correct_option": "A",
+      "correct_text": "Exfoliation (onion-skin weathering)",
+      "target_dist_key": "B",
+      "target_dist_text": "Carbonation",
+      "all_options": {
+        "A": "Exfoliation (onion-skin weathering)",
+        "B": "Carbonation",
+        "C": "Hydration",
+        "D": "Oxidation"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_008",
+      "question_text": "Biological weathering is demonstrated when:",
+      "correct_option": "A",
+      "correct_text": "Growing plant tree roots penetrate rock joints, exerting mechanical pressure that splits the rock",
+      "target_dist_key": "D",
+      "target_dist_text": "Rainwater evaporates instantaneously upon contacting igneous granite",
+      "all_options": {
+        "A": "Growing plant tree roots penetrate rock joints, exerting mechanical pressure that splits the rock",
+        "B": "Solar heat directly decomposes quartz crystals into feldspar",
+        "C": "Atmospheric nitrogen dissolves rock minerals into gaseous vapours",
+        "D": "Rainwater evaporates instantaneously upon contacting igneous granite"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_009",
+      "question_text": "The downslope movement of weathered soil, regolith, and rock debris under the direct influence of gravity is termed:",
+      "correct_option": "D",
+      "correct_text": "Mass movement (mass wasting)",
+      "target_dist_key": "B",
+      "target_dist_text": "Hydraulic lifting",
+      "all_options": {
+        "A": "Isostatic rebound",
+        "B": "Hydraulic lifting",
+        "C": "Tectonic drift",
+        "D": "Mass movement (mass wasting)"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_012",
+      "question_text": "Which human activity substantially increases the frequency and severity of destructive landslides in mountainous terrains?",
+      "correct_option": "A",
+      "correct_text": "Deforestation and excavation of slope toes for road and residential construction",
+      "target_dist_key": "D",
+      "target_dist_text": "Building stone retaining walls at the base of slopes",
+      "all_options": {
+        "A": "Deforestation and excavation of slope toes for road and residential construction",
+        "B": "Planting deep-rooted terraced contour vegetation",
+        "C": "Installing underground perforated drainage channels",
+        "D": "Building stone retaining walls at the base of slopes"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_013",
+      "question_text": "The primary greenhouse gas emitted into the atmosphere by human combustion of fossil fuels (coal, petroleum, gas) is:",
+      "correct_option": "C",
+      "correct_text": "Carbon dioxide (CO2)",
+      "target_dist_key": "D",
+      "target_dist_text": "Hydrogen (H2)",
+      "all_options": {
+        "A": "Oxygen (O2)",
+        "B": "Argon (Ar)",
+        "C": "Carbon dioxide (CO2)",
+        "D": "Hydrogen (H2)"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_014",
+      "question_text": "How does the enhanced greenhouse effect lead to a rise in global sea levels?",
+      "correct_option": "B",
+      "correct_text": "Melting of polar ice sheets and thermal expansion of seawater as temperatures rise",
+      "target_dist_key": "D",
+      "target_dist_text": "Accumulation of volcanic dust particles on ocean floors",
+      "all_options": {
+        "A": "Decreasing oceanic evaporation rates across the equator",
+        "B": "Melting of polar ice sheets and thermal expansion of seawater as temperatures rise",
+        "C": "Subduction of underwater tectonic mid-ocean ridges",
+        "D": "Accumulation of volcanic dust particles on ocean floors"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_015",
+      "question_text": "A severe ecological consequence of climate change observed in the semi-arid Sahel region of Northern Nigeria is:",
+      "correct_option": "B",
+      "correct_text": "Accelerated desertification, severe droughts, and the shrinking of Lake Chad",
+      "target_dist_key": "C",
+      "target_dist_text": "Year-round formation of mountain glaciers on the Jos Plateau",
+      "all_options": {
+        "A": "Permanent expansion of dense tropical mangrove swamps",
+        "B": "Accelerated desertification, severe droughts, and the shrinking of Lake Chad",
+        "C": "Year-round formation of mountain glaciers on the Jos Plateau",
+        "D": "Doubling of winter snowfall in Kano and Katsina"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_019",
+      "question_text": "A fundamental achievement of ECOWAS in promoting economic integration among member states is the:",
+      "correct_option": "D",
+      "correct_text": "Protocol on the Free Movement of Persons, Goods, and the Right of Residence and Establishment",
+      "target_dist_key": "A",
+      "target_dist_text": "Creation of an exclusive single mega-airline for the region",
+      "all_options": {
+        "A": "Creation of an exclusive single mega-airline for the region",
+        "B": "Complete unification of all national languages into French",
+        "C": "Abolition of all national constitutions across West Africa",
+        "D": "Protocol on the Free Movement of Persons, Goods, and the Right of Residence and Establishment"
+      }
+    },
+    {
+      "id": "Q_SS3_GEO_020",
+      "question_text": "Which of the following remains a major obstacle hampering intra-regional trade within the ECOWAS sub-region?",
+      "correct_option": "C",
+      "correct_text": "Multiplicity of national currencies, poor road links, and non-tariff border barriers",
+      "target_dist_key": "A",
+      "target_dist_text": "Severe global shortage of agricultural cocoa and groundnuts",
+      "all_options": {
+        "A": "Severe global shortage of agricultural cocoa and groundnuts",
+        "B": "Complete absence of seaports along the Atlantic coastline",
+        "C": "Multiplicity of national currencies, poor road links, and non-tariff border barriers",
+        "D": "Excessive uniform industrial production across all states"
+      }
+    }
+  ],
+  "Economics": [
+    {
+      "id": "Q_SS3_ECO_001",
+      "question_text": "The group of economies collectively known as the 'Asian Tigers' that achieved phenomenal industrial growth between 1960 and 1990 comprises:",
+      "correct_option": "A",
+      "correct_text": "Hong Kong, Singapore, South Korea, and Taiwan",
+      "target_dist_key": "B",
+      "target_dist_text": "India, Pakistan, Bangladesh, and Sri Lanka",
+      "all_options": {
+        "A": "Hong Kong, Singapore, South Korea, and Taiwan",
+        "B": "India, Pakistan, Bangladesh, and Sri Lanka",
+        "C": "Russia, China, Mongolia, and North Korea",
+        "D": "Iran, Iraq, Saudi Arabia, and Kuwait"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_003",
+      "question_text": "How did post-World War II Japan achieve economic superpower status despite having almost no domestic petroleum or mineral resources?",
+      "correct_option": "B",
+      "correct_text": "By investing heavily in human capital, technological innovation, and advanced manufacturing efficiency",
+      "target_dist_key": "A",
+      "target_dist_text": "By borrowing foreign loans to fund consumer food imports",
+      "all_options": {
+        "A": "By borrowing foreign loans to fund consumer food imports",
+        "B": "By investing heavily in human capital, technological innovation, and advanced manufacturing efficiency",
+        "C": "By annexing oilfields in South America",
+        "D": "By abolishing universal primary and secondary education"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_004",
+      "question_text": "High domestic savings rates in the Asian Tigers contributed to rapid economic development by:",
+      "correct_option": "C",
+      "correct_text": "Providing cheap, domestic non-inflationary investment capital for factories, ports, and power plants",
+      "target_dist_key": "B",
+      "target_dist_text": "Forcing commercial banks to store physical gold bullion in overseas vaults",
+      "all_options": {
+        "A": "Eliminating the need for tax revenue in government annual budgets",
+        "B": "Forcing commercial banks to store physical gold bullion in overseas vaults",
+        "C": "Providing cheap, domestic non-inflationary investment capital for factories, ports, and power plants",
+        "D": "Encouraging citizens to import luxury foreign automobiles"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_005",
+      "question_text": "What critical lesson can the Nigerian economy learn from the industrial development of Singapore?",
+      "correct_option": "B",
+      "correct_text": "Incorruptible public governance, ease of doing business, and world-class logistics infrastructure drive rapid economic growth",
+      "target_dist_key": "C",
+      "target_dist_text": "Large territorial landmass is a compulsory requirement for industrialization",
+      "all_options": {
+        "A": "A nation must discover abundant crude oil before it can develop",
+        "B": "Incorruptible public governance, ease of doing business, and world-class logistics infrastructure drive rapid economic growth",
+        "C": "Large territorial landmass is a compulsory requirement for industrialization",
+        "D": "Foreign direct investment should be banned to protect local monopolies"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_006",
+      "question_text": "Economic development models in Western Europe and America demonstrate that sustained economic growth requires:",
+      "correct_option": "A",
+      "correct_text": "Strong institutional frameworks, security of property rights, and an independent rule of law",
+      "target_dist_key": "D",
+      "target_dist_text": "Nationalizing all private foreign investments without compensation",
+      "all_options": {
+        "A": "Strong institutional frameworks, security of property rights, and an independent rule of law",
+        "B": "Frequent military takeovers of civilian governments",
+        "C": "Subsidizing uncompetitive state-owned monopolies indefinitely",
+        "D": "Nationalizing all private foreign investments without compensation"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_007",
+      "question_text": "Unlike Nigeria's historical reliance on primary raw crude oil exports, the Asian Tigers emphasized:",
+      "correct_option": "D",
+      "correct_text": "Value addition through high-technology secondary and tertiary manufacturing",
+      "target_dist_key": "C",
+      "target_dist_text": "Relying on foreign humanitarian aid grants for capital budget funding",
+      "all_options": {
+        "A": "Banning the study of science and engineering in national universities",
+        "B": "Exporting unprocessed minerals and agricultural raw materials only",
+        "C": "Relying on foreign humanitarian aid grants for capital budget funding",
+        "D": "Value addition through high-technology secondary and tertiary manufacturing"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_008",
+      "question_text": "What role did government policy play in the rapid industrial rise of South Korea (e.g., through Chaebol conglomerates)?",
+      "correct_option": "B",
+      "correct_text": "The state provided targeted credit, tax incentives, and infrastructure to competitive export-oriented firms",
+      "target_dist_key": "C",
+      "target_dist_text": "The government nationalized all family-owned manufacturing shops",
+      "all_options": {
+        "A": "The state strictly prohibited private business ownership",
+        "B": "The state provided targeted credit, tax incentives, and infrastructure to competitive export-oriented firms",
+        "C": "The government nationalized all family-owned manufacturing shops",
+        "D": "The military closed down all seaport export terminals"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_009",
+      "question_text": "Human capital development in economics refers to:",
+      "correct_option": "A",
+      "correct_text": "Investment in education, technical skills training, and healthcare to enhance workers' productive capacity",
+      "target_dist_key": "C",
+      "target_dist_text": "Printing more paper currency to increase the physical money supply",
+      "all_options": {
+        "A": "Investment in education, technical skills training, and healthcare to enhance workers' productive capacity",
+        "B": "Purchasing heavy industrial machinery from overseas manufacturers",
+        "C": "Printing more paper currency to increase the physical money supply",
+        "D": "Constructing commercial office skyscrapers in city centres"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_011",
+      "question_text": "Why is public expenditure on primary and preventive healthcare considered an investment in human capital rather than mere consumption?",
+      "correct_option": "A",
+      "correct_text": "A healthy workforce reduces absenteeism, increases worker stamina, and enhances overall labor productivity",
+      "target_dist_key": "B",
+      "target_dist_text": "Hospitals generate direct export royalty revenues for the central bank",
+      "all_options": {
+        "A": "A healthy workforce reduces absenteeism, increases worker stamina, and enhances overall labor productivity",
+        "B": "Hospitals generate direct export royalty revenues for the central bank",
+        "C": "It eliminates the need for pharmaceutical manufacturing companies",
+        "D": "It guarantees that all citizens live to be over one hundred years old"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_012",
+      "question_text": "In distinguishing between physical capital and human capital:",
+      "correct_option": "D",
+      "correct_text": "Physical capital consists of tangible tools and buildings, while human capital is embodied in human knowledge and health",
+      "target_dist_key": "B",
+      "target_dist_text": "Physical capital appreciates with age while human capital never depreciates",
+      "all_options": {
+        "A": "Physical capital requires no maintenance or replacement",
+        "B": "Physical capital appreciates with age while human capital never depreciates",
+        "C": "Human capital can be mortgaged directly as bank collateral",
+        "D": "Physical capital consists of tangible tools and buildings, while human capital is embodied in human knowledge and health"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_013",
+      "question_text": "Crude petroleum was first discovered in commercial quantities in Nigeria in 1956 at:",
+      "correct_option": "D",
+      "correct_text": "Oloibiri (in present-day Bayelsa State)",
+      "target_dist_key": "A",
+      "target_dist_text": "Eket (in Akwa Ibom State)",
+      "all_options": {
+        "A": "Eket (in Akwa Ibom State)",
+        "B": "Warri (in Delta State)",
+        "C": "Bonny (in Rivers State)",
+        "D": "Oloibiri (in present-day Bayelsa State)"
+      }
+    },
+    {
+      "id": "Q_SS3_ECO_015",
+      "question_text": "In the petroleum industry, the 'upstream sector' refers specifically to:",
+      "correct_option": "C",
+      "correct_text": "Exploration, drilling, and crude oil extraction activities",
+      "target_dist_key": "B",
+      "target_dist_text": "Retail sale of petrol (PMS) at municipal filling stations",
+      "all_options": {
+        "A": "Petrochemical plastic packaging manufacturing",
+        "B": "Retail sale of petrol (PMS) at municipal filling stations",
+        "C": "Exploration, drilling, and crude oil extraction activities",
+        "D": "Haulage of kerosene in road tanker trucks"
+      }
+    }
+  ],
+  "Financial Accounting": [
+    {
+      "id": "Q_SS3_ACC_002",
+      "question_text": "The document sent by a consignor to the consignee stating the quantity, description, and estimated price of goods forwarded is a:",
+      "correct_option": "A",
+      "correct_text": "Pro-forma invoice",
+      "target_dist_key": "B",
+      "target_dist_text": "Account Sales",
+      "all_options": {
+        "A": "Pro-forma invoice",
+        "B": "Account Sales",
+        "C": "Credit note",
+        "D": "Debit note"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_003",
+      "question_text": "An extra commission paid by a consignor to a consignee who guarantees to bear the risk of bad debts on credit sales is called:",
+      "correct_option": "A",
+      "correct_text": "Del credere commission",
+      "target_dist_key": "C",
+      "target_dist_text": "Overriding commission",
+      "all_options": {
+        "A": "Del credere commission",
+        "B": "Brokerage allowance",
+        "C": "Overriding commission",
+        "D": "Cash discount"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_005",
+      "question_text": "A fundamental difference between a consignment transaction and an outright sale of goods is that in a consignment:",
+      "correct_option": "D",
+      "correct_text": "Ownership (title) of the goods remains with the consignor until the goods are sold to third parties",
+      "target_dist_key": "C",
+      "target_dist_text": "The consignee is personally liable to pay for all goods immediately upon receipt",
+      "all_options": {
+        "A": "The consignor cannot demand unsold goods back",
+        "B": "Ownership transfers immediately upon dispatch of the goods from the warehouse",
+        "C": "The consignee is personally liable to pay for all goods immediately upon receipt",
+        "D": "Ownership (title) of the goods remains with the consignor until the goods are sold to third parties"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_008",
+      "question_text": "How is the value of unsold consignment stock calculated at the close of an accounting period?",
+      "correct_option": "C",
+      "correct_text": "Cost of unsold goods plus proportionate share of non-recurring consignor and consignee expenses",
+      "target_dist_key": "A",
+      "target_dist_text": "Selling price of unsold goods plus all selling advertising expenses",
+      "all_options": {
+        "A": "Selling price of unsold goods plus all selling advertising expenses",
+        "B": "Total original invoice price minus total cash received from sales",
+        "C": "Cost of unsold goods plus proportionate share of non-recurring consignor and consignee expenses",
+        "D": "Cost of goods minus del credere commission deducted"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_009",
+      "question_text": "If a Consignment Account in the consignor's ledger shows total credit entries of N1,500,000 and total debit entries of N1,150,000, the difference of N350,000 represents:",
+      "correct_option": "A",
+      "correct_text": "Net profit on consignment transferred to Profit and Loss Account",
+      "target_dist_key": "B",
+      "target_dist_text": "Net loss on consignment debited to Consignee Account",
+      "all_options": {
+        "A": "Net profit on consignment transferred to Profit and Loss Account",
+        "B": "Net loss on consignment debited to Consignee Account",
+        "C": "Trade discount allowed to credit buyers",
+        "D": "Balance of cash in transit"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_010",
+      "question_text": "At the end of the trading period, the balance on the 'Goods Sent on Consignment Account' in the consignor's ledger is transferred to the:",
+      "correct_option": "A",
+      "correct_text": "Trading Account (reducing cost of purchases)",
+      "target_dist_key": "B",
+      "target_dist_text": "Balance Sheet under current liabilities",
+      "all_options": {
+        "A": "Trading Account (reducing cost of purchases)",
+        "B": "Balance Sheet under current liabilities",
+        "C": "Consignee Personal Account",
+        "D": "General Reserve Account"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_011",
+      "question_text": "A joint venture in financial accounting is best described as a:",
+      "correct_option": "D",
+      "correct_text": "Temporary partnership formed between two or more parties for a specific commercial project",
+      "target_dist_key": "B",
+      "target_dist_text": "Permanent public limited liability company registered with CAC",
+      "all_options": {
+        "A": "Sole proprietorship operating through retail agents",
+        "B": "Permanent public limited liability company registered with CAC",
+        "C": "Statutory corporation established by an act of parliament",
+        "D": "Temporary partnership formed between two or more parties for a specific commercial project"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_012",
+      "question_text": "A major difference between a joint venture and a standard partnership is that a joint venture:",
+      "correct_option": "B",
+      "correct_text": "Automatically dissolves upon the completion of the specific venture without formal winding up",
+      "target_dist_key": "A",
+      "target_dist_text": "Must register a permanent corporate business name with the Corporate Affairs Commission",
+      "all_options": {
+        "A": "Must register a permanent corporate business name with the Corporate Affairs Commission",
+        "B": "Automatically dissolves upon the completion of the specific venture without formal winding up",
+        "C": "Never shares profits or losses among the participating venturers",
+        "D": "Is prohibited by law from engaging in international import trade"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_013",
+      "question_text": "When venturers do not maintain a separate set of ledger books, a combined working account prepared to ascertain the overall venture profit or loss is the:",
+      "correct_option": "A",
+      "correct_text": "Memorandum Joint Venture Account",
+      "target_dist_key": "C",
+      "target_dist_text": "Appropriation Account",
+      "all_options": {
+        "A": "Memorandum Joint Venture Account",
+        "B": "Realization Account",
+        "C": "Appropriation Account",
+        "D": "Revaluation Account"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_014",
+      "question_text": "In the books of co-venturer Audu, what is the entry to record goods supplied by Audu from his own business stock into the joint venture?",
+      "correct_option": "A",
+      "correct_text": "Debit Joint Venture with Bello Account and Credit Purchases Account",
+      "target_dist_key": "D",
+      "target_dist_text": "Debit Bello Personal Account and Credit Inventory Account",
+      "all_options": {
+        "A": "Debit Joint Venture with Bello Account and Credit Purchases Account",
+        "B": "Debit Purchases Account and Credit Sales Account",
+        "C": "Debit Bank Account and Credit Joint Venture Account",
+        "D": "Debit Bello Personal Account and Credit Inventory Account"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_017",
+      "question_text": "The document issued by an architect or supervising civil engineer verifying the monetary value of contract work completed to date is the:",
+      "correct_option": "C",
+      "correct_text": "Architect's Certificate (or Work Certified)",
+      "target_dist_key": "B",
+      "target_dist_text": "Bill of Quantities",
+      "all_options": {
+        "A": "Tender quotation",
+        "B": "Bill of Quantities",
+        "C": "Architect's Certificate (or Work Certified)",
+        "D": "Waybill receipt"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_020",
+      "question_text": "Why do contract accounting rules recognize only a prudent fraction of notional profit into the Profit and Loss Account for uncompleted long-term contracts?",
+      "correct_option": "C",
+      "correct_text": "To adhere to the prudence concept and guard against future cost overruns or unforeseen contract losses",
+      "target_dist_key": "A",
+      "target_dist_text": "To ensure that contract workers receive lower monthly salaries",
+      "all_options": {
+        "A": "To ensure that contract workers receive lower monthly salaries",
+        "B": "To minimize local municipal water utility tariffs",
+        "C": "To adhere to the prudence concept and guard against future cost overruns or unforeseen contract losses",
+        "D": "To avoid declaring business ownership to the tax authorities"
+      }
+    },
+    {
+      "id": "Q_SS3_ACC_021",
+      "question_text": "The primary objective of preparing Departmental Accounts in a large retail business is to:",
+      "correct_option": "D",
+      "correct_text": "Ascertain the individual trading results and profitability of each department",
+      "target_dist_key": "B",
+      "target_dist_text": "Calculate the personal income tax of all departmental store cashiers",
+      "all_options": {
+        "A": "Combine all business revenue directly with the national treasury",
+        "B": "Calculate the personal income tax of all departmental store cashiers",
+        "C": "Eliminate the need for end-of-year physical stocktaking",
+        "D": "Ascertain the individual trading results and profitability of each department"
+      }
+    }
+  ],
+  "Commerce": [
+    {
+      "id": "Q_SS3_COM_003",
+      "question_text": "How did the Nigerian Enterprises Promotion Acts (Indigenization Decrees) of 1972 and 1977 accelerate the growth of the Nigerian capital market?",
+      "correct_option": "A",
+      "correct_text": "By compelling foreign-owned companies to offer equity shares to the Nigerian public on the stock exchange",
+      "target_dist_key": "C",
+      "target_dist_text": "By prohibiting private corporations from selling shares to the public",
+      "all_options": {
+        "A": "By compelling foreign-owned companies to offer equity shares to the Nigerian public on the stock exchange",
+        "B": "By closing down all foreign embassies and banks in Lagos",
+        "C": "By prohibiting private corporations from selling shares to the public",
+        "D": "By abolishing all corporate dividend payouts"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_004",
+      "question_text": "The apex government regulatory body established by law to oversee, regulate, and protect investors in the Nigerian capital market is the:",
+      "correct_option": "B",
+      "correct_text": "Securities and Exchange Commission (SEC)",
+      "target_dist_key": "C",
+      "target_dist_text": "Corporate Affairs Commission (CAC)",
+      "all_options": {
+        "A": "Central Bank of Nigeria (CBN)",
+        "B": "Securities and Exchange Commission (SEC)",
+        "C": "Corporate Affairs Commission (CAC)",
+        "D": "Nigeria Customs Service (NCS)"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_007",
+      "question_text": "In stock market terminology, a 'Stag' is a speculator who:",
+      "correct_option": "B",
+      "correct_text": "Applies for new shares in an Initial Public Offering (IPO) intending to sell immediately at a premium when trading begins",
+      "target_dist_key": "A",
+      "target_dist_text": "Sells borrowed shares hoping to buy them back after a severe market crash",
+      "all_options": {
+        "A": "Sells borrowed shares hoping to buy them back after a severe market crash",
+        "B": "Applies for new shares in an Initial Public Offering (IPO) intending to sell immediately at a premium when trading begins",
+        "C": "Acts exclusively as a licensed stockbroker for government bonds",
+        "D": "Underwrites bank loans for failing industrial firms"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_009",
+      "question_text": "The Second Tier Securities Market (SSM) was established by the Nigerian Stock Exchange in 1985 to assist:",
+      "correct_option": "D",
+      "correct_text": "Small and medium-scale indigenous enterprises (SMEs) to raise long-term capital",
+      "target_dist_key": "C",
+      "target_dist_text": "Foreign commercial banks to open overseas offshore branches",
+      "all_options": {
+        "A": "State governments to borrow money from the IMF",
+        "B": "Multinational oil companies to avoid corporate taxes",
+        "C": "Foreign commercial banks to open overseas offshore branches",
+        "D": "Small and medium-scale indigenous enterprises (SMEs) to raise long-term capital"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_010",
+      "question_text": "A key relaxation of listing rules granted to companies seeking admission into the Second Tier Securities Market is that:",
+      "correct_option": "C",
+      "correct_text": "They require a shorter trading track record (3 years instead of 5 years) and lower paid-up capital",
+      "target_dist_key": "D",
+      "target_dist_text": "They can refuse to pay dividends to their shareholders permanently",
+      "all_options": {
+        "A": "They are allowed to issue shares without registering with the SEC",
+        "B": "They are completely exempt from publishing annual audited accounts",
+        "C": "They require a shorter trading track record (3 years instead of 5 years) and lower paid-up capital",
+        "D": "They can refuse to pay dividends to their shareholders permanently"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_012",
+      "question_text": "Which of the following is a major benefit that an indigenous Nigerian company derives from listing on the SSM?",
+      "correct_option": "B",
+      "correct_text": "Enhanced corporate prestige, increased access to public equity capital, and improved liquidity for shares",
+      "target_dist_key": "A",
+      "target_dist_text": "Automatic legal immunity from all commercial lawsuits",
+      "all_options": {
+        "A": "Automatic legal immunity from all commercial lawsuits",
+        "B": "Enhanced corporate prestige, increased access to public equity capital, and improved liquidity for shares",
+        "C": "Exemption from paying import tariffs at seaports",
+        "D": "Free supply of electricity from the national grid"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_013",
+      "question_text": "What happens to a successful company listed on the Second Tier Securities Market that expands and meets all Main Board requirements?",
+      "correct_option": "C",
+      "correct_text": "It can be elevated (graduated) to the First Tier (Main Board) of the stock exchange",
+      "target_dist_key": "A",
+      "target_dist_text": "It is taken over compulsorily by the Federal Ministry of Commerce",
+      "all_options": {
+        "A": "It is taken over compulsorily by the Federal Ministry of Commerce",
+        "B": "It is immediately liquidated and its assets auctioned",
+        "C": "It can be elevated (graduated) to the First Tier (Main Board) of the stock exchange",
+        "D": "It loses its legal corporate status"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_014",
+      "question_text": "Trading in shares of companies listed on the SSM is conducted by:",
+      "correct_option": "B",
+      "correct_text": "Licensed dealing member stockbrokers on the trading floor/engine of the exchange",
+      "target_dist_key": "A",
+      "target_dist_text": "Municipal tax revenue collectors at street markets",
+      "all_options": {
+        "A": "Municipal tax revenue collectors at street markets",
+        "B": "Licensed dealing member stockbrokers on the trading floor/engine of the exchange",
+        "C": "Traditional palace messengers",
+        "D": "Commercial commercial bus drivers at motor parks"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_015",
+      "question_text": "A major challenge that historically limited the number of indigenous Nigerian businesses listing on the SSM was the:",
+      "correct_option": "D",
+      "correct_text": "Reluctance of sole and family business founders to dilute ownership control and disclose financial records",
+      "target_dist_key": "B",
+      "target_dist_text": "Complete absence of commercial investors willing to buy shares",
+      "all_options": {
+        "A": "Requirement that all shares must be traded in British Pounds",
+        "B": "Complete absence of commercial investors willing to buy shares",
+        "C": "Statutory prohibition of private enterprise in Nigeria",
+        "D": "Reluctance of sole and family business founders to dilute ownership control and disclose financial records"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_016",
+      "question_text": "In contrasting the First Tier (Main Board) with the Second Tier Securities Market (SSM), the Main Board requires:",
+      "correct_option": "C",
+      "correct_text": "Higher minimum share capital, 5 years audited accounts, and at least 20% public float",
+      "target_dist_key": "D",
+      "target_dist_text": "Trading exclusively in foreign international currencies",
+      "all_options": {
+        "A": "A maximum of only five individual shareholders",
+        "B": "Lower financial standards and no audited records",
+        "C": "Higher minimum share capital, 5 years audited accounts, and at least 20% public float",
+        "D": "Trading exclusively in foreign international currencies"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_017",
+      "question_text": "Which regional trade agreement established in 1975 seeks to eliminate trade barriers and promote economic union in West Africa?",
+      "correct_option": "A",
+      "correct_text": "ECOWAS (Economic Community of West African States)",
+      "target_dist_key": "D",
+      "target_dist_text": "ASEAN",
+      "all_options": {
+        "A": "ECOWAS (Economic Community of West African States)",
+        "B": "OPEC",
+        "C": "NAFTA",
+        "D": "ASEAN"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_019",
+      "question_text": "The ECOWAS Trade Liberalization Scheme (ETLS) was introduced primarily to:",
+      "correct_option": "B",
+      "correct_text": "Allow originating goods and industrial products to move duty-free and quota-free across West Africa",
+      "target_dist_key": "C",
+      "target_dist_text": "Ban commercial passenger road transport between Nigeria and Benin Republic",
+      "all_options": {
+        "A": "Impose prohibitive tariffs on agricultural trade between member states",
+        "B": "Allow originating goods and industrial products to move duty-free and quota-free across West Africa",
+        "C": "Ban commercial passenger road transport between Nigeria and Benin Republic",
+        "D": "Nationalize all foreign maritime shipping ports"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_020",
+      "question_text": "A major economic hurdle confronting full monetary union and the launch of the proposed single West African currency (Eco) is:",
+      "correct_option": "C",
+      "correct_text": "Divergent national macroeconomic inflation rates, fiscal deficit levels, and external reserve variations",
+      "target_dist_key": "B",
+      "target_dist_text": "Complete refusal of member citizens to engage in regional trade",
+      "all_options": {
+        "A": "Total lack of electronic banking technology in West Africa",
+        "B": "Complete refusal of member citizens to engage in regional trade",
+        "C": "Divergent national macroeconomic inflation rates, fiscal deficit levels, and external reserve variations",
+        "D": "Prohibition of currency exchange by the World Bank"
+      }
+    },
+    {
+      "id": "Q_SS3_COM_021",
+      "question_text": "A contract in commercial law is defined as:",
+      "correct_option": "D",
+      "correct_text": "An agreement between two or more competent parties that creates legally binding obligations enforceable by law",
+      "target_dist_key": "A",
+      "target_dist_text": "An administrative order issued by a commercial trade union",
+      "all_options": {
+        "A": "An administrative order issued by a commercial trade union",
+        "B": "A casual social promise made among family members at home",
+        "C": "An informal friendly chat between trading competitors",
+        "D": "An agreement between two or more competent parties that creates legally binding obligations enforceable by law"
+      }
+    }
+  ],
+  "Marketing": [
+    {
+      "id": "Q_SS3_MKT_001",
+      "question_text": "International marketing involves:",
+      "correct_option": "D",
+      "correct_text": "Designing, pricing, promoting, and directing the flow of goods and services to consumers across national borders",
+      "target_dist_key": "B",
+      "target_dist_text": "Selling agricultural produce exclusively at rural village weekly markets",
+      "all_options": {
+        "A": "Prohibiting foreign consumers from purchasing locally manufactured items",
+        "B": "Selling agricultural produce exclusively at rural village weekly markets",
+        "C": "Limiting product distribution strictly to state capitals within Nigeria",
+        "D": "Designing, pricing, promoting, and directing the flow of goods and services to consumers across national borders"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_002",
+      "question_text": "A primary driving reason why manufacturing businesses expand into international markets is to:",
+      "correct_option": "A",
+      "correct_text": "Overcome domestic market saturation and achieve larger global sales turnover",
+      "target_dist_key": "C",
+      "target_dist_text": "Ensure that local domestic buyers cannot access their products",
+      "all_options": {
+        "A": "Overcome domestic market saturation and achieve larger global sales turnover",
+        "B": "Pay multiple foreign fines to international regulatory bodies",
+        "C": "Ensure that local domestic buyers cannot access their products",
+        "D": "Increase shipping loss overheads indefinitely"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_004",
+      "question_text": "Which environmental factor must international marketers analyze that does not typically exist in purely domestic marketing?",
+      "correct_option": "A",
+      "correct_text": "Foreign exchange currency volatility, international trade tariffs, and diverse cultural values",
+      "target_dist_key": "B",
+      "target_dist_text": "Internal retail shelf arrangements in grocery shops",
+      "all_options": {
+        "A": "Foreign exchange currency volatility, international trade tariffs, and diverse cultural values",
+        "B": "Internal retail shelf arrangements in grocery shops",
+        "C": "Delivery van engine horsepower ratings",
+        "D": "Warehouse cleaning schedules"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_005",
+      "question_text": "How does engaging in international marketing directly benefit the national economy of Nigeria?",
+      "correct_option": "C",
+      "correct_text": "It generates valuable foreign exchange reserves and diversifies national export revenues",
+      "target_dist_key": "B",
+      "target_dist_text": "It eliminates the need for domestic banks to maintain cash balances",
+      "all_options": {
+        "A": "It closes down domestic ports and road networks",
+        "B": "It eliminates the need for domestic banks to maintain cash balances",
+        "C": "It generates valuable foreign exchange reserves and diversifies national export revenues",
+        "D": "It encourages local citizens to stop producing staple food crops"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_006",
+      "question_text": "At the firm level, international marketing enables manufacturing companies to achieve economies of scale by:",
+      "correct_option": "C",
+      "correct_text": "Expanding production volumes to serve global demand, thereby lowering average cost per unit",
+      "target_dist_key": "B",
+      "target_dist_text": "Hiring fewer factory workers while doubling administrative overheads",
+      "all_options": {
+        "A": "Discarding surplus finished products into the ocean",
+        "B": "Hiring fewer factory workers while doubling administrative overheads",
+        "C": "Expanding production volumes to serve global demand, thereby lowering average cost per unit",
+        "D": "Renting expensive foreign offices in every world city"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_007",
+      "question_text": "How can entering the international market help extend the life cycle of a product facing maturity or decline in its home market?",
+      "correct_option": "B",
+      "correct_text": "By introducing the product to developing overseas markets where demand is in its early growth stage",
+      "target_dist_key": "A",
+      "target_dist_text": "By changing the chemical formulation to make it unsafe for consumers",
+      "all_options": {
+        "A": "By changing the chemical formulation to make it unsafe for consumers",
+        "B": "By introducing the product to developing overseas markets where demand is in its early growth stage",
+        "C": "By doubling domestic retail prices to force buyers away",
+        "D": "By halting all factory manufacturing immediately"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_008",
+      "question_text": "A domestic market differs fundamentally from an international market in that domestic marketing:",
+      "correct_option": "C",
+      "correct_text": "Operates within a single legal, political, monetary, and cultural environment",
+      "target_dist_key": "B",
+      "target_dist_text": "Requires documentation through international consular letters of credit",
+      "all_options": {
+        "A": "Is subject to maritime high-seas pirate insurance laws",
+        "B": "Requires documentation through international consular letters of credit",
+        "C": "Operates within a single legal, political, monetary, and cultural environment",
+        "D": "Can only accept payment in gold bullion bars"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_010",
+      "question_text": "A financial commitment issued by a buyer's bank guaranteeing that payment will be made to an overseas exporter upon presentation of specified shipping documents is a:",
+      "correct_option": "A",
+      "correct_text": "Letter of Credit (L/C)",
+      "target_dist_key": "C",
+      "target_dist_text": "Credit Card Voucher",
+      "all_options": {
+        "A": "Letter of Credit (L/C)",
+        "B": "Promissory Bond",
+        "C": "Credit Card Voucher",
+        "D": "Blank Cheque"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_011",
+      "question_text": "Which specialized federal agency in Nigeria is charged with promoting and facilitating the export of non-oil commodities?",
+      "correct_option": "C",
+      "correct_text": "NEPC (Nigerian Export Promotion Council)",
+      "target_dist_key": "D",
+      "target_dist_text": "NUPRC",
+      "all_options": {
+        "A": "NDLEA",
+        "B": "NEMA",
+        "C": "NEPC (Nigerian Export Promotion Council)",
+        "D": "NUPRC"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_012",
+      "question_text": "In international trade logistics, the price quotation term 'CIF' (Cost, Insurance, and Freight) means that:",
+      "correct_option": "D",
+      "correct_text": "The seller pays the cost of the goods, marine transit insurance, and freight shipping charges to the destination port",
+      "target_dist_key": "B",
+      "target_dist_text": "The buyer assumes all transportation and insurance costs starting from the seller's factory gate",
+      "all_options": {
+        "A": "The cargo must be paid for in cash on delivery at the seller's warehouse",
+        "B": "The buyer assumes all transportation and insurance costs starting from the seller's factory gate",
+        "C": "The goods are shipped without transit insurance coverage",
+        "D": "The seller pays the cost of the goods, marine transit insurance, and freight shipping charges to the destination port"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_015",
+      "question_text": "Spreading sales operations across several international country markets helps a commercial company mitigate risk by:",
+      "correct_option": "D",
+      "correct_text": "Ensuring that an economic recession in one country is balanced by profitable sales in another",
+      "target_dist_key": "C",
+      "target_dist_text": "Allowing the firm to evade international trademark copyright laws",
+      "all_options": {
+        "A": "Ensuring that the company pays zero taxes worldwide",
+        "B": "Eliminating all marketing and advertising budgets",
+        "C": "Allowing the firm to evade international trademark copyright laws",
+        "D": "Ensuring that an economic recession in one country is balanced by profitable sales in another"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_016",
+      "question_text": "Before deciding to enter a wider foreign market, a marketing management team must perform PESTLE analysis, which examines:",
+      "correct_option": "C",
+      "correct_text": "Political, Economic, Social, Technological, Legal, and Environmental factors",
+      "target_dist_key": "A",
+      "target_dist_text": "Personnel, Equipment, Salinity, Transport, Location, and Electricity",
+      "all_options": {
+        "A": "Personnel, Equipment, Salinity, Transport, Location, and Electricity",
+        "B": "Packaging, Exporting, Shipping, Taxation, Labeling, and Enterprise",
+        "C": "Political, Economic, Social, Technological, Legal, and Environmental factors",
+        "D": "Pricing, Estimation, Sales, Tracking, Loyalty, and Earnings"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_017",
+      "question_text": "A prominent monetary feature of international marketing that distinguishes it from domestic marketing is:",
+      "correct_option": "D",
+      "correct_text": "Transactions involve multiple foreign currencies with fluctuating exchange rates",
+      "target_dist_key": "C",
+      "target_dist_text": "The use of cowrie shells as the sole acceptable legal tender",
+      "all_options": {
+        "A": "All goods must be given out for free without payment",
+        "B": "Complete absence of commercial retail banks",
+        "C": "The use of cowrie shells as the sole acceptable legal tender",
+        "D": "Transactions involve multiple foreign currencies with fluctuating exchange rates"
+      }
+    },
+    {
+      "id": "Q_SS3_MKT_019",
+      "question_text": "Non-tariff barriers that impede international trade include:",
+      "correct_option": "B",
+      "correct_text": "Import quotas, complex customs clearance documentation, and strict technical product standards",
+      "target_dist_key": "D",
+      "target_dist_text": "Installation of submarine fibre-optic broadband cables",
+      "all_options": {
+        "A": "Universal adoption of the English language worldwide",
+        "B": "Import quotas, complex customs clearance documentation, and strict technical product standards",
+        "C": "Construction of modern container seaport terminals",
+        "D": "Installation of submarine fibre-optic broadband cables"
+      }
+    }
+  ],
+  "Digital Technologies": [
+    {
+      "id": "Q_SS3_DGT_005",
+      "question_text": "In computer programming, a self-contained block of reusable code designed to perform a specific task and optionally return a value is a:",
+      "correct_option": "D",
+      "correct_text": "Function (or subroutine)",
+      "target_dist_key": "A",
+      "target_dist_text": "Source indentation",
+      "all_options": {
+        "A": "Source indentation",
+        "B": "Global comment",
+        "C": "Compilation error",
+        "D": "Function (or subroutine)"
+      }
+    },
+    {
+      "id": "Q_SS3_DGT_007",
+      "question_text": "In modular programming, the difference between 'passing by value' and 'passing by reference' when invoking a function is that:",
+      "correct_option": "D",
+      "correct_text": "Passing by value sends a copy of the variable, while passing by reference passes the memory address allowing changes to the original variable",
+      "target_dist_key": "C",
+      "target_dist_text": "Passing by reference causes an immediate system memory crash",
+      "all_options": {
+        "A": "Passing by value requires internet connection to execute",
+        "B": "Passing by value converts the variable into a string",
+        "C": "Passing by reference causes an immediate system memory crash",
+        "D": "Passing by value sends a copy of the variable, while passing by reference passes the memory address allowing changes to the original variable"
+      }
+    },
+    {
+      "id": "Q_SS3_DGT_010",
+      "question_text": "The OOP mechanism that bundles data and methods together inside a class while restricting direct outside access to internal object state is:",
+      "correct_option": "A",
+      "correct_text": "Encapsulation",
+      "target_dist_key": "C",
+      "target_dist_text": "Compilation",
+      "all_options": {
+        "A": "Encapsulation",
+        "B": "Inheritance",
+        "C": "Compilation",
+        "D": "Iteration"
+      }
+    },
+    {
+      "id": "Q_SS3_DGT_012",
+      "question_text": "Polymorphism in Object-Oriented Programming allows:",
+      "correct_option": "A",
+      "correct_text": "Different classes to implement methods with the same name, responding appropriately according to their specific object type",
+      "target_dist_key": "D",
+      "target_dist_text": "Hardware RAM to retain data permanently after power outage",
+      "all_options": {
+        "A": "Different classes to implement methods with the same name, responding appropriately according to their specific object type",
+        "B": "A computer to run without installing an operating system",
+        "C": "All software programs to compile without syntax checking",
+        "D": "Hardware RAM to retain data permanently after power outage"
+      }
+    },
+    {
+      "id": "Q_SS3_DGT_013",
+      "question_text": "The very first phase in the classical Software Development Life Cycle (SDLC) is:",
+      "correct_option": "B",
+      "correct_text": "Requirement gathering and analysis",
+      "target_dist_key": "A",
+      "target_dist_text": "Source code writing (coding)",
+      "all_options": {
+        "A": "Source code writing (coding)",
+        "B": "Requirement gathering and analysis",
+        "C": "User acceptance testing",
+        "D": "Software retirement"
+      }
+    },
+    {
+      "id": "Q_SS3_DGT_015",
+      "question_text": "In modern software engineering, the Agile methodology is favored over the Waterfall model primarily because Agile:",
+      "correct_option": "D",
+      "correct_text": "Delivers software in short iterative sprints, adapting rapidly to changing user requirements",
+      "target_dist_key": "A",
+      "target_dist_text": "Guarantees that no errors or bugs will ever exist in the program",
+      "all_options": {
+        "A": "Guarantees that no errors or bugs will ever exist in the program",
+        "B": "Eliminates all software testing and debugging stages",
+        "C": "Does not require human software programmers to write code",
+        "D": "Delivers software in short iterative sprints, adapting rapidly to changing user requirements"
+      }
+    },
+    {
+      "id": "Q_SS3_DGT_018",
+      "question_text": "Which network protocol automatically assigns dynamic IP addresses and network configuration settings to devices connected to a network?",
+      "correct_option": "C",
+      "correct_text": "DHCP (Dynamic Host Configuration Protocol)",
+      "target_dist_key": "D",
+      "target_dist_text": "SMTP",
+      "all_options": {
+        "A": "FTP",
+        "B": "DNS",
+        "C": "DHCP (Dynamic Host Configuration Protocol)",
+        "D": "SMTP"
+      }
+    },
+    {
+      "id": "Q_SS3_DGT_019",
+      "question_text": "The primary advantage of IPv6 (128-bit address space) over IPv4 (32-bit address space) is that IPv6:",
+      "correct_option": "A",
+      "correct_text": "Provides an astronomically larger pool of unique IP addresses to accommodate billions of connected devices",
+      "target_dist_key": "B",
+      "target_dist_text": "Eliminates the need for physical network cabling entirely",
+      "all_options": {
+        "A": "Provides an astronomically larger pool of unique IP addresses to accommodate billions of connected devices",
+        "B": "Eliminates the need for physical network cabling entirely",
+        "C": "Increases computer CPU clock speeds automatically",
+        "D": "Makes all internet passwords unnecessary"
+      }
+    }
+  ]
+}

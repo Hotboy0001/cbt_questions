@@ -1,0 +1,199 @@
+{
+  "summary": {
+    "total_matches_audited": 11,
+    "exact_duplicates": 0,
+    "same_template_changed_numbers": 0,
+    "same_template_changed_words": 0,
+    "same_concept_different_task": 5,
+    "false_positives": 6
+  },
+  "findings": [
+    {
+      "ratio": 0.65,
+      "classification": "SAME_CONCEPT_DIFFERENT_TASK",
+      "reason": "Both reference 1999 Constitution, but test distinct civic provisions.",
+      "q1": {
+        "class": "SS1",
+        "subject": "Citizenship and Heritage Studies",
+        "id": "Q_SS1_CHS_006",
+        "text": "Under the 1999 Constitution of the Federal Republic of Nigeria, which chapter explicitly defines citizenship?"
+      },
+      "q2": {
+        "class": "SS2",
+        "subject": "Citizenship and Heritage Studies",
+        "id": "Q_SS2_CHS_001",
+        "text": "What does the supremacy of the 1999 Constitution of the Federal Republic of Nigeria imply?"
+      }
+    },
+    {
+      "ratio": 0.65,
+      "classification": "FALSE_POSITIVE",
+      "reason": "Lexical similarity caused by common introductory framing phrases.",
+      "q1": {
+        "class": "SS1",
+        "subject": "English Language",
+        "id": "Q_SS1_ENG_008",
+        "text": "Which of the following words contains the voiceless dental fricative sound /\u03b8/ as in 'think'?"
+      },
+      "q2": {
+        "class": "SS2",
+        "subject": "English Language",
+        "id": "Q_SS2_ENG_003",
+        "text": "Which of the following consonant sounds is a voiced labiodental fricative?"
+      }
+    },
+    {
+      "ratio": 0.7,
+      "classification": "FALSE_POSITIVE",
+      "reason": "Lexical similarity caused by common introductory framing phrases.",
+      "q1": {
+        "class": "SS1",
+        "subject": "English Language",
+        "id": "Q_SS1_ENG_014",
+        "text": "Which of the following words contains a consonant sound followed by the glide /w/?"
+      },
+      "q2": {
+        "class": "SS3",
+        "subject": "English Language",
+        "id": "Q_SS3_ENG_026",
+        "text": "Which of the following words contains a three-consonant cluster at the initial position?"
+      }
+    },
+    {
+      "ratio": 0.66,
+      "classification": "FALSE_POSITIVE",
+      "reason": "Lexical similarity caused by common introductory framing phrases.",
+      "q1": {
+        "class": "SS1",
+        "subject": "English Language",
+        "id": "Q_SS1_ENG_026",
+        "text": "Which of the following sentences correctly demonstrates the nominalization of the verb 'destroy'?"
+      },
+      "q2": {
+        "class": "SS2",
+        "subject": "English Language",
+        "id": "Q_SS2_ENG_021",
+        "text": "Which of the following sentences correctly applies the plural form of the compound noun 'mother-in-law'?"
+      }
+    },
+    {
+      "ratio": 0.71,
+      "classification": "SAME_CONCEPT_DIFFERENT_TASK",
+      "reason": "Both address concept 'inequality', but test distinct operations or grade-level competencies.",
+      "q1": {
+        "class": "SS1",
+        "subject": "Further Mathematics",
+        "id": "Q_SS1_FMT_016",
+        "text": "Solve the inequality: 3x - 4 < 11:"
+      },
+      "q2": {
+        "class": "SS3",
+        "subject": "Further Mathematics",
+        "id": "Q_SS3_FMT_001",
+        "text": "Solve the quadratic inequality: x^2 - 5x + 6 < 0."
+      }
+    },
+    {
+      "ratio": 0.68,
+      "classification": "SAME_CONCEPT_DIFFERENT_TASK",
+      "reason": "Both address concept 'inequality', but test distinct operations or grade-level competencies.",
+      "q1": {
+        "class": "SS1",
+        "subject": "Further Mathematics",
+        "id": "Q_SS1_FMT_016",
+        "text": "Solve the inequality: 3x - 4 < 11:"
+      },
+      "q2": {
+        "class": "SS3",
+        "subject": "Further Mathematics",
+        "id": "Q_SS3_FMT_003",
+        "text": "Solve the rational inequality: (x - 1) / (x + 3) > 0."
+      }
+    },
+    {
+      "ratio": 0.81,
+      "classification": "SAME_CONCEPT_DIFFERENT_TASK",
+      "reason": "Both address concept 'inequality', but test distinct operations or grade-level competencies.",
+      "q1": {
+        "class": "SS1",
+        "subject": "Further Mathematics",
+        "id": "Q_SS1_FMT_016",
+        "text": "Solve the inequality: 3x - 4 < 11:"
+      },
+      "q2": {
+        "class": "SS3",
+        "subject": "Further Mathematics",
+        "id": "Q_SS3_FMT_006",
+        "text": "Solve the inequality: (2x + 1) / (x - 2) <= 1."
+      }
+    },
+    {
+      "ratio": 0.65,
+      "classification": "FALSE_POSITIVE",
+      "reason": "Lexical similarity caused by common introductory framing phrases.",
+      "q1": {
+        "class": "SS1",
+        "subject": "Further Mathematics",
+        "id": "Q_SS1_FMT_019",
+        "text": "Find the range of values of x satisfying: -3 \u2264 2x + 1 < 7:"
+      },
+      "q2": {
+        "class": "SS3",
+        "subject": "Further Mathematics",
+        "id": "Q_SS3_FMT_002",
+        "text": "Find the range of values of x for which x^2 - 16 >= 0."
+      }
+    },
+    {
+      "ratio": 0.66,
+      "classification": "SAME_CONCEPT_DIFFERENT_TASK",
+      "reason": "Both address concept 'quadratic', but test distinct operations or grade-level competencies.",
+      "q1": {
+        "class": "SS2",
+        "subject": "Further Mathematics",
+        "id": "Q_SS2_FMTH_001",
+        "text": "Find the roots of the quadratic equation 3x\u00b2 - 10x + 3 = 0:"
+      },
+      "q2": {
+        "class": "SS3",
+        "subject": "Further Mathematics",
+        "id": "Q_SS3_FMT_001",
+        "text": "Solve the quadratic inequality: x^2 - 5x + 6 < 0."
+      }
+    },
+    {
+      "ratio": 0.68,
+      "classification": "FALSE_POSITIVE",
+      "reason": "Lexical similarity caused by common introductory framing phrases.",
+      "q1": {
+        "class": "SS1",
+        "subject": "General Mathematics",
+        "id": "Q_SS1_MTH_011",
+        "text": "Express the number 0.000458 in standard form (scientific notation):"
+      },
+      "q2": {
+        "class": "SS2",
+        "subject": "General Mathematics",
+        "id": "Q_SS2_MTH_001",
+        "text": "Evaluate 0.00036 \u00f7 0.09, expressing the result in standard form (scientific notation):"
+      }
+    },
+    {
+      "ratio": 0.67,
+      "classification": "FALSE_POSITIVE",
+      "reason": "Lexical similarity caused by common introductory framing phrases.",
+      "q1": {
+        "class": "SS1",
+        "subject": "General Mathematics",
+        "id": "Q_SS1_MTH_024",
+        "text": "Solve for x in: 2x\u00b2 + 5x - 3 = 0:"
+      },
+      "q2": {
+        "class": "SS2",
+        "subject": "General Mathematics",
+        "id": "Q_SS2_MTH_027",
+        "text": "Solve for x and y: 3x + 2y = 12 and 5x - 2y = 4:"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3987 @@
+{
+  "timestamp": "2026-10-22T21:02:18.144Z",
+  "simulation": {
+    "seeds_per_subject": 1000,
+    "total_subjects": 51,
+    "total_exams_simulated": 51000,
+    "total_questions_selected": 1020000
+  },
+  "mandatory_criteria": {
+    "monotonicity": {
+      "required": true,
+      "passed_subjects": 51,
+      "total_subjects": 51,
+      "rate_percent": 100
+    },
+    "non_zero_late_opportunity": {
+      "required": true,
+      "passed_subjects": 51,
+      "total_subjects": 51,
+      "rate_percent": 100
+    },
+    "max_four_questions_per_week": {
+      "required": true,
+      "passed_subjects": 51,
+      "total_subjects": 51,
+      "rate_percent": 100
+    }
+  },
+  "diagnostic_criteria": {
+    "late_mean_threshold_1_2": {
+      "required": false,
+      "threshold_q_per_wk": 1.2,
+      "passed_subjects": 50,
+      "total_subjects": 51,
+      "rate_percent": 98
+    }
+  },
+  "mandatory_failures": [],
+  "diagnostic_warnings": [
+    "[DIAGNOSTIC ADVISORY] SS3 General Mathematics: Late mean is 1.10 q/wk (< 1.2 advisory guideline). Non-zero opportunity is preserved (min late week appearance = 67.7%)."
+  ],
+  "overall_status": "PASS",
+  "classes": {
+    "SS1": {
+      "class": "SS1",
+      "subjectResults": [
+        {
+          "subject": "Biology",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.91,
+            "mid": 2.43,
+            "late": 1.99
+          },
+          "rawPercentages": {
+            "early": 43.6,
+            "mid": 36.5,
+            "late": 19.9
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 92.5,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3033,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2911,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2780,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2565,
+              "appearances": 989,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2459,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2275,
+              "appearances": 976,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2093,
+              "appearances": 967,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1884,
+              "appearances": 925,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Chemistry",
+          "totalWeeks": 9,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.65,
+            "mid": 2.28,
+            "late": 1.73
+          },
+          "rawPercentages": {
+            "early": 39.8,
+            "mid": 34.2,
+            "late": 26
+          },
+          "avgDistinctWeeks": 8.58,
+          "avgMaxOneWeek": 3.69,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 83.4,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2776,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2660,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2518,
+              "appearances": 978,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2419,
+              "appearances": 983,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2257,
+              "appearances": 972,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2171,
+              "appearances": 962,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2043,
+              "appearances": 944,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1869,
+              "appearances": 922,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 1287,
+              "appearances": 834,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            }
+          }
+        },
+        {
+          "subject": "Physics",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.46,
+            "late": 2
+          },
+          "rawPercentages": {
+            "early": 43.1,
+            "mid": 36.9,
+            "late": 20
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.82,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3050,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2843,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2732,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2625,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2460,
+              "appearances": 981,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2296,
+              "appearances": 974,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2104,
+              "appearances": 960,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1890,
+              "appearances": 940,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Agricultural Science",
+          "totalWeeks": 9,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.68,
+            "mid": 2.27,
+            "late": 1.72
+          },
+          "rawPercentages": {
+            "early": 40.1,
+            "mid": 34.1,
+            "late": 25.8
+          },
+          "avgDistinctWeeks": 8.63,
+          "avgMaxOneWeek": 3.67,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 84.1,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2801,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2704,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2522,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2400,
+              "appearances": 979,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2263,
+              "appearances": 974,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2156,
+              "appearances": 971,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2017,
+              "appearances": 951,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1840,
+              "appearances": 935,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 1297,
+              "appearances": 841,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            }
+          }
+        },
+        {
+          "subject": "General Mathematics",
+          "totalWeeks": 10,
+          "groupCounts": {
+            "early": 3,
+            "mid": 4,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.46,
+            "mid": 1.97,
+            "late": 1.57
+          },
+          "rawPercentages": {
+            "early": 36.9,
+            "mid": 39.5,
+            "late": 23.6
+          },
+          "avgDistinctWeeks": 9.41,
+          "avgMaxOneWeek": 3.51,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 83.5,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2769,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 1995,
+              "appearances": 968,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "3": {
+              "totalSelected": 2617,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 1855,
+              "appearances": 956,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "6": {
+              "totalSelected": 1738,
+              "appearances": 938,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "8": {
+              "totalSelected": 2188,
+              "appearances": 971,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2116,
+              "appearances": 958,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1968,
+              "appearances": 946,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 1416,
+              "appearances": 859,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "12": {
+              "totalSelected": 1338,
+              "appearances": 835,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            }
+          }
+        },
+        {
+          "subject": "Further Mathematics",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.32,
+            "mid": 2.89,
+            "late": 2.35
+          },
+          "rawPercentages": {
+            "early": 33.2,
+            "mid": 43.3,
+            "late": 23.5
+          },
+          "avgDistinctWeeks": 6.93,
+          "avgMaxOneWeek": 3.99,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 96.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3383,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3259,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3077,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2890,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2696,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2454,
+              "appearances": 982,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 2241,
+              "appearances": 968,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "English Language",
+          "totalWeeks": 10,
+          "groupCounts": {
+            "early": 3,
+            "mid": 4,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.28,
+            "mid": 1.88,
+            "late": 1.88
+          },
+          "rawPercentages": {
+            "early": 34.3,
+            "mid": 37.6,
+            "late": 28.2
+          },
+          "avgDistinctWeeks": 9.52,
+          "avgMaxOneWeek": 3.38,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 91.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2867,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2051,
+              "appearances": 976,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "3": {
+              "totalSelected": 1935,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "4": {
+              "totalSelected": 1894,
+              "appearances": 954,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "6": {
+              "totalSelected": 1795,
+              "appearances": 945,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "8": {
+              "totalSelected": 1670,
+              "appearances": 921,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "9": {
+              "totalSelected": 2155,
+              "appearances": 964,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1930,
+              "appearances": 934,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 1922,
+              "appearances": 938,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "12": {
+              "totalSelected": 1781,
+              "appearances": 918,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Literature in English",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.46,
+            "late": 1.99
+          },
+          "rawPercentages": {
+            "early": 43.2,
+            "mid": 36.9,
+            "late": 19.9
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3045,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2878,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2720,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2578,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2471,
+              "appearances": 979,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2329,
+              "appearances": 977,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2108,
+              "appearances": 961,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1871,
+              "appearances": 939,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Christian Religious Studies",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.44,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43.2,
+            "mid": 36.6,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.6,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3004,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2903,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2736,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2617,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2445,
+              "appearances": 984,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2251,
+              "appearances": 959,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2089,
+              "appearances": 965,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1955,
+              "appearances": 946,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Citizenship and Heritage Studies",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.45,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43.2,
+            "mid": 36.7,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.81,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3009,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2848,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2775,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2641,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2463,
+              "appearances": 981,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2233,
+              "appearances": 963,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2088,
+              "appearances": 951,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1943,
+              "appearances": 940,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Government",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.87,
+            "mid": 2.44,
+            "late": 2.03
+          },
+          "rawPercentages": {
+            "early": 43.1,
+            "mid": 36.6,
+            "late": 20.3
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.4,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3000,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2865,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2759,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2637,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2417,
+              "appearances": 978,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2265,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2084,
+              "appearances": 948,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1973,
+              "appearances": 944,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Geography",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.42,
+            "late": 2.05
+          },
+          "rawPercentages": {
+            "early": 43.1,
+            "mid": 36.4,
+            "late": 20.5
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.3,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3032,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2886,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2712,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2590,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2404,
+              "appearances": 979,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2281,
+              "appearances": 967,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2167,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1928,
+              "appearances": 933,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Economics",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.87,
+            "mid": 2.44,
+            "late": 2.03
+          },
+          "rawPercentages": {
+            "early": 43.1,
+            "mid": 36.6,
+            "late": 20.3
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.3,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3017,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2864,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2737,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2649,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2396,
+              "appearances": 984,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2276,
+              "appearances": 980,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2118,
+              "appearances": 961,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1943,
+              "appearances": 943,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Financial Accounting",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.89,
+            "mid": 2.43,
+            "late": 2.03
+          },
+          "rawPercentages": {
+            "early": 43.3,
+            "mid": 36.4,
+            "late": 20.3
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.82,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.6,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3034,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2846,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2776,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2614,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2414,
+              "appearances": 985,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2252,
+              "appearances": 969,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2146,
+              "appearances": 957,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1918,
+              "appearances": 946,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Commerce",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.89,
+            "mid": 2.43,
+            "late": 2.01
+          },
+          "rawPercentages": {
+            "early": 43.4,
+            "mid": 36.4,
+            "late": 20.1
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 95,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3029,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2910,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2745,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2562,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2468,
+              "appearances": 984,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2259,
+              "appearances": 969,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2103,
+              "appearances": 950,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1924,
+              "appearances": 952,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Marketing",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.86,
+            "mid": 2.46,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 42.9,
+            "mid": 36.9,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.81,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.6,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2997,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2862,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2723,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2604,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2454,
+              "appearances": 983,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2315,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2102,
+              "appearances": 959,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1943,
+              "appearances": 936,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Digital Technologies",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.89,
+            "mid": 2.44,
+            "late": 2.01
+          },
+          "rawPercentages": {
+            "early": 43.4,
+            "mid": 36.5,
+            "late": 20.1
+          },
+          "avgDistinctWeeks": 7.82,
+          "avgMaxOneWeek": 3.81,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3001,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2904,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2769,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2574,
+              "appearances": 979,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2441,
+              "appearances": 985,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2292,
+              "appearances": 973,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2074,
+              "appearances": 959,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1945,
+              "appearances": 939,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "meanEarly": 2.81,
+        "meanMid": 2.37,
+        "meanLate": 1.94,
+        "rawEarly": 41.35,
+        "rawMid": 36.94,
+        "rawLate": 21.7,
+        "avgDistinctWeeks": 8.06,
+        "avgMaxOneWeek": 3.78,
+        "monotonicSuccessCount": 17,
+        "nonZeroLateSuccessCount": 17,
+        "maxPerWeekSuccessCount": 17,
+        "diagnosticLateSuccessCount": 17,
+        "totalSubjects": 17
+      }
+    },
+    "SS2": {
+      "class": "SS2",
+      "subjectResults": [
+        {
+          "subject": "Biology",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.89,
+            "mid": 2.43,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43.3,
+            "mid": 36.5,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.82,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.7,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3043,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2851,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2768,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2570,
+              "appearances": 985,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2443,
+              "appearances": 983,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2288,
+              "appearances": 972,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2077,
+              "appearances": 953,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1960,
+              "appearances": 947,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Chemistry",
+          "totalWeeks": 9,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.63,
+            "mid": 2.19,
+            "late": 1.85
+          },
+          "rawPercentages": {
+            "early": 39.4,
+            "mid": 32.8,
+            "late": 27.8
+          },
+          "avgDistinctWeeks": 8.66,
+          "avgMaxOneWeek": 3.64,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 89.7,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2722,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2654,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2507,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2366,
+              "appearances": 979,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2128,
+              "appearances": 960,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2069,
+              "appearances": 961,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2010,
+              "appearances": 963,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1865,
+              "appearances": 924,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 1679,
+              "appearances": 897,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Physics",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.9,
+            "mid": 2.44,
+            "late": 2
+          },
+          "rawPercentages": {
+            "early": 43.5,
+            "mid": 36.6,
+            "late": 20
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3005,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2926,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2761,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2599,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2427,
+              "appearances": 983,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2285,
+              "appearances": 980,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2123,
+              "appearances": 952,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1874,
+              "appearances": 940,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Agricultural Science",
+          "totalWeeks": 9,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.61,
+            "mid": 2.24,
+            "late": 1.81
+          },
+          "rawPercentages": {
+            "early": 39.2,
+            "mid": 33.7,
+            "late": 27.1
+          },
+          "avgDistinctWeeks": 8.62,
+          "avgMaxOneWeek": 3.67,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 91.1,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2768,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2605,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2467,
+              "appearances": 977,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2392,
+              "appearances": 977,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "5": {
+              "totalSelected": 2221,
+              "appearances": 964,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2118,
+              "appearances": 949,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "7": {
+              "totalSelected": 1929,
+              "appearances": 931,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 1853,
+              "appearances": 920,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 1647,
+              "appearances": 911,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "General Mathematics",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.34,
+            "mid": 2.89,
+            "late": 2.32
+          },
+          "rawPercentages": {
+            "early": 33.4,
+            "mid": 43.3,
+            "late": 23.2
+          },
+          "avgDistinctWeeks": 6.91,
+          "avgMaxOneWeek": 3.99,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 96,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "2": {
+              "totalSelected": 3364,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3322,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3102,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2896,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2670,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2447,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 2199,
+              "appearances": 960,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Further Mathematics",
+          "totalWeeks": 11,
+          "groupCounts": {
+            "early": 4,
+            "mid": 4,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.29,
+            "mid": 1.68,
+            "late": 1.37
+          },
+          "rawPercentages": {
+            "early": 45.9,
+            "mid": 33.6,
+            "late": 20.5
+          },
+          "avgDistinctWeeks": 10.15,
+          "avgMaxOneWeek": 3.33,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 80.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2772,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2038,
+              "appearances": 974,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "3": {
+              "totalSelected": 1893,
+              "appearances": 962,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "4": {
+              "totalSelected": 2469,
+              "appearances": 980,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 1804,
+              "appearances": 932,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "8": {
+              "totalSelected": 1739,
+              "appearances": 942,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "9": {
+              "totalSelected": 1606,
+              "appearances": 915,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "10": {
+              "totalSelected": 1576,
+              "appearances": 892,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "11": {
+              "totalSelected": 1461,
+              "appearances": 883,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "12": {
+              "totalSelected": 1396,
+              "appearances": 871,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "13": {
+              "totalSelected": 1246,
+              "appearances": 808,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            }
+          }
+        },
+        {
+          "subject": "English Language",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.9,
+            "mid": 2.45,
+            "late": 1.98
+          },
+          "rawPercentages": {
+            "early": 43.4,
+            "mid": 36.8,
+            "late": 19.8
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3036,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2912,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2740,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2651,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2435,
+              "appearances": 984,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2276,
+              "appearances": 983,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2052,
+              "appearances": 958,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1898,
+              "appearances": 938,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Literature in English",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.9,
+            "mid": 2.41,
+            "late": 2.04
+          },
+          "rawPercentages": {
+            "early": 43.5,
+            "mid": 36.1,
+            "late": 20.4
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3043,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2860,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2792,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2563,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2409,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2245,
+              "appearances": 974,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2170,
+              "appearances": 965,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1918,
+              "appearances": 939,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Christian Religious Studies",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.87,
+            "mid": 2.44,
+            "late": 2.03
+          },
+          "rawPercentages": {
+            "early": 43,
+            "mid": 36.6,
+            "late": 20.3
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.2,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2989,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2871,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2748,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2628,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2440,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2261,
+              "appearances": 974,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2147,
+              "appearances": 961,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1916,
+              "appearances": 932,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Citizenship and Heritage Studies",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.43,
+            "late": 2.04
+          },
+          "rawPercentages": {
+            "early": 43.1,
+            "mid": 36.5,
+            "late": 20.4
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.1,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2952,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2932,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2742,
+              "appearances": 993,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2602,
+              "appearances": 989,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2461,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2237,
+              "appearances": 970,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2099,
+              "appearances": 958,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1975,
+              "appearances": 941,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Government",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.86,
+            "mid": 2.45,
+            "late": 2.03
+          },
+          "rawPercentages": {
+            "early": 42.9,
+            "mid": 36.8,
+            "late": 20.3
+          },
+          "avgDistinctWeeks": 7.86,
+          "avgMaxOneWeek": 3.82,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 95.3,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3011,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2879,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2698,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2615,
+              "appearances": 989,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2451,
+              "appearances": 984,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2289,
+              "appearances": 982,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2081,
+              "appearances": 960,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1976,
+              "appearances": 953,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Geography",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.32,
+            "mid": 2.9,
+            "late": 2.34
+          },
+          "rawPercentages": {
+            "early": 33.2,
+            "mid": 43.4,
+            "late": 23.4
+          },
+          "avgDistinctWeeks": 6.91,
+          "avgMaxOneWeek": 3.99,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 95.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3383,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3255,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3036,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2961,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2691,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2433,
+              "appearances": 972,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2241,
+              "appearances": 958,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Economics",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.87,
+            "mid": 2.45,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43,
+            "mid": 36.8,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.4,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3040,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2842,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2725,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2606,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2480,
+              "appearances": 980,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2274,
+              "appearances": 977,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2107,
+              "appearances": 965,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1926,
+              "appearances": 934,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Financial Accounting",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.34,
+            "mid": 2.87,
+            "late": 2.35
+          },
+          "rawPercentages": {
+            "early": 33.4,
+            "mid": 43.1,
+            "late": 23.5
+          },
+          "avgDistinctWeeks": 6.92,
+          "avgMaxOneWeek": 3.99,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 95.7,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3422,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3265,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3100,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2828,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2688,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2461,
+              "appearances": 979,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2236,
+              "appearances": 957,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Commerce",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.89,
+            "mid": 2.43,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43.3,
+            "mid": 36.5,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.85,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.5,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3040,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2923,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2703,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2591,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2505,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2208,
+              "appearances": 970,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2112,
+              "appearances": 970,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1918,
+              "appearances": 945,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Marketing",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.9,
+            "mid": 2.44,
+            "late": 1.99
+          },
+          "rawPercentages": {
+            "early": 43.4,
+            "mid": 36.6,
+            "late": 19.9
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.82,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 95.1,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3038,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2857,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2791,
+              "appearances": 994,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2640,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2427,
+              "appearances": 978,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2262,
+              "appearances": 965,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2072,
+              "appearances": 962,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1913,
+              "appearances": 951,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Digital Technologies",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.5,
+            "mid": 2.94,
+            "late": 2.1
+          },
+          "rawPercentages": {
+            "early": 35,
+            "mid": 44.1,
+            "late": 20.9
+          },
+          "avgDistinctWeeks": 6.93,
+          "avgMaxOneWeek": 3.99,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 96,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "2": {
+              "totalSelected": 3564,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3432,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3300,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 3153,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2361,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2186,
+              "appearances": 981,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 2004,
+              "appearances": 960,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "meanEarly": 2.88,
+        "meanMid": 2.46,
+        "meanLate": 1.99,
+        "rawEarly": 40.71,
+        "rawMid": 37.64,
+        "rawLate": 21.65,
+        "avgDistinctWeeks": 7.85,
+        "avgMaxOneWeek": 3.82,
+        "monotonicSuccessCount": 17,
+        "nonZeroLateSuccessCount": 17,
+        "maxPerWeekSuccessCount": 17,
+        "diagnosticLateSuccessCount": 17,
+        "totalSubjects": 17
+      }
+    },
+    "SS3": {
+      "class": "SS3",
+      "subjectResults": [
+        {
+          "subject": "Biology",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.91,
+            "mid": 2.43,
+            "late": 1.99
+          },
+          "rawPercentages": {
+            "early": 43.6,
+            "mid": 36.5,
+            "late": 19.9
+          },
+          "avgDistinctWeeks": 7.82,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 92.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3072,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2904,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2740,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2591,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2408,
+              "appearances": 984,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2298,
+              "appearances": 976,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2072,
+              "appearances": 957,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1915,
+              "appearances": 929,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Chemistry",
+          "totalWeeks": 6,
+          "groupCounts": {
+            "early": 2,
+            "mid": 2,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.7,
+            "mid": 3.39,
+            "late": 2.91
+          },
+          "rawPercentages": {
+            "early": 37,
+            "mid": 33.9,
+            "late": 29.1
+          },
+          "avgDistinctWeeks": 5.99,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 99.6,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3752,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3644,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3473,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3314,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 3050,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 2767,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Physics",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.89,
+            "mid": 2.45,
+            "late": 2
+          },
+          "rawPercentages": {
+            "early": 43.3,
+            "mid": 36.7,
+            "late": 20
+          },
+          "avgDistinctWeeks": 7.85,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 95.1,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3009,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2897,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2761,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2647,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2443,
+              "appearances": 978,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2252,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2076,
+              "appearances": 963,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1915,
+              "appearances": 951,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Agricultural Science",
+          "totalWeeks": 9,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.62,
+            "mid": 2.24,
+            "late": 1.81
+          },
+          "rawPercentages": {
+            "early": 39.3,
+            "mid": 33.5,
+            "late": 27.2
+          },
+          "avgDistinctWeeks": 8.63,
+          "avgMaxOneWeek": 3.7,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 89.3,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2761,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2588,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2512,
+              "appearances": 985,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2407,
+              "appearances": 986,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2233,
+              "appearances": 961,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2069,
+              "appearances": 948,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 1969,
+              "appearances": 953,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1844,
+              "appearances": 933,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 1617,
+              "appearances": 893,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "General Mathematics",
+          "totalWeeks": 9,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 3.26,
+            "mid": 2.3,
+            "late": 1.1
+          },
+          "rawPercentages": {
+            "early": 48.9,
+            "mid": 34.6,
+            "late": 16.5
+          },
+          "avgDistinctWeeks": 8.19,
+          "avgMaxOneWeek": 3.97,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 67.7,
+          "meetsDiagnostic1_2Threshold": false,
+          "weekStats": {
+            "2": {
+              "totalSelected": 3633,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3553,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2600,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2484,
+              "appearances": 983,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2305,
+              "appearances": 972,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2125,
+              "appearances": 964,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1532,
+              "appearances": 890,
+              "minInAttempt": 0,
+              "maxInAttempt": 3
+            },
+            "11": {
+              "totalSelected": 919,
+              "appearances": 716,
+              "minInAttempt": 0,
+              "maxInAttempt": 2
+            },
+            "12": {
+              "totalSelected": 849,
+              "appearances": 677,
+              "minInAttempt": 0,
+              "maxInAttempt": 2
+            }
+          }
+        },
+        {
+          "subject": "Further Mathematics",
+          "totalWeeks": 6,
+          "groupCounts": {
+            "early": 2,
+            "mid": 2,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.75,
+            "mid": 3.46,
+            "late": 2.79
+          },
+          "rawPercentages": {
+            "early": 37.5,
+            "mid": 34.6,
+            "late": 27.9
+          },
+          "avgDistinctWeeks": 5.99,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 98.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3804,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3699,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3585,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 3339,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2721,
+              "appearances": 989,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 2852,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "English Language",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.83,
+            "mid": 2.66,
+            "late": 2.18
+          },
+          "rawPercentages": {
+            "early": 38.3,
+            "mid": 40,
+            "late": 21.8
+          },
+          "avgDistinctWeeks": 6.91,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 96,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3852,
+              "appearances": 1000,
+              "minInAttempt": 2,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3802,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2874,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2669,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2450,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2279,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 2074,
+              "appearances": 960,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Literature in English",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.9,
+            "mid": 2.43,
+            "late": 2.01
+          },
+          "rawPercentages": {
+            "early": 43.5,
+            "mid": 36.4,
+            "late": 20.1
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.82,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.5,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3053,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2864,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2782,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2566,
+              "appearances": 982,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "5": {
+              "totalSelected": 2431,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2285,
+              "appearances": 973,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2066,
+              "appearances": 955,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1953,
+              "appearances": 935,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Christian Religious Studies",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.43,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43.3,
+            "mid": 36.5,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.83,
+          "avgMaxOneWeek": 3.84,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3002,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2906,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2743,
+              "appearances": 991,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2582,
+              "appearances": 986,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2441,
+              "appearances": 982,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2278,
+              "appearances": 974,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2113,
+              "appearances": 949,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1935,
+              "appearances": 950,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Citizenship and Heritage Studies",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.43,
+            "mid": 2.94,
+            "late": 2.15
+          },
+          "rawPercentages": {
+            "early": 34.3,
+            "mid": 44.2,
+            "late": 21.5
+          },
+          "avgDistinctWeeks": 6.91,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 96.2,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "2": {
+              "totalSelected": 3857,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3007,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3674,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2695,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2466,
+              "appearances": 980,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2279,
+              "appearances": 973,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 2022,
+              "appearances": 962,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Government",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.9,
+            "mid": 2.42,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43.4,
+            "mid": 36.3,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.82,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.4,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3047,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2910,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2731,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "5": {
+              "totalSelected": 2555,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2423,
+              "appearances": 983,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2290,
+              "appearances": 973,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2115,
+              "appearances": 968,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1929,
+              "appearances": 934,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Geography",
+          "totalWeeks": 9,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 3
+          },
+          "meanPerWeek": {
+            "early": 2.63,
+            "mid": 2.24,
+            "late": 1.8
+          },
+          "rawPercentages": {
+            "early": 39.5,
+            "mid": 33.6,
+            "late": 26.9
+          },
+          "avgDistinctWeeks": 8.64,
+          "avgMaxOneWeek": 3.66,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 91.3,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2714,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2648,
+              "appearances": 990,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2530,
+              "appearances": 986,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2370,
+              "appearances": 976,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2293,
+              "appearances": 973,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2056,
+              "appearances": 959,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 1946,
+              "appearances": 931,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1807,
+              "appearances": 920,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "11": {
+              "totalSelected": 1636,
+              "appearances": 913,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Economics",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.45,
+            "late": 2
+          },
+          "rawPercentages": {
+            "early": 43.2,
+            "mid": 36.8,
+            "late": 20
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.83,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 92.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3032,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2872,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2729,
+              "appearances": 997,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2580,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2482,
+              "appearances": 989,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2296,
+              "appearances": 972,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2098,
+              "appearances": 971,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1911,
+              "appearances": 929,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Financial Accounting",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.32,
+            "mid": 2.87,
+            "late": 2.37
+          },
+          "rawPercentages": {
+            "early": 33.2,
+            "mid": 43.1,
+            "late": 23.7
+          },
+          "avgDistinctWeeks": 6.92,
+          "avgMaxOneWeek": 3.99,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 96.4,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3424,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3222,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3062,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2853,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2702,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2484,
+              "appearances": 980,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2253,
+              "appearances": 964,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Commerce",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.88,
+            "mid": 2.44,
+            "late": 2.02
+          },
+          "rawPercentages": {
+            "early": 43.2,
+            "mid": 36.5,
+            "late": 20.2
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.81,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 93.9,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 2972,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2884,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2790,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2551,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2435,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2320,
+              "appearances": 980,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2114,
+              "appearances": 957,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1934,
+              "appearances": 939,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Marketing",
+          "totalWeeks": 8,
+          "groupCounts": {
+            "early": 3,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 2.9,
+            "mid": 2.42,
+            "late": 2.01
+          },
+          "rawPercentages": {
+            "early": 43.5,
+            "mid": 36.3,
+            "late": 20.1
+          },
+          "avgDistinctWeeks": 7.84,
+          "avgMaxOneWeek": 3.81,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 94.1,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3057,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 2886,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 2764,
+              "appearances": 992,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2601,
+              "appearances": 987,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2418,
+              "appearances": 982,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2245,
+              "appearances": 975,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2080,
+              "appearances": 964,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 1949,
+              "appearances": 941,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        },
+        {
+          "subject": "Digital Technologies",
+          "totalWeeks": 7,
+          "groupCounts": {
+            "early": 2,
+            "mid": 3,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.81,
+            "mid": 2.66,
+            "late": 2.2
+          },
+          "rawPercentages": {
+            "early": 38.1,
+            "mid": 40,
+            "late": 22
+          },
+          "avgDistinctWeeks": 6.94,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 97.6,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "2": {
+              "totalSelected": 3828,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3785,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 2839,
+              "appearances": 996,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2709,
+              "appearances": 995,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "8": {
+              "totalSelected": 2444,
+              "appearances": 988,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "9": {
+              "totalSelected": 2289,
+              "appearances": 982,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "10": {
+              "totalSelected": 2106,
+              "appearances": 976,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "meanEarly": 3.08,
+        "meanMid": 2.57,
+        "meanLate": 2.04,
+        "rawEarly": 40.77,
+        "rawMid": 37.03,
+        "rawLate": 22.2,
+        "avgDistinctWeeks": 7.52,
+        "avgMaxOneWeek": 3.88,
+        "monotonicSuccessCount": 17,
+        "nonZeroLateSuccessCount": 17,
+        "maxPerWeekSuccessCount": 17,
+        "diagnosticLateSuccessCount": 16,
+        "totalSubjects": 17
+      }
+    }
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "total_subjects": 17,
+  "total_questions": 559,
+  "subjects": {
+    "Biology": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 20,
+        "moderate": 10,
+        "challenging": 2
+      },
+      "option_breakdown": {
+        "B": 8,
+        "C": 8,
+        "A": 8,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Chemistry": {
+      "errors": [],
+      "warnings": [],
+      "total": 35,
+      "weeks_covered": 9,
+      "difficulty_breakdown": {
+        "easy": 22,
+        "moderate": 11,
+        "challenging": 2
+      },
+      "option_breakdown": {
+        "C": 9,
+        "A": 9,
+        "D": 8,
+        "B": 9
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 3
+      }
+    },
+    "Physics": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 20,
+        "moderate": 10,
+        "challenging": 2
+      },
+      "option_breakdown": {
+        "A": 8,
+        "C": 8,
+        "D": 8,
+        "B": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Agricultural Science": {
+      "errors": [],
+      "warnings": [],
+      "total": 35,
+      "weeks_covered": 9,
+      "difficulty_breakdown": {
+        "easy": 24,
+        "moderate": 10,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "D": 8,
+        "A": 9,
+        "B": 9,
+        "C": 9
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 3
+      }
+    },
+    "General Mathematics": {
+      "errors": [],
+      "warnings": [],
+      "total": 35,
+      "weeks_covered": 10,
+      "difficulty_breakdown": {
+        "easy": 21,
+        "moderate": 12,
+        "challenging": 2
+      },
+      "option_breakdown": {
+        "C": 9,
+        "A": 9,
+        "B": 9,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 4,
+        "4": 3,
+        "6": 3,
+        "8": 4,
+        "9": 4,
+        "10": 4,
+        "11": 3,
+        "12": 3
+      }
+    },
+    "Further Mathematics": {
+      "errors": [],
+      "warnings": [],
+      "total": 35,
+      "weeks_covered": 7,
+      "difficulty_breakdown": {
+        "easy": 22,
+        "moderate": 10,
+        "challenging": 3
+      },
+      "option_breakdown": {
+        "A": 9,
+        "C": 9,
+        "D": 8,
+        "B": 9
+      },
+      "week_counts": {
+        "1-2": 5,
+        "3": 5,
+        "4": 5,
+        "6": 5,
+        "8": 5,
+        "9": 5,
+        "10": 5
+      }
+    },
+    "English Language": {
+      "errors": [],
+      "warnings": [],
+      "total": 35,
+      "weeks_covered": 10,
+      "difficulty_breakdown": {
+        "easy": 22,
+        "moderate": 11,
+        "challenging": 2
+      },
+      "option_breakdown": {
+        "C": 9,
+        "D": 8,
+        "A": 9,
+        "B": 9
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "6": 3,
+        "8": 3,
+        "9": 4,
+        "10": 4,
+        "11": 4,
+        "12": 4
+      }
+    },
+    "Literature in English": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 20,
+        "moderate": 10,
+        "challenging": 2
+      },
+      "option_breakdown": {
+        "C": 8,
+        "B": 8,
+        "A": 8,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Christian Religious Studies": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 21,
+        "moderate": 10,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "A": 8,
+        "D": 8,
+        "C": 8,
+        "B": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Citizenship and Heritage Studies": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 21,
+        "moderate": 10,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "B": 8,
+        "A": 8,
+        "C": 8,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Government": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 21,
+        "moderate": 10,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "A": 8,
+        "D": 8,
+        "B": 8,
+        "C": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Geography": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 21,
+        "moderate": 10,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "A": 8,
+        "B": 8,
+        "D": 8,
+        "C": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Economics": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 22,
+        "moderate": 9,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "A": 8,
+        "C": 8,
+        "B": 8,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Financial Accounting": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 20,
+        "moderate": 11,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "C": 8,
+        "A": 8,
+        "B": 8,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Commerce": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 21,
+        "moderate": 10,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "A": 8,
+        "C": 8,
+        "B": 8,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Marketing": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 22,
+        "moderate": 9,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "C": 8,
+        "A": 8,
+        "B": 8,
+        "D": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    },
+    "Digital Technologies": {
+      "errors": [],
+      "warnings": [],
+      "total": 32,
+      "weeks_covered": 8,
+      "difficulty_breakdown": {
+        "easy": 24,
+        "moderate": 7,
+        "challenging": 1
+      },
+      "option_breakdown": {
+        "C": 8,
+        "A": 8,
+        "D": 8,
+        "B": 8
+      },
+      "week_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "6": 4,
+        "8": 4,
+        "9": 4,
+        "10": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,1548 @@
+
+==================== Biology (7) ====================
+
+ID: Q_SS2_BIO_001
+Question: Which digestive enzyme present in human saliva initiates the chemical breakdown of cooked starch into maltose?
+Correct [C]: Ptyalin (salivary amylase) (len: 26)
+Target Distractor [A]: Trypsin (len: 7)
+All Options:
+  A: Trypsin (len: 7) [TARGET]
+  B: Pepsin (len: 6)
+  C: Ptyalin (salivary amylase) (len: 26) [CORRECT]
+  D: Lipase (len: 6)
+
+ID: Q_SS2_BIO_003
+Question: Hydrochloric acid secreted by the oxyntic (parietal) cells of the gastric glands serves primarily to:
+Correct [A]: Kill ingested bacteria and provide an acidic medium to activate pepsinogen into pepsin (len: 86)
+Target Distractor [B]: Emulsify large lipid globules into microscopic micelle droplets (len: 63)
+All Options:
+  A: Kill ingested bacteria and provide an acidic medium to activate pepsinogen into pepsin (len: 86) [CORRECT]
+  B: Emulsify large lipid globules into microscopic micelle droplets (len: 63) [TARGET]
+  C: Neutralize acidic chyme entering from the duodenum (len: 50)
+  D: Directly convert polypeptide chains into free amino acids (len: 57)
+
+ID: Q_SS2_BIO_004
+Question: In ruminant mammals such as cattle and sheep, which stomach compartment acts as the primary fermentation chamber housing cellulose-digesting bacteria?
+Correct [B]: Rumen (paunch) (len: 14)
+Target Distractor [A]: Reticulum (len: 9)
+All Options:
+  A: Reticulum (len: 9) [TARGET]
+  B: Rumen (paunch) (len: 14) [CORRECT]
+  C: Omasum (len: 6)
+  D: Abomasum (len: 8)
+
+ID: Q_SS2_BIO_005
+Question: Bile produced by the liver and stored in the gall bladder performs what crucial digestive role in the duodenum?
+Correct [D]: It emulsifies fats into tiny droplets, increasing the surface area for pancreatic lipase (len: 88)
+Target Distractor [C]: It digests cellulose fibers into glucose monomers (len: 49)
+All Options:
+  A: It synthesizes glycogen from absorbed lactic acid (len: 49)
+  B: It chemically hydrolyzes proteins into dipeptides (len: 49)
+  C: It digests cellulose fibers into glucose monomers (len: 49) [TARGET]
+  D: It emulsifies fats into tiny droplets, increasing the surface area for pancreatic lipase (len: 88) [CORRECT]
+
+ID: Q_SS2_BIO_009
+Question: Why do large multicellular organisms require an internal transport system, unlike microscopic unicellular protozoa?
+Correct [B]: Their surface area-to-volume ratio is too small for diffusion alone to supply deep cells (len: 88)
+Target Distractor [D]: Their body tissues produce zero metabolic waste products (len: 56)
+All Options:
+  A: Their cell membranes are completely impermeable to water (len: 56)
+  B: Their surface area-to-volume ratio is too small for diffusion alone to supply deep cells (len: 88) [CORRECT]
+  C: They lack cell nuclei and biochemical enzymes (len: 45)
+  D: Their body tissues produce zero metabolic waste products (len: 56) [TARGET]
+
+ID: Q_SS2_BIO_015
+Question: In the ABO blood group system, an individual with blood group O is termed a 'universal donor' because their red blood cells possess:
+Correct [B]: Neither antigen A nor antigen B on their cell surface (len: 53)
+Target Distractor [C]: Neither antibody a nor antibody b in their plasma (len: 49)
+All Options:
+  A: Both antigen A and antigen B simultaneously (len: 43)
+  B: Neither antigen A nor antigen B on their cell surface (len: 53) [CORRECT]
+  C: Neither antibody a nor antibody b in their plasma (len: 49) [TARGET]
+  D: Excess Rhesus agglutinogens (len: 27)
+
+ID: Q_SS2_BIO_017
+Question: What specialized respiratory structure is utilized for gaseous exchange by adult terrestrial insects like grasshoppers and cockroaches?
+Correct [D]: Tracheal system of tubes and spiracles (len: 38)
+Target Distractor [B]: External filamentous gills (len: 26)
+All Options:
+  A: Alveolar vascular sacs (len: 22)
+  B: External filamentous gills (len: 26) [TARGET]
+  C: Book lungs and book gills (len: 25)
+  D: Tracheal system of tubes and spiracles (len: 38) [CORRECT]
+
+==================== Chemistry (10) ====================
+
+ID: Q_SS2_CHM_003
+Question: Acid rain is formed primarily when industrial emissions of which acidic oxides dissolve in atmospheric moisture?
+Correct [C]: Sulphur dioxide (SO2) and nitrogen dioxide (NO2) (len: 48)
+Target Distractor [A]: Sodium oxide (Na2O) and calcium oxide (CaO) (len: 43)
+All Options:
+  A: Sodium oxide (Na2O) and calcium oxide (CaO) (len: 43) [TARGET]
+  B: Carbon monoxide (CO) and argon (Ar) (len: 35)
+  C: Sulphur dioxide (SO2) and nitrogen dioxide (NO2) (len: 48) [CORRECT]
+  D: Ammonia (NH3) and hydrogen gas (H2) (len: 35)
+
+ID: Q_SS2_CHM_004
+Question: The rapid proliferation of algal blooms in rivers caused by agricultural runoff of artificial phosphate and nitrate fertilizers is termed:
+Correct [D]: Eutrophication (len: 14)
+Target Distractor [B]: Electrolysis (len: 12)
+All Options:
+  A: Halogenation (len: 12)
+  B: Electrolysis (len: 12) [TARGET]
+  C: Sublimation (len: 11)
+  D: Eutrophication (len: 14) [CORRECT]
+
+ID: Q_SS2_CHM_005
+Question: During electrolysis of an aqueous solution, positively charged ions (cations) migrate toward the:
+Correct [B]: Cathode (negative electrode) where reduction occurs (len: 51)
+Target Distractor [A]: Anode (positive electrode) where oxidation occurs (len: 49)
+All Options:
+  A: Anode (positive electrode) where oxidation occurs (len: 49) [TARGET]
+  B: Cathode (negative electrode) where reduction occurs (len: 51) [CORRECT]
+  C: Electrolyte solution surface (len: 28)
+  D: Insulated copper connection terminal (len: 36)
+
+ID: Q_SS2_CHM_006
+Question: Faraday's First Law of Electrolysis states that the mass (m) of a substance liberated at an electrode is directly proportional to the:
+Correct [D]: Quantity of electric charge (Q) passed through the electrolyte (len: 62)
+Target Distractor [B]: Atmospheric pressure above the electrolytic tank (len: 48)
+All Options:
+  A: Internal electrical resistance of the voltmeter (len: 47)
+  B: Atmospheric pressure above the electrolytic tank (len: 48) [TARGET]
+  C: Volume of glass container holding the solution (len: 46)
+  D: Quantity of electric charge (Q) passed through the electrolyte (len: 62) [CORRECT]
+
+ID: Q_SS2_CHM_009
+Question: An electrochemical cell (Galvanic or Voltaic cell) is an apparatus that converts:
+Correct [A]: Chemical energy into electrical energy via spontaneous redox reactions (len: 70)
+Target Distractor [B]: Electrical energy into mechanical gravitational energy (len: 54)
+All Options:
+  A: Chemical energy into electrical energy via spontaneous redox reactions (len: 70) [CORRECT]
+  B: Electrical energy into mechanical gravitational energy (len: 54) [TARGET]
+  C: Light energy directly into nuclear fission energy (len: 49)
+  D: Sound vibrations into magnetic fields (len: 37)
+
+ID: Q_SS2_CHM_010
+Question: What is the primary function of the salt bridge in a standard Daniell electrochemical cell?
+Correct [B]: It completes the electrical circuit and maintains electrical neutrality in both half-cells (len: 90)
+Target Distractor [A]: It accelerates the melting of copper metal electrodes (len: 53)
+All Options:
+  A: It accelerates the melting of copper metal electrodes (len: 53) [TARGET]
+  B: It completes the electrical circuit and maintains electrical neutrality in both half-cells (len: 90) [CORRECT]
+  C: It filters insoluble impurities from distilled water (len: 52)
+  D: It supplies external voltage to recharge batteries (len: 50)
+
+ID: Q_SS2_CHM_017
+Question: The solubility of a solute in a solvent at a specified temperature is defined as:
+Correct [D]: The maximum amount of solute in moles or grams that dissolves in 1 dm³ (or 100 g) of solvent at that temperature (len: 112)
+Target Distractor [B]: The speed at which crystals sink to the bottom of a beaker (len: 58)
+All Options:
+  A: The boiling point of a dilute acid solution (len: 43)
+  B: The speed at which crystals sink to the bottom of a beaker (len: 58) [TARGET]
+  C: The electrical conductivity of pure molten salt (len: 47)
+  D: The maximum amount of solute in moles or grams that dissolves in 1 dm³ (or 100 g) of solvent at that temperature (len: 112) [CORRECT]
+
+ID: Q_SS2_CHM_020
+Question: A separation method that separates two soluble salts from a hot saturated solution based on differences in their solubilities at lower temperatures is:
+Correct [A]: Fractional crystallization (len: 26)
+Target Distractor [B]: Paper chromatography (len: 20)
+All Options:
+  A: Fractional crystallization (len: 26) [CORRECT]
+  B: Paper chromatography (len: 20) [TARGET]
+  C: Simple distillation (len: 19)
+  D: Magnetic separation (len: 19)
+
+ID: Q_SS2_CHM_021
+Question: A dynamic chemical equilibrium is established in a closed system when:
+Correct [A]: The rate of the forward reaction equals the rate of the reverse reaction (len: 72)
+Target Distractor [D]: The reaction vessel is permanently opened to the atmosphere (len: 59)
+All Options:
+  A: The rate of the forward reaction equals the rate of the reverse reaction (len: 72) [CORRECT]
+  B: All chemical reactants are completely exhausted (len: 47)
+  C: The concentration of products becomes zero (len: 42)
+  D: The reaction vessel is permanently opened to the atmosphere (len: 59) [TARGET]
+
+ID: Q_SS2_CHM_022
+Question: Le Chatelier's Principle states that if an external constraint (temperature, pressure, concentration) is applied to a system at equilibrium, the system will:
+Correct [C]: Shift in the direction that tends to counteract and neutralize the applied change (len: 81)
+Target Distractor [B]: Stop all microscopic molecular collisions completely (len: 52)
+All Options:
+  A: Explode violently (len: 17)
+  B: Stop all microscopic molecular collisions completely (len: 52) [TARGET]
+  C: Shift in the direction that tends to counteract and neutralize the applied change (len: 81) [CORRECT]
+  D: Double the mass of all atoms present (len: 36)
+
+==================== Physics (9) ====================
+
+ID: Q_SS2_PHY_001
+Question: The natural property of light travelling in straight lines in a uniform, homogeneous medium is known as:
+Correct [B]: Rectilinear propagation of light (len: 32)
+Target Distractor [D]: Total internal reflection (len: 25)
+All Options:
+  A: Diffraction of light (len: 20)
+  B: Rectilinear propagation of light (len: 32) [CORRECT]
+  C: Polarization of light (len: 21)
+  D: Total internal reflection (len: 25) [TARGET]
+
+ID: Q_SS2_PHY_002
+Question: What type of image is formed by a plane mirror on a vertical wall?
+Correct [D]: Virtual, erect, laterally inverted, and the same size as the object (len: 67)
+Target Distractor [A]: Virtual, inverted, and enlarged (len: 31)
+All Options:
+  A: Virtual, inverted, and enlarged (len: 31) [TARGET]
+  B: Real, inverted, and magnified (len: 29)
+  C: Real, erect, and diminished (len: 27)
+  D: Virtual, erect, laterally inverted, and the same size as the object (len: 67) [CORRECT]
+
+ID: Q_SS2_PHY_004
+Question: Why are convex mirrors preferred over plane mirrors as side driving mirrors in motor cars?
+Correct [A]: They always form upright virtual images and provide a much wider field of view (len: 78)
+Target Distractor [C]: They form real inverted images on windshields (len: 45)
+All Options:
+  A: They always form upright virtual images and provide a much wider field of view (len: 78) [CORRECT]
+  B: They magnify the sizes of distant vehicles (len: 42)
+  C: They form real inverted images on windshields (len: 45) [TARGET]
+  D: They eliminate all road vibrations (len: 34)
+
+ID: Q_SS2_PHY_006
+Question: Snell's Law of refraction mathematically states that for two given media:
+Correct [A]: sin(i) / sin(r) = constant (refractive index n) (len: 47)
+Target Distractor [D]: cos(i) / cos(r) = constant (len: 26)
+All Options:
+  A: sin(i) / sin(r) = constant (refractive index n) (len: 47) [CORRECT]
+  B: i / r = constant (len: 16)
+  C: sin(i) × sin(r) = 1 (len: 19)
+  D: cos(i) / cos(r) = constant (len: 26) [TARGET]
+
+ID: Q_SS2_PHY_007
+Question: What two conditions are necessary for total internal reflection to occur at an optical interface?
+Correct [C]: Light must travel from an optically denser to a less dense medium, and angle of incidence must exceed the critical angle (len: 120)
+Target Distractor [B]: Light must travel from vacuum into glass at normal incidence (len: 60)
+All Options:
+  A: Angle of incidence must equal 0° in air (len: 39)
+  B: Light must travel from vacuum into glass at normal incidence (len: 60) [TARGET]
+  C: Light must travel from an optically denser to a less dense medium, and angle of incidence must exceed the critical angle (len: 120) [CORRECT]
+  D: The medium must be completely opaque (len: 36)
+
+ID: Q_SS2_PHY_009
+Question: Sound waves in air are classified as mechanical waves because they:
+Correct [B]: Require a material medium for transmission and cannot travel through a vacuum (len: 77)
+Target Distractor [C]: Consist of oscillating electromagnetic transverse fields (len: 56)
+All Options:
+  A: Can travel across empty space at the speed of light (len: 51)
+  B: Require a material medium for transmission and cannot travel through a vacuum (len: 77) [CORRECT]
+  C: Consist of oscillating electromagnetic transverse fields (len: 56) [TARGET]
+  D: Are unaffected by temperature or pressure (len: 41)
+
+ID: Q_SS2_PHY_010
+Question: The subjective pitch of a musical sound note is directly determined by which physical wave property?
+Correct [B]: Frequency of the sound wave (len: 27)
+Target Distractor [D]: Mass of the tuning fork (len: 23)
+All Options:
+  A: Amplitude of the wave (len: 21)
+  B: Frequency of the sound wave (len: 27) [CORRECT]
+  C: Velocity of the wind (len: 20)
+  D: Mass of the tuning fork (len: 23) [TARGET]
+
+ID: Q_SS2_PHY_011
+Question: The loudness of a musical sound heard by a human ear depends primarily on the wave's:
+Correct [D]: Amplitude of vibration (len: 22)
+Target Distractor [A]: Harmonic number (len: 15)
+All Options:
+  A: Harmonic number (len: 15) [TARGET]
+  B: Phase velocity (len: 14)
+  C: Wavelength (len: 10)
+  D: Amplitude of vibration (len: 22) [CORRECT]
+
+ID: Q_SS2_PHY_012
+Question: The characteristic quality (or timbre) of a musical sound which enables listeners to distinguish between a piano and a violin playing the same pitch arises from:
+Correct [A]: The number, frequencies, and relative intensities of accompanying overtones (harmonics) (len: 87)
+Target Distractor [C]: The atmospheric air pressure in the concert hall (len: 48)
+All Options:
+  A: The number, frequencies, and relative intensities of accompanying overtones (harmonics) (len: 87) [CORRECT]
+  B: The speed of sound in the wooden floor (len: 38)
+  C: The atmospheric air pressure in the concert hall (len: 48) [TARGET]
+  D: The distance of the listener from the stage (len: 43)
+
+==================== English Language (3) ====================
+
+ID: Q_SS2_ENG_005
+Question: How many consonant sounds form the cluster at the beginning of the word 'street' (/striːt/)?
+Correct [C]: Three (len: 5)
+Target Distractor [A]: Four (len: 4)
+All Options:
+  A: Four (len: 4) [TARGET]
+  B: Two (len: 3)
+  C: Three (len: 5) [CORRECT]
+  D: One (len: 3)
+
+ID: Q_SS2_ENG_012
+Question: Choose the word closest in meaning to 'exonerate':
+Correct [C]: Acquit or clear of blame (len: 24)
+Target Distractor [D]: Interrogate (len: 11)
+All Options:
+  A: Imprison (len: 8)
+  B: Convict (len: 7)
+  C: Acquit or clear of blame (len: 24) [CORRECT]
+  D: Interrogate (len: 11) [TARGET]
+
+ID: Q_SS2_ENG_014
+Question: In answering summary questions in SS2 examinations, students must strictly avoid:
+Correct [A]: Lifting word-for-word extracts directly from the passage without paraphrasing (len: 77)
+Target Distractor [C]: Focusing directly on the main points required by the question (len: 61)
+All Options:
+  A: Lifting word-for-word extracts directly from the passage without paraphrasing (len: 77) [CORRECT]
+  B: Writing concise, complete sentences in their own words (len: 54)
+  C: Focusing directly on the main points required by the question (len: 61) [TARGET]
+  D: Keeping to the specified word count limit (len: 41)
+
+==================== Literature in English (15) ====================
+
+ID: Q_SS2_LIT_002
+Question: What does the expression 'laugh with their teeth' signify in Gabriel Okara's 'Once Upon a Time'?
+Correct [B]: Fake, superficial friendliness without genuine emotion (len: 54)
+Target Distractor [D]: A mockery of traditional dances (len: 31)
+All Options:
+  A: Sincere, heartfelt amusement (len: 28)
+  B: Fake, superficial friendliness without genuine emotion (len: 54) [CORRECT]
+  C: Physical pain and suffering (len: 27)
+  D: A mockery of traditional dances (len: 31) [TARGET]
+
+ID: Q_SS2_LIT_003
+Question: In 'Once Upon a Time', the speaker compares his own acquired social smiles to:
+Correct [A]: Dresses and a fixed portrait smile (len: 34)
+Target Distractor [B]: Flowing rivers of fresh water (len: 29)
+All Options:
+  A: Dresses and a fixed portrait smile (len: 34) [CORRECT]
+  B: Flowing rivers of fresh water (len: 29) [TARGET]
+  C: Roaring thunder in a storm (len: 26)
+  D: Blooming morning flowers (len: 24)
+
+ID: Q_SS2_LIT_004
+Question: What is the primary desire of the speaker at the end of Okara's 'Once Upon a Time'?
+Correct [B]: To unlearn all the deceitful habits and regain childhood innocence from his son (len: 79)
+Target Distractor [D]: To punish those who introduced hypocrisy into his community (len: 59)
+All Options:
+  A: To acquire modern wealth and commercial influence (len: 49)
+  B: To unlearn all the deceitful habits and regain childhood innocence from his son (len: 79) [CORRECT]
+  C: To travel abroad and leave his ancestral homeland (len: 49)
+  D: To punish those who introduced hypocrisy into his community (len: 59) [TARGET]
+
+ID: Q_SS2_LIT_006
+Question: In Wole Soyinka's poem 'Night', the night is personified as:
+Correct [C]: An overwhelming, mysterious, and shadowy sovereign presence (len: 59)
+Target Distractor [D]: A mechanical factory grinding stones (len: 36)
+All Options:
+  A: A harsh desert sun scorching crops (len: 34)
+  B: A playful infant running on a beach (len: 35)
+  C: An overwhelming, mysterious, and shadowy sovereign presence (len: 59) [CORRECT]
+  D: A mechanical factory grinding stones (len: 36) [TARGET]
+
+ID: Q_SS2_LIT_008
+Question: Which dominant poetic device is used in the phrase 'Your hand is heavy, Night, upon my forehead' in Soyinka's 'Night'?
+Correct [A]: Personification and Apostrophe (len: 30)
+Target Distractor [C]: Oxymoron and Hyperbole (len: 22)
+All Options:
+  A: Personification and Apostrophe (len: 30) [CORRECT]
+  B: Onomatopoeia and Pun (len: 20)
+  C: Oxymoron and Hyperbole (len: 22) [TARGET]
+  D: Litotes and Simile (len: 18)
+
+ID: Q_SS2_LIT_009
+Question: In Niyi Osundare's poem 'Not My Business', what is the central thematic concern?
+Correct [D]: The danger of civic apathy and indifference towards state tyranny (len: 65)
+Target Distractor [A]: The educational benefits of modern computer technology (len: 54)
+All Options:
+  A: The educational benefits of modern computer technology (len: 54) [TARGET]
+  B: The joy of commercial trading in local markets (len: 46)
+  C: The beauty of African wildlife and natural landscapes (len: 53)
+  D: The danger of civic apathy and indifference towards state tyranny (len: 65) [CORRECT]
+
+ID: Q_SS2_LIT_010
+Question: In 'Not My Business', what repeated refrain does the speaker utter when his colleagues are seized by security agents?
+Correct [B]: 'What business of mine is it / so long they don't take the yam from my savouring mouth?' (len: 88)
+Target Distractor [D]: 'I shall flee to the neighbouring city before dawn' (len: 51)
+All Options:
+  A: 'Let us arise and fight for our collective freedom' (len: 51)
+  B: 'What business of mine is it / so long they don't take the yam from my savouring mouth?' (len: 88) [CORRECT]
+  C: 'Tomorrow will bring peace to the streets' (len: 42)
+  D: 'I shall flee to the neighbouring city before dawn' (len: 51) [TARGET]
+
+ID: Q_SS2_LIT_012
+Question: What happens in the final stanza of 'Not My Business'?
+Correct [C]: A strange knock comes to the speaker's own door and no one is left to defend him (len: 80)
+Target Distractor [A]: The speaker leaves the country on an overseas scholarship (len: 57)
+All Options:
+  A: The speaker leaves the country on an overseas scholarship (len: 57) [TARGET]
+  B: The oppressive government collapses and citizens rejoice (len: 56)
+  C: A strange knock comes to the speaker's own door and no one is left to defend him (len: 80) [CORRECT]
+  D: The victims return unharmed to celebrate a festival (len: 51)
+
+ID: Q_SS2_LIT_013
+Question: Syl Cheney-Coker, the poet of 'The Breast of the Sea', hails from which West African nation?
+Correct [D]: Sierra Leone (len: 12)
+Target Distractor [A]: The Gambia (len: 10)
+All Options:
+  A: The Gambia (len: 10) [TARGET]
+  B: Nigeria (len: 7)
+  C: Ghana (len: 5)
+  D: Sierra Leone (len: 12) [CORRECT]
+
+ID: Q_SS2_LIT_014
+Question: In 'The Breast of the Sea', the imagery of the sea primarily symbolizes:
+Correct [A]: The historical agony of the slave trade, exile, and ancestral heritage (len: 70)
+Target Distractor [B]: A commercial holiday resort for tourists (len: 40)
+All Options:
+  A: The historical agony of the slave trade, exile, and ancestral heritage (len: 70) [CORRECT]
+  B: A commercial holiday resort for tourists (len: 40) [TARGET]
+  C: Industrial container shipping routes (len: 36)
+  D: Modern offshore oil exploration (len: 31)
+
+ID: Q_SS2_LIT_015
+Question: The tone of Syl Cheney-Coker's 'The Breast of the Sea' can best be described as:
+Correct [D]: Anguished, reflective, and sorrowful (len: 36)
+Target Distractor [C]: Aloof, indifferent, and detached (len: 32)
+All Options:
+  A: Triumphant and joyous (len: 21)
+  B: Light, celebratory, and humorous (len: 32)
+  C: Aloof, indifferent, and detached (len: 32) [TARGET]
+  D: Anguished, reflective, and sorrowful (len: 36) [CORRECT]
+
+ID: Q_SS2_LIT_017
+Question: In S.O.H. Afriyie-Vidza's poem 'Hearty Garlands', garlands are presented as symbols of:
+Correct [C]: Honour, celebration, and victory (len: 32)
+Target Distractor [B]: Defeat and humiliation (len: 22)
+All Options:
+  A: Mourning at a funeral (len: 21)
+  B: Defeat and humiliation (len: 22) [TARGET]
+  C: Honour, celebration, and victory (len: 32) [CORRECT]
+  D: Financial bankruptcy (len: 20)
+
+ID: Q_SS2_LIT_018
+Question: In Elizabeth L. A. Kamara's poem 'New Tongue', what does 'tongue' signify metaphorically?
+Correct [C]: Language, voice, and cultural expression (len: 40)
+Target Distractor [B]: A physical anatomical muscle (len: 28)
+All Options:
+  A: Cooking recipe ingredients (len: 26)
+  B: A physical anatomical muscle (len: 28) [TARGET]
+  C: Language, voice, and cultural expression (len: 40) [CORRECT]
+  D: Agricultural implements (len: 23)
+
+ID: Q_SS2_LIT_019
+Question: A major thematic tension explored in Kamara's 'New Tongue' is:
+Correct [D]: The conflict between colonial/foreign language adoption and indigenous cultural identity (len: 88)
+Target Distractor [B]: The rivalry between two football teams in a national tournament (len: 63)
+All Options:
+  A: The benefits of commercial irrigation farming (len: 45)
+  B: The rivalry between two football teams in a national tournament (len: 63) [TARGET]
+  C: The physical construction of suspension bridges (len: 47)
+  D: The conflict between colonial/foreign language adoption and indigenous cultural identity (len: 88) [CORRECT]
+
+ID: Q_SS2_LIT_020
+Question: What is the prevailing mood in S.O.H. Afriyie-Vidza's 'Hearty Garlands'?
+Correct [A]: Joyful, uplifting, and appreciative (len: 35)
+Target Distractor [B]: Melancholic and bitter (len: 22)
+All Options:
+  A: Joyful, uplifting, and appreciative (len: 35) [CORRECT]
+  B: Melancholic and bitter (len: 22) [TARGET]
+  C: Fearful and paranoid (len: 20)
+  D: Sarcastic and hostile (len: 21)
+
+==================== Christian Religious Studies (20) ====================
+
+ID: Q_SS2_CRS_001
+Question: Which special gift aroused intense jealousy and hatred from Joseph's brothers towards him?
+Correct [A]: His prophetic dreams of rulership and the coat of many colours given by his father (len: 82)
+Target Distractor [C]: His military victories over neighbouring tribes (len: 47)
+All Options:
+  A: His prophetic dreams of rulership and the coat of many colours given by his father (len: 82) [CORRECT]
+  B: His exceptional physical strength in wrestling (len: 46)
+  C: His military victories over neighbouring tribes (len: 47) [TARGET]
+  D: His skill in playing musical instruments (len: 40)
+
+ID: Q_SS2_CRS_003
+Question: What crucial qualification did God require of Joshua when commissioning him as Moses' successor in Joshua 1?
+Correct [C]: To be strong, courageous, and meditate day and night on the Book of the Law (len: 75)
+Target Distractor [D]: To establish dynastic kingship over the twelve tribes (len: 53)
+All Options:
+  A: To construct a golden temple before crossing Jordan (len: 51)
+  B: To recruit five thousand chariots from Egypt (len: 44)
+  C: To be strong, courageous, and meditate day and night on the Book of the Law (len: 75) [CORRECT]
+  D: To establish dynastic kingship over the twelve tribes (len: 53) [TARGET]
+
+ID: Q_SS2_CRS_004
+Question: Deborah, who served as a prophetess and judge in Israel, delivered her judgments while seated under:
+Correct [A]: The palm tree of Deborah between Ramah and Bethel (len: 49)
+Target Distractor [B]: The oak of Mamre near Hebron (len: 28)
+All Options:
+  A: The palm tree of Deborah between Ramah and Bethel (len: 49) [CORRECT]
+  B: The oak of Mamre near Hebron (len: 28) [TARGET]
+  C: The gate of Jerusalem (len: 21)
+  D: The tabernacle at Shiloh (len: 24)
+
+ID: Q_SS2_CRS_005
+Question: How did Joseph demonstrate exemplary administrative leadership during his prime ministership in Egypt?
+Correct [A]: He stored surplus grain during the seven years of plenty to feed nations during the famine (len: 90)
+Target Distractor [B]: He levied destructive taxes on the poor to build monumental pyramids (len: 68)
+All Options:
+  A: He stored surplus grain during the seven years of plenty to feed nations during the famine (len: 90) [CORRECT]
+  B: He levied destructive taxes on the poor to build monumental pyramids (len: 68) [TARGET]
+  C: He banished all Egyptian farmers from the cities (len: 48)
+  D: He abolished the worship of all gods and proclaimed himself Pharaoh (len: 67)
+
+ID: Q_SS2_CRS_007
+Question: Who struck down Sisera, the Canaanite general, fulfilling Deborah's prophecy that the Lord would sell him into the hand of a woman?
+Correct [D]: Jael, the wife of Heber the Kenite (len: 34)
+Target Distractor [A]: Hannah, the mother of Samuel (len: 28)
+All Options:
+  A: Hannah, the mother of Samuel (len: 28) [TARGET]
+  B: Miriam, the sister of Moses (len: 27)
+  C: Rahab the harlot (len: 16)
+  D: Jael, the wife of Heber the Kenite (len: 34) [CORRECT]
+
+ID: Q_SS2_CRS_008
+Question: Under Joshua's leadership, what miraculous event allowed Israel to march across into Canaan on dry ground?
+Correct [A]: The parting of the River Jordan when the priests carrying the ark stepped into the waters (len: 89)
+Target Distractor [D]: The redirection of the river into the Dead Sea by digging a canal (len: 65)
+All Options:
+  A: The parting of the River Jordan when the priests carrying the ark stepped into the waters (len: 89) [CORRECT]
+  B: A heavy freeze that turned the Jordan into ice (len: 46)
+  C: The construction of a pontoon bridge by the tribe of Dan (len: 56)
+  D: The redirection of the river into the Dead Sea by digging a canal (len: 65) [TARGET]
+
+ID: Q_SS2_CRS_009
+Question: What vital moral lesson can contemporary political and church leaders learn from Joseph's attitude toward his brothers?
+Correct [A]: Forgiveness, reconciliation, and refraining from vengeance (len: 58)
+Target Distractor [C]: Favoring only family members in government contracts (len: 52)
+All Options:
+  A: Forgiveness, reconciliation, and refraining from vengeance (len: 58) [CORRECT]
+  B: Using high office to punish past offenders (len: 42)
+  C: Favoring only family members in government contracts (len: 52) [TARGET]
+  D: Amassing personal overseas assets secretly (len: 42)
+
+ID: Q_SS2_CRS_010
+Question: Deborah's national leadership in Israel demonstrates that:
+Correct [D]: God calls and empowers women for spiritual, civic, and judicial leadership (len: 74)
+Target Distractor [A]: Judges in Israel were strictly forbidden from offering counsel (len: 62)
+All Options:
+  A: Judges in Israel were strictly forbidden from offering counsel (len: 62) [TARGET]
+  B: Women should never be involved in civic decision-making (len: 55)
+  C: Military victory depends solely on chariot numbers (len: 50)
+  D: God calls and empowers women for spiritual, civic, and judicial leadership (len: 74) [CORRECT]
+
+ID: Q_SS2_CRS_011
+Question: Moses demonstrated intercessory leadership when Israel sinned with the golden calf at Sinai by:
+Correct [D]: Pleading with God to forgive them or blot his own name out of His book (len: 70)
+Target Distractor [A]: Calling for an immediate military alliance with Amalek (len: 54)
+All Options:
+  A: Calling for an immediate military alliance with Amalek (len: 54) [TARGET]
+  B: Instantly fleeing to Midian to save himself (len: 43)
+  C: Joining Aaron to worship the idol (len: 33)
+  D: Pleading with God to forgive them or blot his own name out of His book (len: 70) [CORRECT]
+
+ID: Q_SS2_CRS_012
+Question: In his farewell address to Israel (Joshua 24), Joshua challenged modern citizens and leaders with the decision:
+Correct [C]: 'Choose for yourselves this day whom you will serve... but as for me and my house, we will serve the Lord' (len: 106)
+Target Distractor [B]: 'Make covenants with the Canaanite kings for commercial profit' (len: 63)
+All Options:
+  A: 'Appoint hereditary kings over your lands' (len: 42)
+  B: 'Make covenants with the Canaanite kings for commercial profit' (len: 63) [TARGET]
+  C: 'Choose for yourselves this day whom you will serve... but as for me and my house, we will serve the Lord' (len: 106) [CORRECT]
+  D: 'Rely on iron chariots for national security' (len: 45)
+
+ID: Q_SS2_CRS_013
+Question: How did God visibly guide and protect the Israelites on their wilderness journey from Egypt?
+Correct [B]: By a pillar of cloud by day and a pillar of fire by night (len: 57)
+Target Distractor [A]: By a giant golden eagle flying ahead of the camp (len: 48)
+All Options:
+  A: By a giant golden eagle flying ahead of the camp (len: 48) [TARGET]
+  B: By a pillar of cloud by day and a pillar of fire by night (len: 57) [CORRECT]
+  C: By brass signposts planted in the desert sands (len: 46)
+  D: By Egyptian military escorts (len: 28)
+
+ID: Q_SS2_CRS_015
+Question: When the Israelites were trapped between Pharaoh's advancing army and the Red Sea, Moses declared:
+Correct [D]: 'Do not be afraid. Stand still, and see the salvation of the Lord... The Egyptians whom you see today, you shall see again no more forever' (len: 139)
+Target Distractor [A]: 'Draw swords and attack the Egyptian chariots immediately' (len: 58)
+All Options:
+  A: 'Draw swords and attack the Egyptian chariots immediately' (len: 58) [TARGET]
+  B: 'Surrender peacefully and return to Egyptian bondage' (len: 53)
+  C: 'Every man must cast lots and jump into the sea' (len: 48)
+  D: 'Do not be afraid. Stand still, and see the salvation of the Lord... The Egyptians whom you see today, you shall see again no more forever' (len: 139) [CORRECT]
+
+ID: Q_SS2_CRS_016
+Question: How did God provide drinking water for the thirsty Israelites at Rephidim?
+Correct [B]: God instructed Moses to strike the rock in Horeb with his rod, and water gushed out (len: 83)
+Target Distractor [C]: The Israelites dug deep wells with bronze shovels (len: 49)
+All Options:
+  A: A heavy thunderstorm filled dry trenches (len: 40)
+  B: God instructed Moses to strike the rock in Horeb with his rod, and water gushed out (len: 83) [CORRECT]
+  C: The Israelites dug deep wells with bronze shovels (len: 49) [TARGET]
+  D: Caravans from Midian brought water jars (len: 39)
+
+ID: Q_SS2_CRS_018
+Question: What sacrilegious sins were committed by Eli's sons in the sanctuary?
+Correct [A]: They treated the Lord's offerings with contempt by taking raw meat by force and committed immorality with women serving at the tabernacle door (len: 142)
+Target Distractor [C]: They refused to wear priestly robes during festivals (len: 52)
+All Options:
+  A: They treated the Lord's offerings with contempt by taking raw meat by force and committed immorality with women serving at the tabernacle door (len: 142) [CORRECT]
+  B: They destroyed the Ark of the Covenant (len: 38)
+  C: They refused to wear priestly robes during festivals (len: 52) [TARGET]
+  D: They broke the golden lampstand in anger (len: 40)
+
+ID: Q_SS2_CRS_019
+Question: Why did God pronounce severe judgment on Eli's house?
+Correct [D]: Because Eli knew his sons were blaspheming God yet failed to restrain them (len: 74)
+Target Distractor [A]: Because Eli failed to build a stone temple at Shiloh (len: 52)
+All Options:
+  A: Because Eli failed to build a stone temple at Shiloh (len: 52) [TARGET]
+  B: Because Eli refused to appoint Samuel as priest (len: 47)
+  C: Because Eli lost a battle against the Moabites (len: 46)
+  D: Because Eli knew his sons were blaspheming God yet failed to restrain them (len: 74) [CORRECT]
+
+ID: Q_SS2_CRS_020
+Question: What tragic events occurred on the day of divine judgment on Eli's household?
+Correct [B]: Israel was defeated by the Philistines, the Ark of God was captured, Hophni and Phinehas died in battle, and Eli fell backwards and died (len: 136)
+Target Distractor [C]: Eli's sons repented and offered sacrifices of cleansing (len: 55)
+All Options:
+  A: A famine struck Shiloh and destroyed the crops (len: 46)
+  B: Israel was defeated by the Philistines, the Ark of God was captured, Hophni and Phinehas died in battle, and Eli fell backwards and died (len: 136) [CORRECT]
+  C: Eli's sons repented and offered sacrifices of cleansing (len: 55) [TARGET]
+  D: Pharaoh captured the city of Shiloh (len: 35)
+
+ID: Q_SS2_CRS_021
+Question: How did King Saul disobey God's specific instructions regarding the Amalekites in 1 Samuel 15?
+Correct [C]: He spared King Agag and the best of the sheep, oxen, and lambs instead of destroying them completely (len: 100)
+Target Distractor [A]: He surrendered Israel's weapons to the king of Amalek (len: 53)
+All Options:
+  A: He surrendered Israel's weapons to the king of Amalek (len: 53) [TARGET]
+  B: He refused to go to war against the Amalekites (len: 46)
+  C: He spared King Agag and the best of the sheep, oxen, and lambs instead of destroying them completely (len: 100) [CORRECT]
+  D: He built an altar to an Amalekite deity in Gilgal (len: 49)
+
+ID: Q_SS2_CRS_022
+Question: What memorable rebuke did Prophet Samuel deliver to Saul concerning obedience?
+Correct [C]: 'To obey is better than sacrifice, and to heed than the fat of rams' (len: 68)
+Target Distractor [A]: 'Gold and silver are of greater value than listening to prophets' (len: 65)
+All Options:
+  A: 'Gold and silver are of greater value than listening to prophets' (len: 65) [TARGET]
+  B: 'Bring more burnt offerings to appease the Lord' (len: 48)
+  C: 'To obey is better than sacrifice, and to heed than the fat of rams' (len: 68) [CORRECT]
+  D: 'Kings are not subject to the word of the Lord' (len: 47)
+
+ID: Q_SS2_CRS_023
+Question: What was the ultimate divine consequence of Saul's persistent disobedience?
+Correct [D]: God rejected him from being king over Israel and transferred the kingdom to David (len: 81)
+Target Distractor [C]: He was carried captive to Babylon immediately (len: 45)
+All Options:
+  A: His palace was burned by fire from heaven (len: 41)
+  B: He was struck with leprosy like Uzziah (len: 38)
+  C: He was carried captive to Babylon immediately (len: 45) [TARGET]
+  D: God rejected him from being king over Israel and transferred the kingdom to David (len: 81) [CORRECT]
+
+ID: Q_SS2_CRS_024
+Question: When Abraham demonstrated prompt obedience by preparing to offer Isaac on Mount Moriah, God promised that:
+Correct [D]: 'In your seed all the nations of the earth shall be blessed, because you have obeyed My voice' (len: 94)
+Target Distractor [C]: Isaac would immediately become the king of Canaan (len: 49)
+All Options:
+  A: The Philistines would become his servants forever (len: 49)
+  B: He would never experience any trials again (len: 42)
+  C: Isaac would immediately become the king of Canaan (len: 49) [TARGET]
+  D: 'In your seed all the nations of the earth shall be blessed, because you have obeyed My voice' (len: 94) [CORRECT]
+
+==================== Citizenship and Heritage Studies (13) ====================
+
+ID: Q_SS2_CHS_001
+Question: What does the supremacy of the 1999 Constitution of the Federal Republic of Nigeria imply?
+Correct [D]: Its provisions have binding force on all authorities and persons throughout Nigeria, and any law inconsistent with it is void (len: 125)
+Target Distractor [B]: The President is above the law and cannot be questioned by courts (len: 65)
+All Options:
+  A: Customary practices override written constitutional provisions (len: 62)
+  B: The President is above the law and cannot be questioned by courts (len: 65) [TARGET]
+  C: State laws always supersede federal laws in all circumstances (len: 61)
+  D: Its provisions have binding force on all authorities and persons throughout Nigeria, and any law inconsistent with it is void (len: 125) [CORRECT]
+
+ID: Q_SS2_CHS_006
+Question: The constitutional principle that requires appointments in federal agencies to reflect the diverse linguistic and ethnic makeup of Nigeria is called:
+Correct [B]: Federal Character Principle (len: 27)
+Target Distractor [C]: Unitary Representation (len: 22)
+All Options:
+  A: Judicial Precedent (len: 18)
+  B: Federal Character Principle (len: 27) [CORRECT]
+  C: Unitary Representation (len: 22) [TARGET]
+  D: Privatization Policy (len: 20)
+
+ID: Q_SS2_CHS_007
+Question: In Nigeria, the educational objectives under Chapter II obligate the state to strive towards providing:
+Correct [A]: Free, compulsory, and universal primary education as and when practicable (len: 73)
+Target Distractor [C]: Compulsory overseas university education for all citizens (len: 57)
+All Options:
+  A: Free, compulsory, and universal primary education as and when practicable (len: 73) [CORRECT]
+  B: Paid commercial schooling only for urban elites (len: 47)
+  C: Compulsory overseas university education for all citizens (len: 57) [TARGET]
+  D: The abolition of all public secondary schools (len: 45)
+
+ID: Q_SS2_CHS_008
+Question: Why are the Fundamental Objectives and Directive Principles in Chapter II generally described as non-justiciable?
+Correct [D]: Citizens cannot directly sue the government in a law court solely for failure to provide them (len: 93)
+Target Distractor [A]: They expire automatically after every general election (len: 54)
+All Options:
+  A: They expire automatically after every general election (len: 54) [TARGET]
+  B: They were drafted by foreign military officers (len: 46)
+  C: They apply only to foreigners visiting the country (len: 50)
+  D: Citizens cannot directly sue the government in a law court solely for failure to provide them (len: 93) [CORRECT]
+
+ID: Q_SS2_CHS_009
+Question: Which political philosopher popularized the doctrine of separation of powers in his work 'The Spirit of the Laws'?
+Correct [C]: Baron de Montesquieu (len: 20)
+Target Distractor [D]: Niccolò Machiavelli (len: 19)
+All Options:
+  A: Karl Marx (len: 9)
+  B: Thomas Hobbes (len: 13)
+  C: Baron de Montesquieu (len: 20) [CORRECT]
+  D: Niccolò Machiavelli (len: 19) [TARGET]
+
+ID: Q_SS2_CHS_010
+Question: In Nigeria's presidential system, the primary constitutional duty of the National Assembly (Legislature) is to:
+Correct [A]: Make laws for the peace, order, and good governance of the federation (len: 69)
+Target Distractor [C]: Interpret the constitution and judge court cases (len: 48)
+All Options:
+  A: Make laws for the peace, order, and good governance of the federation (len: 69) [CORRECT]
+  B: Execute laws and enforce judicial warrants (len: 42)
+  C: Interpret the constitution and judge court cases (len: 48) [TARGET]
+  D: Command the armed forces directly in battle (len: 43)
+
+ID: Q_SS2_CHS_011
+Question: How does the Nigerian Judiciary exercise a check on the powers of the Executive and Legislature?
+Correct [D]: Through the power of judicial review to declare unconstitutional laws and executive actions null and void (len: 105)
+Target Distractor [B]: By voting to dismiss ministers during senate plenary (len: 52)
+All Options:
+  A: By ordering military generals into armed combat (len: 47)
+  B: By voting to dismiss ministers during senate plenary (len: 52) [TARGET]
+  C: By preparing the annual national budget estimates (len: 49)
+  D: Through the power of judicial review to declare unconstitutional laws and executive actions null and void (len: 105) [CORRECT]
+
+ID: Q_SS2_CHS_014
+Question: The principle of political neutrality requires civil servants to:
+Correct [A]: Serve the government of the day faithfully without openly engaging in partisan politics (len: 87)
+Target Distractor [D]: Contest for parliamentary seats while remaining in active service (len: 65)
+All Options:
+  A: Serve the government of the day faithfully without openly engaging in partisan politics (len: 87) [CORRECT]
+  B: Campaign openly for the ruling political party during elections (len: 63)
+  C: Refuse to execute policies formulated by newly elected leaders (len: 62)
+  D: Contest for parliamentary seats while remaining in active service (len: 65) [TARGET]
+
+ID: Q_SS2_CHS_015
+Question: Which of the following is a major administrative bottleneck confronting the Nigerian public service?
+Correct [A]: Excessive red tape and bureaucratic delays (len: 42)
+Target Distractor [C]: Total absence of hierarchy in ministries (len: 40)
+All Options:
+  A: Excessive red tape and bureaucratic delays (len: 42) [CORRECT]
+  B: Lack of written government regulations (len: 38)
+  C: Total absence of hierarchy in ministries (len: 40) [TARGET]
+  D: Too few ministries in the federation (len: 36)
+
+ID: Q_SS2_CHS_016
+Question: The independent government watchdog established to investigate citizen complaints against administrative injustice or maladministration is the:
+Correct [C]: Public Complaints Commission (Ombudsman) (len: 40)
+Target Distractor [D]: Corporate Affairs Commission (len: 28)
+All Options:
+  A: National Orientation Agency (len: 27)
+  B: Federal Road Safety Corps (len: 25)
+  C: Public Complaints Commission (Ombudsman) (len: 40) [CORRECT]
+  D: Corporate Affairs Commission (len: 28) [TARGET]
+
+ID: Q_SS2_CHS_017
+Question: Which of the following sites in Nigeria was the first to be inscribed as a UNESCO World Heritage Site in 1999?
+Correct [D]: Sukur Cultural Landscape in Adamawa State (len: 41)
+Target Distractor [B]: Osun-Osogbo Sacred Grove (len: 24)
+All Options:
+  A: Zuma Rock in Niger State (len: 24)
+  B: Osun-Osogbo Sacred Grove (len: 24) [TARGET]
+  C: Yankari Game Reserve (len: 20)
+  D: Sukur Cultural Landscape in Adamawa State (len: 41) [CORRECT]
+
+ID: Q_SS2_CHS_019
+Question: Which Nigerian national park is internationally renowned for its warm spring (Wikki Warm Springs) and wildlife conservation?
+Correct [B]: Yankari National Park (Bauchi State) (len: 36)
+Target Distractor [C]: Cross River National Park (len: 25)
+All Options:
+  A: Kainji Lake National Park (len: 25)
+  B: Yankari National Park (Bauchi State) (len: 36) [CORRECT]
+  C: Cross River National Park (len: 25) [TARGET]
+  D: Kamuku National Park (len: 20)
+
+ID: Q_SS2_CHS_020
+Question: Why is the preservation of national heritage sites critical to Nigerian citizenship and national development?
+Correct [C]: It fosters cultural pride, preserves historical identity, and generates ecotourism revenue (len: 90)
+Target Distractor [A]: It encourages the deforestation of indigenous rain forests (len: 58)
+All Options:
+  A: It encourages the deforestation of indigenous rain forests (len: 58) [TARGET]
+  B: It provides land for foreign military weapon testing (len: 52)
+  C: It fosters cultural pride, preserves historical identity, and generates ecotourism revenue (len: 90) [CORRECT]
+  D: It replaces modern scientific education with mythology (len: 54)
+
+==================== Government (14) ====================
+
+ID: Q_SS2_GOV_002
+Question: Why was Indirect Rule particularly successful in the Northern Protectorate of Nigeria?
+Correct [B]: The existing centralized Sokoto Caliphate system with established Emirs, courts, and direct taxation made administration straightforward (len: 136)
+Target Distractor [C]: The local people had embraced Christianity prior to Lugard's arrival (len: 68)
+All Options:
+  A: All traditional rulers had attended British military academies (len: 62)
+  B: The existing centralized Sokoto Caliphate system with established Emirs, courts, and direct taxation made administration straightforward (len: 136) [CORRECT]
+  C: The local people had embraced Christianity prior to Lugard's arrival (len: 68) [TARGET]
+  D: No traditional authority existed in the region before colonial rule (len: 67)
+
+ID: Q_SS2_GOV_003
+Question: Why did Indirect Rule encounter widespread failure and violent resistance in Eastern Nigeria?
+Correct [B]: The Igbo society was largely egalitarian and republican without centralized traditional kings, leading to resentment of artificial 'Warrant Chiefs' (len: 147)
+Target Distractor [A]: The British refused to collect taxes in the Eastern region (len: 58)
+All Options:
+  A: The British refused to collect taxes in the Eastern region (len: 58) [TARGET]
+  B: The Igbo society was largely egalitarian and republican without centralized traditional kings, leading to resentment of artificial 'Warrant Chiefs' (len: 147) [CORRECT]
+  C: The French military had already colonized Eastern Nigeria (len: 57)
+  D: The region had no agricultural produce to export (len: 48)
+
+ID: Q_SS2_GOV_004
+Question: In contrast to the British Indirect Rule, the French colonial administration primarily practiced the policy of:
+Correct [B]: Assimilation and Direct Rule (len: 28)
+Target Distractor [D]: Constitutional Monarchy (len: 23)
+All Options:
+  A: Dual Mandate (len: 12)
+  B: Assimilation and Direct Rule (len: 28) [CORRECT]
+  C: Federal Association (len: 19)
+  D: Constitutional Monarchy (len: 23) [TARGET]
+
+ID: Q_SS2_GOV_005
+Question: Who is universally recognized as the 'Father of Nigerian Nationalism'?
+Correct [C]: Herbert Macaulay (len: 16)
+Target Distractor [A]: Obafemi Awolowo (len: 15)
+All Options:
+  A: Obafemi Awolowo (len: 15) [TARGET]
+  B: Nnamdi Azikiwe (len: 14)
+  C: Herbert Macaulay (len: 16) [CORRECT]
+  D: Ahmadu Bello (len: 12)
+
+ID: Q_SS2_GOV_006
+Question: Which influential nationalist newspaper was established by Dr. Nnamdi Azikiwe in 1937 to champion African emancipation?
+Correct [A]: The West African Pilot (len: 22)
+Target Distractor [D]: The Nigerian Tribune (len: 20)
+All Options:
+  A: The West African Pilot (len: 22) [CORRECT]
+  B: Lagos Weekly Record (len: 19)
+  C: The Daily Times (len: 15)
+  D: The Nigerian Tribune (len: 20) [TARGET]
+
+ID: Q_SS2_GOV_008
+Question: Which external factor significantly accelerated the pace of Nigerian nationalism after 1945?
+Correct [A]: The return of WWII ex-servicemen who had fought alongside Europeans and shattered the myth of white superiority (len: 111)
+Target Distractor [D]: The immediate withdrawal of all British banks from Africa (len: 57)
+All Options:
+  A: The return of WWII ex-servicemen who had fought alongside Europeans and shattered the myth of white superiority (len: 111) [CORRECT]
+  B: The invasion of West Africa by the Japanese empire (len: 50)
+  C: The direct intervention of the League of Nations (len: 48)
+  D: The immediate withdrawal of all British banks from Africa (len: 57) [TARGET]
+
+ID: Q_SS2_GOV_011
+Question: Why was the 1951 Macpherson Constitution widely praised for its participatory process?
+Correct [C]: Extensive grassroots consultations were conducted from village meetings to provincial, regional, and national conferences at Ibadan (len: 131)
+Target Distractor [D]: It completely abolished the office of the colonial Governor (len: 59)
+All Options:
+  A: It was approved by a direct referendum of all voters (len: 52)
+  B: It was drafted entirely by university students in London (len: 56)
+  C: Extensive grassroots consultations were conducted from village meetings to provincial, regional, and national conferences at Ibadan (len: 131) [CORRECT]
+  D: It completely abolished the office of the colonial Governor (len: 59) [TARGET]
+
+ID: Q_SS2_GOV_012
+Question: A major demerit of the Richards Constitution of 1946 was that:
+Correct [A]: It was enacted without consulting the Nigerian people or nationalist leaders (len: 76)
+Target Distractor [C]: It excluded traditional rulers entirely from the regional houses of chiefs (len: 74)
+All Options:
+  A: It was enacted without consulting the Nigerian people or nationalist leaders (len: 76) [CORRECT]
+  B: It granted immediate independence before political parties were formed (len: 70)
+  C: It excluded traditional rulers entirely from the regional houses of chiefs (len: 74) [TARGET]
+  D: It abolished the Supreme Court of Nigeria (len: 41)
+
+ID: Q_SS2_GOV_014
+Question: Under the Independence Constitution of 1960, who served as Nigeria's Head of State?
+Correct [D]: The British Monarch (represented by the Governor-General) (len: 57)
+Target Distractor [C]: The Chief Justice of the Federation (len: 35)
+All Options:
+  A: The President of the Senate (len: 27)
+  B: An elected executive President (len: 30)
+  C: The Chief Justice of the Federation (len: 35) [TARGET]
+  D: The British Monarch (represented by the Governor-General) (len: 57) [CORRECT]
+
+ID: Q_SS2_GOV_015
+Question: What fundamental change was introduced by the 1963 Republican Constitution of Nigeria?
+Correct [A]: It severed monarchical ties with Britain, made Nigeria a republic with an indigenous President, and made the Supreme Court the highest appellate court (len: 150)
+Target Distractor [B]: It unified the three regions into a single unitary system (len: 57)
+All Options:
+  A: It severed monarchical ties with Britain, made Nigeria a republic with an indigenous President, and made the Supreme Court the highest appellate court (len: 150) [CORRECT]
+  B: It unified the three regions into a single unitary system (len: 57) [TARGET]
+  C: It abolished the position of Prime Minister (len: 43)
+  D: It adopted the French civil law system (len: 38)
+
+ID: Q_SS2_GOV_018
+Question: Which of the following was a major cause cited for military intervention in Nigerian politics?
+Correct [A]: Rampant corruption, widespread election rigging, and political instability (len: 74)
+Target Distractor [B]: Surplus revenue from excessive export of manufacturing goods (len: 60)
+All Options:
+  A: Rampant corruption, widespread election rigging, and political instability (len: 74) [CORRECT]
+  B: Surplus revenue from excessive export of manufacturing goods (len: 60) [TARGET]
+  C: The complete absence of political parties (len: 41)
+  D: Invasion by neighbouring West African countries (len: 47)
+
+ID: Q_SS2_GOV_019
+Question: Which national integration program was instituted by General Yakubu Gowon's military regime in 1973?
+Correct [D]: National Youth Service Corps (NYSC) (len: 35)
+Target Distractor [A]: National Health Insurance Scheme (len: 32)
+All Options:
+  A: National Health Insurance Scheme (len: 32) [TARGET]
+  B: Universal Basic Education (UBE) (len: 31)
+  C: Better Life for Rural Women (len: 27)
+  D: National Youth Service Corps (NYSC) (len: 35) [CORRECT]
+
+ID: Q_SS2_GOV_020
+Question: A major systemic defect of military administration in governance is:
+Correct [D]: Suppression of fundamental human rights, lack of democratic accountability, and rule by arbitrary decrees (len: 105)
+Target Distractor [A]: Strict compliance with constitutional separation of powers (len: 58)
+All Options:
+  A: Strict compliance with constitutional separation of powers (len: 58) [TARGET]
+  B: Excessive public consultation before policy decisions (len: 53)
+  C: Frequent nationwide referendums on local issues (len: 47)
+  D: Suppression of fundamental human rights, lack of democratic accountability, and rule by arbitrary decrees (len: 105) [CORRECT]
+
+ID: Q_SS2_GOV_021
+Question: Civil rule is fundamentally characterized by:
+Correct [D]: Government by elected civilian representatives guided by a constitution and the rule of law (len: 91)
+Target Distractor [B]: Government headed by uniformed military officers ruling by decrees (len: 66)
+All Options:
+  A: Direct military tribunal control over civilian courts (len: 53)
+  B: Government headed by uniformed military officers ruling by decrees (len: 66) [TARGET]
+  C: Absolute hereditary succession without elections (len: 48)
+  D: Government by elected civilian representatives guided by a constitution and the rule of law (len: 91) [CORRECT]
+
+==================== Geography (6) ====================
+
+ID: Q_SS2_GEO_003
+Question: Why are cement manufacturing factories in Nigeria, such as Dangote Cement at Obajana and Ewekoro, located close to their raw materials?
+Correct [C]: Limestone is heavy and bulky (weight-losing during processing), making transport over long distances expensive (len: 110)
+Target Distractor [D]: Government regulations ban the movement of limestone across state borders (len: 73)
+All Options:
+  A: Cement must be sold within two hours of production (len: 50)
+  B: Limestone must be frozen immediately upon extraction (len: 52)
+  C: Limestone is heavy and bulky (weight-losing during processing), making transport over long distances expensive (len: 110) [CORRECT]
+  D: Government regulations ban the movement of limestone across state borders (len: 73) [TARGET]
+
+ID: Q_SS2_GEO_005
+Question: Which industrial zone is the most heavily concentrated manufacturing hub in Nigeria?
+Correct [D]: Lagos-Ikeja-Ota industrial axis (len: 31)
+Target Distractor [C]: Maiduguri-Yola axis (len: 19)
+All Options:
+  A: Lokoja-Kabba axis (len: 17)
+  B: Sokoto-Gusau axis (len: 17)
+  C: Maiduguri-Yola axis (len: 19) [TARGET]
+  D: Lagos-Ikeja-Ota industrial axis (len: 31) [CORRECT]
+
+ID: Q_SS2_GEO_009
+Question: Which of the following is a vital real-world application of GIS?
+Correct [C]: Urban planning, disaster hazard mapping, and vehicle route navigation (len: 69)
+Target Distractor [B]: Printing physical postage stamps manually (len: 41)
+All Options:
+  A: Manufacturing manual hand pumps (len: 31)
+  B: Printing physical postage stamps manually (len: 41) [TARGET]
+  C: Urban planning, disaster hazard mapping, and vehicle route navigation (len: 69) [CORRECT]
+  D: Grading handwritten classroom essays (len: 36)
+
+ID: Q_SS2_GEO_010
+Question: How does GIS differ fundamentally from a traditional static paper map?
+Correct [B]: GIS integrates spatial maps with dynamic relational databases for interactive querying and spatial analysis (len: 107)
+Target Distractor [C]: Paper maps can be updated instantly in real time over satellite feeds (len: 69)
+All Options:
+  A: GIS cannot display physical roads or water bodies (len: 49)
+  B: GIS integrates spatial maps with dynamic relational databases for interactive querying and spatial analysis (len: 107) [CORRECT]
+  C: Paper maps can be updated instantly in real time over satellite feeds (len: 69) [TARGET]
+  D: GIS does not require any geographic coordinate system (len: 53)
+
+ID: Q_SS2_GEO_013
+Question: In GIS spatial data modeling, vector data represents real-world geographic features using:
+Correct [A]: Points, lines (arcs), and polygons (areas) (len: 42)
+Target Distractor [B]: A grid of pixels containing colour values (len: 41)
+All Options:
+  A: Points, lines (arcs), and polygons (areas) (len: 42) [CORRECT]
+  B: A grid of pixels containing colour values (len: 41) [TARGET]
+  C: Audio recording sound waves (len: 27)
+  D: Continuous analog magnetic tapes (len: 32)
+
+ID: Q_SS2_GEO_014
+Question: Raster data in GIS is structured as:
+Correct [A]: A matrix or grid of cells (pixels), where each cell has a specific coordinate and value (len: 87)
+Target Distractor [C]: Isolated vector nodes connected by rubber bands (len: 47)
+All Options:
+  A: A matrix or grid of cells (pixels), where each cell has a specific coordinate and value (len: 87) [CORRECT]
+  B: A sequence of handwritten letters (len: 33)
+  C: Isolated vector nodes connected by rubber bands (len: 47) [TARGET]
+  D: A collection of paper survey field notes (len: 40)
+
+==================== Economics (9) ====================
+
+ID: Q_SS2_ECO_003
+Question: To stimulate economic activity and combat unemployment during an economic recession, the government should adopt:
+Correct [A]: An expansionary fiscal policy (increasing government spending and reducing taxes) (len: 81)
+Target Distractor [B]: A contractionary fiscal policy (reducing spending and raising taxes) (len: 68)
+All Options:
+  A: An expansionary fiscal policy (increasing government spending and reducing taxes) (len: 81) [CORRECT]
+  B: A contractionary fiscal policy (reducing spending and raising taxes) (len: 68) [TARGET]
+  C: A complete ban on commercial bank lending (len: 41)
+  D: A fixed ceiling on workers' wages (len: 33)
+
+ID: Q_SS2_ECO_006
+Question: A budget deficit occurs when:
+Correct [B]: Total government expenditure exceeds total expected revenue (len: 59)
+Target Distractor [A]: Total government revenue exceeds total expenditure (len: 50)
+All Options:
+  A: Total government revenue exceeds total expenditure (len: 50) [TARGET]
+  B: Total government expenditure exceeds total expected revenue (len: 59) [CORRECT]
+  C: Exports exceed imports (len: 22)
+  D: External debt is completely repaid (len: 34)
+
+ID: Q_SS2_ECO_007
+Question: Which of the following is a common method used by governments to finance a budget deficit?
+Correct [C]: Issuing government bonds, treasury bills, and domestic/external borrowing (len: 73)
+Target Distractor [B]: Reducing the price of consumer commodities (len: 42)
+All Options:
+  A: Closing down all commercial ports (len: 33)
+  B: Reducing the price of consumer commodities (len: 42) [TARGET]
+  C: Issuing government bonds, treasury bills, and domestic/external borrowing (len: 73) [CORRECT]
+  D: Disbanding the national revenue agency (len: 38)
+
+ID: Q_SS2_ECO_011
+Question: Net National Product (NNP) at market prices is mathematically defined as:
+Correct [C]: GNP minus Depreciation (Capital Consumption Allowance) (len: 54)
+Target Distractor [D]: National Income plus Transfer Payments (len: 38)
+All Options:
+  A: GNP plus Subsidies (len: 18)
+  B: GDP plus Indirect Taxes (len: 23)
+  C: GNP minus Depreciation (Capital Consumption Allowance) (len: 54) [CORRECT]
+  D: National Income plus Transfer Payments (len: 38) [TARGET]
+
+ID: Q_SS2_ECO_012
+Question: Which of the following is a major challenge in accurately computing national income in developing countries like Nigeria?
+Correct [C]: The large non-monetized subsistence sector and informal economic transactions (len: 77)
+Target Distractor [A]: Excessive reliance on automated electronic census data (len: 54)
+All Options:
+  A: Excessive reliance on automated electronic census data (len: 54) [TARGET]
+  B: The total absence of commercial banks in cities (len: 47)
+  C: The large non-monetized subsistence sector and informal economic transactions (len: 77) [CORRECT]
+  D: The lack of imported foreign products (len: 37)
+
+ID: Q_SS2_ECO_014
+Question: Holding liquid cash to meet unforeseen emergencies, sudden illness, or urgent unexpected expenses represents the:
+Correct [B]: Precautionary motive (len: 20)
+Target Distractor [C]: Transactions motive (len: 19)
+All Options:
+  A: Speculative motive (len: 18)
+  B: Precautionary motive (len: 20) [CORRECT]
+  C: Transactions motive (len: 19) [TARGET]
+  D: Barter motive (len: 13)
+
+ID: Q_SS2_ECO_016
+Question: The total supply of money in an economy is officially controlled and regulated by the:
+Correct [D]: Central Bank (e.g. Central Bank of Nigeria) (len: 43)
+Target Distractor [A]: Securities and Exchange Commission (len: 34)
+All Options:
+  A: Securities and Exchange Commission (len: 34) [TARGET]
+  B: Commercial stockbrokers (len: 23)
+  C: Federal Inland Revenue Service (len: 30)
+  D: Central Bank (e.g. Central Bank of Nigeria) (len: 43) [CORRECT]
+
+ID: Q_SS2_ECO_017
+Question: Inflation is defined as:
+Correct [A]: A persistent and generalized increase in the general price level of goods and services over time (len: 96)
+Target Distractor [B]: A temporary rise in the price of a single commodity (len: 51)
+All Options:
+  A: A persistent and generalized increase in the general price level of goods and services over time (len: 96) [CORRECT]
+  B: A temporary rise in the price of a single commodity (len: 51) [TARGET]
+  C: A fall in the general price level (len: 33)
+  D: An increase in the value of the national currency (len: 49)
+
+ID: Q_SS2_ECO_018
+Question: Inflation caused by aggregate demand exceeding aggregate supply when an economy is near full capacity is called:
+Correct [D]: Demand-pull inflation (len: 21)
+Target Distractor [C]: Structural inflation (len: 20)
+All Options:
+  A: Imported inflation (len: 18)
+  B: Cost-push inflation (len: 19)
+  C: Structural inflation (len: 20) [TARGET]
+  D: Demand-pull inflation (len: 21) [CORRECT]
+
+==================== Financial Accounting (13) ====================
+
+ID: Q_SS2_ACC_001
+Question: What is the primary purpose of preparing a Profit and Loss Appropriation Account in a partnership?
+Correct [B]: To show how the net profit or loss of the partnership is shared among the partners according to their agreement (len: 111)
+Target Distractor [D]: To list the non-current assets and liabilities of the firm (len: 58)
+All Options:
+  A: To calculate the gross trading profit on goods sold (len: 51)
+  B: To show how the net profit or loss of the partnership is shared among the partners according to their agreement (len: 111) [CORRECT]
+  C: To record daily cash receipts and bank lodgements (len: 49)
+  D: To list the non-current assets and liabilities of the firm (len: 58) [TARGET]
+
+ID: Q_SS2_ACC_002
+Question: Which of the following items is credited to the Profit and Loss Appropriation Account?
+Correct [A]: Interest on partners' drawings (len: 30)
+Target Distractor [B]: Interest on partners' capital (len: 29)
+All Options:
+  A: Interest on partners' drawings (len: 30) [CORRECT]
+  B: Interest on partners' capital (len: 29) [TARGET]
+  C: Partners' salaries (len: 18)
+  D: Partners' commissions (len: 21)
+
+ID: Q_SS2_ACC_006
+Question: Under the fluctuating capital method, how is a partner's capital account maintained?
+Correct [B]: All transactions including capital introduced, drawings, interest, salary, and profit share are recorded in a single Capital Account (len: 132)
+Target Distractor [A]: The Capital Account balance remains permanently unchanged (len: 57)
+All Options:
+  A: The Capital Account balance remains permanently unchanged (len: 57) [TARGET]
+  B: All transactions including capital introduced, drawings, interest, salary, and profit share are recorded in a single Capital Account (len: 132) [CORRECT]
+  C: No Capital Account is opened in the general ledger (len: 50)
+  D: Only drawings are recorded in the Capital Account (len: 49)
+
+ID: Q_SS2_ACC_007
+Question: Under the fixed capital method, what is recorded in the partner's Capital Account?
+Correct [B]: Only the initial capital contributed and any permanent additions or withdrawals of capital (len: 90)
+Target Distractor [D]: Monthly salary payments to partners (len: 35)
+All Options:
+  A: Daily drawings of cash and goods (len: 32)
+  B: Only the initial capital contributed and any permanent additions or withdrawals of capital (len: 90) [CORRECT]
+  C: Annual share of profit and loss (len: 31)
+  D: Monthly salary payments to partners (len: 35) [TARGET]
+
+ID: Q_SS2_ACC_009
+Question: Which side of a partner's Capital Account normally reflects a credit balance?
+Correct [A]: Credit side, representing equity owed by the firm to the partner (len: 64)
+Target Distractor [D]: Neither side, as capital accounts carry zero balances (len: 53)
+All Options:
+  A: Credit side, representing equity owed by the firm to the partner (len: 64) [CORRECT]
+  B: Debit side, representing an asset of the partner (len: 48)
+  C: Both sides equally at all times (len: 31)
+  D: Neither side, as capital accounts carry zero balances (len: 53) [TARGET]
+
+ID: Q_SS2_ACC_010
+Question: A major advantage of maintaining fixed capital accounts over fluctuating accounts is that:
+Correct [A]: It keeps the original capital investment clearly identifiable and separate from operational profits and drawings (len: 112)
+Target Distractor [D]: It exempts the partnership from paying commercial taxes (len: 55)
+All Options:
+  A: It keeps the original capital investment clearly identifiable and separate from operational profits and drawings (len: 112) [CORRECT]
+  B: It eliminates the need to prepare a balance sheet (len: 49)
+  C: It prevents partners from ever withdrawing any profits (len: 54)
+  D: It exempts the partnership from paying commercial taxes (len: 55) [TARGET]
+
+ID: Q_SS2_ACC_011
+Question: Which of the following items is debited to a partner's Current Account?
+Correct [C]: Drawings made by the partner (len: 28)
+Target Distractor [D]: Share of net profit (len: 19)
+All Options:
+  A: Interest on capital (len: 19)
+  B: Partner's salary (len: 16)
+  C: Drawings made by the partner (len: 28) [CORRECT]
+  D: Share of net profit (len: 19) [TARGET]
+
+ID: Q_SS2_ACC_012
+Question: Interest on capital credited to a partner's Current Account is calculated as a percentage of:
+Correct [D]: The agreed capital balance contributed by the partner (len: 53)
+Target Distractor [C]: The total drawings taken during the year (len: 40)
+All Options:
+  A: The bank overdraft limit (len: 24)
+  B: The total sales turnover of the firm (len: 36)
+  C: The total drawings taken during the year (len: 40) [TARGET]
+  D: The agreed capital balance contributed by the partner (len: 53) [CORRECT]
+
+ID: Q_SS2_ACC_014
+Question: A debit balance on a partner's Current Account in the final balance sheet indicates that:
+Correct [D]: The partner has overdrawn their account and owes money to the partnership (len: 73)
+Target Distractor [C]: The partner is entitled to a bonus payment (len: 42)
+All Options:
+  A: The partnership has ceased trading (len: 34)
+  B: The partnership owes money to the partner (len: 41)
+  C: The partner is entitled to a bonus payment (len: 42) [TARGET]
+  D: The partner has overdrawn their account and owes money to the partnership (len: 73) [CORRECT]
+
+ID: Q_SS2_ACC_015
+Question: Where is a partner's salary credited in partnership accounting?
+Correct [A]: Partner's Current Account (len: 25)
+Target Distractor [C]: Drawings Account (len: 16)
+All Options:
+  A: Partner's Current Account (len: 25) [CORRECT]
+  B: Trading Account (len: 15)
+  C: Drawings Account (len: 16) [TARGET]
+  D: Sales Account (len: 13)
+
+ID: Q_SS2_ACC_016
+Question: In a partnership balance sheet prepared under the fixed capital method, how are partners' interests presented?
+Correct [D]: Capital Account balances are shown separately from Current Account balances in the equity section (len: 97)
+Target Distractor [B]: Capital and Current accounts are combined into a single cash balance (len: 68)
+All Options:
+  A: Capital accounts are completely omitted (len: 39)
+  B: Capital and Current accounts are combined into a single cash balance (len: 68) [TARGET]
+  C: Current accounts are listed under non-current liabilities (len: 57)
+  D: Capital Account balances are shown separately from Current Account balances in the equity section (len: 97) [CORRECT]
+
+ID: Q_SS2_ACC_017
+Question: A partner withdraws goods costing ₦8,000 for private domestic use. What is the correct accounting entry?
+Correct [C]: Debit Partner's Drawings Account (or Current Account); Credit Purchases Account (len: 79)
+Target Distractor [B]: Debit Sales Account; Credit Partner's Current Account (len: 53)
+All Options:
+  A: Debit Purchases Account; Credit Inventory Account (len: 49)
+  B: Debit Sales Account; Credit Partner's Current Account (len: 53) [TARGET]
+  C: Debit Partner's Drawings Account (or Current Account); Credit Purchases Account (len: 79) [CORRECT]
+  D: Debit Trading Account; Credit Capital Account (len: 45)
+
+ID: Q_SS2_ACC_018
+Question: Interest on drawings of 5% is charged on a partner's total annual drawings of ₦40,000. What is the journal entry to record this charge?
+Correct [A]: Debit Partner's Current Account ₦2,000; Credit Profit and Loss Appropriation Account ₦2,000 (len: 91)
+Target Distractor [B]: Debit Appropriation Account ₦2,000; Credit Partner's Current Account ₦2,000 (len: 75)
+All Options:
+  A: Debit Partner's Current Account ₦2,000; Credit Profit and Loss Appropriation Account ₦2,000 (len: 91) [CORRECT]
+  B: Debit Appropriation Account ₦2,000; Credit Partner's Current Account ₦2,000 (len: 75) [TARGET]
+  C: Debit Bank Account ₦2,000; Credit Drawings Account ₦2,000 (len: 57)
+  D: Debit Capital Account ₦2,000; Credit Bank Account ₦2,000 (len: 56)
+
+==================== Commerce (15) ====================
+
+ID: Q_SS2_COM_001
+Question: Advertising is defined as:
+Correct [D]: Any paid form of non-personal presentation and promotion of ideas, goods, or services by an identified sponsor (len: 110)
+Target Distractor [C]: The direct physical transportation of farm produce to market (len: 60)
+All Options:
+  A: The storage of inventory in a bonded warehouse (len: 46)
+  B: Face-to-face oral communication between a buyer and a seller (len: 60)
+  C: The direct physical transportation of farm produce to market (len: 60) [TARGET]
+  D: Any paid form of non-personal presentation and promotion of ideas, goods, or services by an identified sponsor (len: 110) [CORRECT]
+
+ID: Q_SS2_COM_003
+Question: Competitive advertising is predominantly used by businesses to:
+Correct [B]: Convince consumers to choose their specific brand over rival competing brands in a saturated market (len: 99)
+Target Distractor [C]: Comply with corporate annual tax audit regulations (len: 50)
+All Options:
+  A: Announce the dissolution of a partnership (len: 41)
+  B: Convince consumers to choose their specific brand over rival competing brands in a saturated market (len: 99) [CORRECT]
+  C: Comply with corporate annual tax audit regulations (len: 50) [TARGET]
+  D: Recruit entry-level university graduates (len: 40)
+
+ID: Q_SS2_COM_004
+Question: Which of the following is a major economic criticism frequently leveled against commercial advertising?
+Correct [C]: High advertising expenditures can inflate the final selling price paid by consumers (len: 83)
+Target Distractor [B]: It prevents consumers from learning about new products (len: 54)
+All Options:
+  A: It completely halts market competition (len: 38)
+  B: It prevents consumers from learning about new products (len: 54) [TARGET]
+  C: High advertising expenditures can inflate the final selling price paid by consumers (len: 83) [CORRECT]
+  D: It forces producers to shut down factories (len: 42)
+
+ID: Q_SS2_COM_005
+Question: Which advertising medium combines sight, sound, motion, and colour to achieve the highest emotional impact on consumers?
+Correct [B]: Television (len: 10)
+Target Distractor [C]: Newspaper (len: 9)
+All Options:
+  A: Radio (len: 5)
+  B: Television (len: 10) [CORRECT]
+  C: Newspaper (len: 9) [TARGET]
+  D: Handbill (len: 8)
+
+ID: Q_SS2_COM_006
+Question: Why is radio advertising highly effective in reaching rural communities across Nigeria?
+Correct [A]: It overcomes literacy barriers and broadcasts in diverse local indigenous languages at affordable receiver cost (len: 111)
+Target Distractor [B]: It requires broadband fibre-optic internet connection (len: 53)
+All Options:
+  A: It overcomes literacy barriers and broadcasts in diverse local indigenous languages at affordable receiver cost (len: 111) [CORRECT]
+  B: It requires broadband fibre-optic internet connection (len: 53) [TARGET]
+  C: It is visible only in urban shopping malls (len: 42)
+  D: It cannot be received without electrical grid power (len: 51)
+
+ID: Q_SS2_COM_008
+Question: A notable merit of digital and social media advertising over traditional newspaper advertising is:
+Correct [D]: Precise demographic targeting and measurable real-time engagement analytics (len: 75)
+Target Distractor [A]: Strict government censorship of every daily post (len: 48)
+All Options:
+  A: Strict government censorship of every daily post (len: 48) [TARGET]
+  B: Higher printing costs per page (len: 30)
+  C: Inability to reach young mobile users (len: 37)
+  D: Precise demographic targeting and measurable real-time engagement analytics (len: 75) [CORRECT]
+
+ID: Q_SS2_COM_009
+Question: Tourism as a commercial activity involves:
+Correct [D]: Traveling to and staying in places outside one's usual environment for leisure, business, or recreation (len: 103)
+Target Distractor [B]: Permanent migration to another country for citizenship (len: 54)
+All Options:
+  A: Smuggling contraband goods across creeks (len: 40)
+  B: Permanent migration to another country for citizenship (len: 54) [TARGET]
+  C: Military deployment along territorial borders (len: 45)
+  D: Traveling to and staying in places outside one's usual environment for leisure, business, or recreation (len: 103) [CORRECT]
+
+ID: Q_SS2_COM_010
+Question: Which tourist center in Nigeria is famous for the confluence where hot and cold springs flow side by side while maintaining their thermal identities?
+Correct [D]: Ikogosi Warm Springs (Ekiti State) (len: 34)
+Target Distractor [C]: Obudu Mountain Resort (len: 21)
+All Options:
+  A: Zuma Rock (len: 9)
+  B: Olumo Rock (Abeokuta) (len: 21)
+  C: Obudu Mountain Resort (len: 21) [TARGET]
+  D: Ikogosi Warm Springs (Ekiti State) (len: 34) [CORRECT]
+
+ID: Q_SS2_COM_011
+Question: How does international tourism contribute significantly to Nigeria's national economy?
+Correct [A]: It earns foreign exchange, generates employment in hospitality, and stimulates local craft industries (len: 101)
+Target Distractor [B]: It eliminates the need for domestic agriculture (len: 47)
+All Options:
+  A: It earns foreign exchange, generates employment in hospitality, and stimulates local craft industries (len: 101) [CORRECT]
+  B: It eliminates the need for domestic agriculture (len: 47) [TARGET]
+  C: It increases the nation's external debt burden (len: 46)
+  D: It replaces commercial banking systems (len: 38)
+
+ID: Q_SS2_COM_013
+Question: The fundamental insurance principle of 'Indemnity' means that:
+Correct [C]: The insured is restored to their exact financial position immediately prior to the loss, without making a profit (len: 112)
+Target Distractor [A]: The insurance company confiscates all property belonging to the insured (len: 71)
+All Options:
+  A: The insurance company confiscates all property belonging to the insured (len: 71) [TARGET]
+  B: The insured receives double the monetary value of the damaged item (len: 66)
+  C: The insured is restored to their exact financial position immediately prior to the loss, without making a profit (len: 112) [CORRECT]
+  D: Life policies pay out only after sixty years (len: 44)
+
+ID: Q_SS2_COM_014
+Question: The principle of 'Uberrima Fides' (Utmost Good Faith) requires that:
+Correct [D]: Both parties disclose all material facts fully and honestly when entering into the contract (len: 91)
+Target Distractor [B]: The insurance company pays claims even if the loss was caused intentionally by the insured (len: 90)
+All Options:
+  A: All claims must be settled in cash within 24 hours (len: 50)
+  B: The insurance company pays claims even if the loss was caused intentionally by the insured (len: 90) [TARGET]
+  C: The insured must insure the same risk with ten different companies (len: 66)
+  D: Both parties disclose all material facts fully and honestly when entering into the contract (len: 91) [CORRECT]
+
+ID: Q_SS2_COM_015
+Question: Why is a person not permitted to take out a fire insurance policy on a neighbor's house?
+Correct [A]: The person lacks 'insurable interest' in the neighbor's property (len: 64)
+Target Distractor [B]: Fire insurance can only be bought by government agencies (len: 56)
+All Options:
+  A: The person lacks 'insurable interest' in the neighbor's property (len: 64) [CORRECT]
+  B: Fire insurance can only be bought by government agencies (len: 56) [TARGET]
+  C: Houses are too expensive to insure (len: 34)
+  D: Private houses do not catch fire (len: 32)
+
+ID: Q_SS2_COM_018
+Question: A bank overdraft is an arrangement where a commercial bank allows a current account customer to:
+Correct [A]: Draw cheques for an amount greater than the balance standing to their credit, up to an agreed limit (len: 99)
+Target Distractor [D]: Open an account without any identification documents (len: 52)
+All Options:
+  A: Draw cheques for an amount greater than the balance standing to their credit, up to an agreed limit (len: 99) [CORRECT]
+  B: Receive interest on dormant accounts (len: 36)
+  C: Print legal tender currency notes (len: 33)
+  D: Open an account without any identification documents (len: 52) [TARGET]
+
+ID: Q_SS2_COM_019
+Question: An account where funds are deposited for a predetermined specific duration (e.g. 90, 180, or 365 days) at an agreed fixed interest rate is a:
+Correct [A]: Fixed Deposit (Time Deposit) Account (len: 36)
+Target Distractor [C]: Non-resident Nigerian Account (len: 29)
+All Options:
+  A: Fixed Deposit (Time Deposit) Account (len: 36) [CORRECT]
+  B: Current Account (len: 15)
+  C: Non-resident Nigerian Account (len: 29) [TARGET]
+  D: Dormant Account (len: 15)
+
+ID: Q_SS2_COM_020
+Question: Commercial banks actively create credit through which financial process?
+Correct [C]: Lending out a portion of deposited funds while retaining statutory cash reserves (len: 80)
+Target Distractor [A]: Refusing to accept cash deposits from traders (len: 45)
+All Options:
+  A: Refusing to accept cash deposits from traders (len: 45) [TARGET]
+  B: Printing paper banknotes in their branches (len: 42)
+  C: Lending out a portion of deposited funds while retaining statutory cash reserves (len: 80) [CORRECT]
+  D: Investing only in gold bullion bars (len: 35)
+
+==================== Marketing (11) ====================
+
+ID: Q_SS2_MKT_001
+Question: Transportation contributes directly to marketing by creating which utility?
+Correct [A]: Place utility (moving goods from areas of surplus to areas of demand) (len: 69)
+Target Distractor [C]: Information utility (len: 19)
+All Options:
+  A: Place utility (moving goods from areas of surplus to areas of demand) (len: 69) [CORRECT]
+  B: Form utility (len: 12)
+  C: Information utility (len: 19) [TARGET]
+  D: Legal utility (len: 13)
+
+ID: Q_SS2_MKT_004
+Question: A severe infrastructural bottleneck confronting marketing distribution in Nigeria is:
+Correct [A]: Poor road maintenance, high vehicle operating costs, and port congestion (len: 72)
+Target Distractor [D]: The complete absence of private logistics firms (len: 47)
+All Options:
+  A: Poor road maintenance, high vehicle operating costs, and port congestion (len: 72) [CORRECT]
+  B: Excessive number of operational cargo airports (len: 46)
+  C: Over-supply of modern bullet trains (len: 35)
+  D: The complete absence of private logistics firms (len: 47) [TARGET]
+
+ID: Q_SS2_MKT_006
+Question: A private warehouse is owned and operated by:
+Correct [B]: An individual manufacturer or distributor for their own exclusive business storage (len: 82)
+Target Distractor [C]: The United Nations food program (len: 31)
+All Options:
+  A: The federal ministry of sports (len: 30)
+  B: An individual manufacturer or distributor for their own exclusive business storage (len: 82) [CORRECT]
+  C: The United Nations food program (len: 31) [TARGET]
+  D: Municipal taxi drivers (len: 22)
+
+ID: Q_SS2_MKT_008
+Question: Modern automated warehouses utilize barcodes and RFID technology primarily to:
+Correct [D]: Track inventory movements in real time and minimize storage errors (len: 66)
+Target Distractor [C]: Completely prevent goods from ever being sold (len: 45)
+All Options:
+  A: Replace electrical lighting with candlelight (len: 44)
+  B: Increase manual paperwork in the warehouse (len: 42)
+  C: Completely prevent goods from ever being sold (len: 45) [TARGET]
+  D: Track inventory movements in real time and minimize storage errors (len: 66) [CORRECT]
+
+ID: Q_SS2_MKT_009
+Question: A market union or trade association in Nigerian commercial markets is an organization formed by:
+Correct [D]: Traders selling similar goods to protect their business interests and regulate trade practices (len: 94)
+Target Distractor [B]: Customers seeking to boycott all local markets (len: 46)
+All Options:
+  A: Traffic wardens on highways (len: 27)
+  B: Customers seeking to boycott all local markets (len: 46) [TARGET]
+  C: Foreign embassy trade attaches (len: 30)
+  D: Traders selling similar goods to protect their business interests and regulate trade practices (len: 94) [CORRECT]
+
+ID: Q_SS2_MKT_010
+Question: Which of the following is a constructive function performed by market unions?
+Correct [D]: Settling commercial disputes between member traders and maintaining environmental sanitation (len: 92)
+Target Distractor [B]: Smuggling banned arms through the market stalls (len: 47)
+All Options:
+  A: Refusing to allow any buyer to enter the market (len: 47)
+  B: Smuggling banned arms through the market stalls (len: 47) [TARGET]
+  C: Eliminating all consumer choice by force (len: 40)
+  D: Settling commercial disputes between member traders and maintaining environmental sanitation (len: 92) [CORRECT]
+
+ID: Q_SS2_MKT_011
+Question: How can market unions sometimes act to the detriment of ordinary consumers?
+Correct [B]: By engaging in price-fixing cartels and barring non-union members from trading to restrict supply (len: 97)
+Target Distractor [A]: By offering goods at massive discount prices every day (len: 54)
+All Options:
+  A: By offering goods at massive discount prices every day (len: 54) [TARGET]
+  B: By engaging in price-fixing cartels and barring non-union members from trading to restrict supply (len: 97) [CORRECT]
+  C: By providing free home delivery to all shoppers (len: 47)
+  D: By paying consumers' transport fares (len: 36)
+
+ID: Q_SS2_MKT_012
+Question: In market structure terminology, a local market where there are countless small buyers and sellers trading identical agricultural produce without price control is described as:
+Correct [B]: A competitive market (len: 20)
+Target Distractor [A]: A pure monopoly (len: 15)
+All Options:
+  A: A pure monopoly (len: 15) [TARGET]
+  B: A competitive market (len: 20) [CORRECT]
+  C: An oligopoly (len: 12)
+  D: A monopsony (len: 11)
+
+ID: Q_SS2_MKT_013
+Question: Marketing facilitators (intermediaries) are defined as:
+Correct [B]: Individuals and organizations that assist in the distribution, financing, promotion, and movement of goods from producers to consumers (len: 134)
+Target Distractor [A]: Government tax inspectors only (len: 30)
+All Options:
+  A: Government tax inspectors only (len: 30) [TARGET]
+  B: Individuals and organizations that assist in the distribution, financing, promotion, and movement of goods from producers to consumers (len: 134) [CORRECT]
+  C: Judges in the appellate court (len: 29)
+  D: Factory security guards (len: 23)
+
+ID: Q_SS2_MKT_016
+Question: Advertising agencies and market research firms function as marketing facilitators by:
+Correct [C]: Designing communication campaigns and analyzing consumer behavior to enhance sales efficiency (len: 93)
+Target Distractor [B]: Manufacturing industrial assembly line robots (len: 45)
+All Options:
+  A: Mining coal and iron ore directly (len: 33)
+  B: Manufacturing industrial assembly line robots (len: 45) [TARGET]
+  C: Designing communication campaigns and analyzing consumer behavior to enhance sales efficiency (len: 93) [CORRECT]
+  D: Inspecting maritime shipping engines (len: 36)
+
+ID: Q_SS2_MKT_017
+Question: Which characteristic uniquely distinguishes mineral products in industrial marketing?
+Correct [C]: They are non-renewable, bulky, standardized natural raw materials extracted from the earth (len: 90)
+Target Distractor [D]: They require no specialized transportation equipment (len: 52)
+All Options:
+  A: They perish within forty-eight hours of extraction (len: 50)
+  B: They can be manufactured on local bakery ovens (len: 46)
+  C: They are non-renewable, bulky, standardized natural raw materials extracted from the earth (len: 90) [CORRECT]
+  D: They require no specialized transportation equipment (len: 52) [TARGET]
+
+==================== Digital Technologies (7) ====================
+
+ID: Q_SS2_DGT_001
+Question: Which component is regarded as the 'brain' of the computer, executing program instructions and processing data?
+Correct [D]: Central Processing Unit (CPU) (len: 29)
+Target Distractor [B]: Random Access Memory (RAM) (len: 26)
+All Options:
+  A: Power Supply Unit (PSU) (len: 23)
+  B: Random Access Memory (RAM) (len: 26) [TARGET]
+  C: Hard Disk Drive (HDD) (len: 21)
+  D: Central Processing Unit (CPU) (len: 29) [CORRECT]
+
+ID: Q_SS2_DGT_002
+Question: What type of computer memory is volatile, losing all its stored data immediately when electrical power is switched off?
+Correct [D]: RAM (Random Access Memory) (len: 26)
+Target Distractor [B]: ROM (Read Only Memory) (len: 22)
+All Options:
+  A: Magnetic tape (len: 13)
+  B: ROM (Read Only Memory) (len: 22) [TARGET]
+  C: Flash memory (len: 12)
+  D: RAM (Random Access Memory) (len: 26) [CORRECT]
+
+ID: Q_SS2_DGT_003
+Question: An operating system performs which of the following vital computer functions?
+Correct [A]: Managing hardware resources, memory allocation, file systems, and providing a user interface (len: 92)
+Target Distractor [D]: Generating physical electricity for peripheral devices (len: 54)
+All Options:
+  A: Managing hardware resources, memory allocation, file systems, and providing a user interface (len: 92) [CORRECT]
+  B: Directly manufacturing computer silicon microchips (len: 50)
+  C: Cooling the computer motherboard with water (len: 43)
+  D: Generating physical electricity for peripheral devices (len: 54) [TARGET]
+
+ID: Q_SS2_DGT_006
+Question: In advanced word processing, a macro is used to:
+Correct [C]: Record a sequence of repetitive commands or keystrokes so they can be executed with a single click or shortcut (len: 110)
+Target Distractor [B]: Check grammatical spelling in French (len: 36)
+All Options:
+  A: Physically clean the keyboard keys (len: 34)
+  B: Check grammatical spelling in French (len: 36) [TARGET]
+  C: Record a sequence of repetitive commands or keystrokes so they can be executed with a single click or shortcut (len: 110) [CORRECT]
+  D: Print documents without printer ink (len: 35)
+
+ID: Q_SS2_DGT_009
+Question: In spreadsheet programs like Microsoft Excel, which powerful interactive tool is used to quickly summarize, reorganize, and analyze large datasets?
+Correct [A]: Pivot Table (len: 11)
+Target Distractor [D]: Sparkline (len: 9)
+All Options:
+  A: Pivot Table (len: 11) [CORRECT]
+  B: Clip Art (len: 8)
+  C: WordArt (len: 7)
+  D: Sparkline (len: 9) [TARGET]
+
+ID: Q_SS2_DGT_010
+Question: What is the purpose of the VLOOKUP function in a spreadsheet?
+Correct [A]: To search vertically down the first column of a table for a value and return a corresponding value from another column (len: 118)
+Target Distractor [D]: To delete all empty rows in a worksheet (len: 39)
+All Options:
+  A: To search vertically down the first column of a table for a value and return a corresponding value from another column (len: 118) [CORRECT]
+  B: To create a 3D animated bar chart (len: 33)
+  C: To format cell text in bold uppercase (len: 37)
+  D: To delete all empty rows in a worksheet (len: 39) [TARGET]
+
+ID: Q_SS2_DGT_011
+Question: Which spreadsheet function would you use to calculate the total sales made ONLY in the 'Lagos' region?
+Correct [C]: SUMIF (or SUMIFS) (len: 17)
+Target Distractor [A]: AVERAGE (len: 7)
+All Options:
+  A: AVERAGE (len: 7) [TARGET]
+  B: COUNT (len: 5)
+  C: SUMIF (or SUMIFS) (len: 17) [CORRECT]
+  D: MAX (len: 3)

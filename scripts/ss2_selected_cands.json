@@ -1,0 +1,2158 @@
+{
+  "Biology": [
+    {
+      "id": "Q_SS2_BIO_001",
+      "question_text": "Which digestive enzyme present in human saliva initiates the chemical breakdown of cooked starch into maltose?",
+      "correct_option": "C",
+      "correct_text": "Ptyalin (salivary amylase)",
+      "target_dist_key": "A",
+      "target_dist_text": "Trypsin",
+      "all_options": {
+        "A": "Trypsin",
+        "B": "Pepsin",
+        "C": "Ptyalin (salivary amylase)",
+        "D": "Lipase"
+      }
+    },
+    {
+      "id": "Q_SS2_BIO_003",
+      "question_text": "Hydrochloric acid secreted by the oxyntic (parietal) cells of the gastric glands serves primarily to:",
+      "correct_option": "A",
+      "correct_text": "Kill ingested bacteria and provide an acidic medium to activate pepsinogen into pepsin",
+      "target_dist_key": "B",
+      "target_dist_text": "Emulsify large lipid globules into microscopic micelle droplets",
+      "all_options": {
+        "A": "Kill ingested bacteria and provide an acidic medium to activate pepsinogen into pepsin",
+        "B": "Emulsify large lipid globules into microscopic micelle droplets",
+        "C": "Neutralize acidic chyme entering from the duodenum",
+        "D": "Directly convert polypeptide chains into free amino acids"
+      }
+    },
+    {
+      "id": "Q_SS2_BIO_004",
+      "question_text": "In ruminant mammals such as cattle and sheep, which stomach compartment acts as the primary fermentation chamber housing cellulose-digesting bacteria?",
+      "correct_option": "B",
+      "correct_text": "Rumen (paunch)",
+      "target_dist_key": "A",
+      "target_dist_text": "Reticulum",
+      "all_options": {
+        "A": "Reticulum",
+        "B": "Rumen (paunch)",
+        "C": "Omasum",
+        "D": "Abomasum"
+      }
+    },
+    {
+      "id": "Q_SS2_BIO_005",
+      "question_text": "Bile produced by the liver and stored in the gall bladder performs what crucial digestive role in the duodenum?",
+      "correct_option": "D",
+      "correct_text": "It emulsifies fats into tiny droplets, increasing the surface area for pancreatic lipase",
+      "target_dist_key": "C",
+      "target_dist_text": "It digests cellulose fibers into glucose monomers",
+      "all_options": {
+        "A": "It synthesizes glycogen from absorbed lactic acid",
+        "B": "It chemically hydrolyzes proteins into dipeptides",
+        "C": "It digests cellulose fibers into glucose monomers",
+        "D": "It emulsifies fats into tiny droplets, increasing the surface area for pancreatic lipase"
+      }
+    },
+    {
+      "id": "Q_SS2_BIO_009",
+      "question_text": "Why do large multicellular organisms require an internal transport system, unlike microscopic unicellular protozoa?",
+      "correct_option": "B",
+      "correct_text": "Their surface area-to-volume ratio is too small for diffusion alone to supply deep cells",
+      "target_dist_key": "D",
+      "target_dist_text": "Their body tissues produce zero metabolic waste products",
+      "all_options": {
+        "A": "Their cell membranes are completely impermeable to water",
+        "B": "Their surface area-to-volume ratio is too small for diffusion alone to supply deep cells",
+        "C": "They lack cell nuclei and biochemical enzymes",
+        "D": "Their body tissues produce zero metabolic waste products"
+      }
+    },
+    {
+      "id": "Q_SS2_BIO_015",
+      "question_text": "In the ABO blood group system, an individual with blood group O is termed a 'universal donor' because their red blood cells possess:",
+      "correct_option": "B",
+      "correct_text": "Neither antigen A nor antigen B on their cell surface",
+      "target_dist_key": "C",
+      "target_dist_text": "Neither antibody a nor antibody b in their plasma",
+      "all_options": {
+        "A": "Both antigen A and antigen B simultaneously",
+        "B": "Neither antigen A nor antigen B on their cell surface",
+        "C": "Neither antibody a nor antibody b in their plasma",
+        "D": "Excess Rhesus agglutinogens"
+      }
+    },
+    {
+      "id": "Q_SS2_BIO_017",
+      "question_text": "What specialized respiratory structure is utilized for gaseous exchange by adult terrestrial insects like grasshoppers and cockroaches?",
+      "correct_option": "D",
+      "correct_text": "Tracheal system of tubes and spiracles",
+      "target_dist_key": "B",
+      "target_dist_text": "External filamentous gills",
+      "all_options": {
+        "A": "Alveolar vascular sacs",
+        "B": "External filamentous gills",
+        "C": "Book lungs and book gills",
+        "D": "Tracheal system of tubes and spiracles"
+      }
+    }
+  ],
+  "Chemistry": [
+    {
+      "id": "Q_SS2_CHM_003",
+      "question_text": "Acid rain is formed primarily when industrial emissions of which acidic oxides dissolve in atmospheric moisture?",
+      "correct_option": "C",
+      "correct_text": "Sulphur dioxide (SO2) and nitrogen dioxide (NO2)",
+      "target_dist_key": "A",
+      "target_dist_text": "Sodium oxide (Na2O) and calcium oxide (CaO)",
+      "all_options": {
+        "A": "Sodium oxide (Na2O) and calcium oxide (CaO)",
+        "B": "Carbon monoxide (CO) and argon (Ar)",
+        "C": "Sulphur dioxide (SO2) and nitrogen dioxide (NO2)",
+        "D": "Ammonia (NH3) and hydrogen gas (H2)"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_004",
+      "question_text": "The rapid proliferation of algal blooms in rivers caused by agricultural runoff of artificial phosphate and nitrate fertilizers is termed:",
+      "correct_option": "D",
+      "correct_text": "Eutrophication",
+      "target_dist_key": "B",
+      "target_dist_text": "Electrolysis",
+      "all_options": {
+        "A": "Halogenation",
+        "B": "Electrolysis",
+        "C": "Sublimation",
+        "D": "Eutrophication"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_005",
+      "question_text": "During electrolysis of an aqueous solution, positively charged ions (cations) migrate toward the:",
+      "correct_option": "B",
+      "correct_text": "Cathode (negative electrode) where reduction occurs",
+      "target_dist_key": "A",
+      "target_dist_text": "Anode (positive electrode) where oxidation occurs",
+      "all_options": {
+        "A": "Anode (positive electrode) where oxidation occurs",
+        "B": "Cathode (negative electrode) where reduction occurs",
+        "C": "Electrolyte solution surface",
+        "D": "Insulated copper connection terminal"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_006",
+      "question_text": "Faraday's First Law of Electrolysis states that the mass (m) of a substance liberated at an electrode is directly proportional to the:",
+      "correct_option": "D",
+      "correct_text": "Quantity of electric charge (Q) passed through the electrolyte",
+      "target_dist_key": "B",
+      "target_dist_text": "Atmospheric pressure above the electrolytic tank",
+      "all_options": {
+        "A": "Internal electrical resistance of the voltmeter",
+        "B": "Atmospheric pressure above the electrolytic tank",
+        "C": "Volume of glass container holding the solution",
+        "D": "Quantity of electric charge (Q) passed through the electrolyte"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_009",
+      "question_text": "An electrochemical cell (Galvanic or Voltaic cell) is an apparatus that converts:",
+      "correct_option": "A",
+      "correct_text": "Chemical energy into electrical energy via spontaneous redox reactions",
+      "target_dist_key": "B",
+      "target_dist_text": "Electrical energy into mechanical gravitational energy",
+      "all_options": {
+        "A": "Chemical energy into electrical energy via spontaneous redox reactions",
+        "B": "Electrical energy into mechanical gravitational energy",
+        "C": "Light energy directly into nuclear fission energy",
+        "D": "Sound vibrations into magnetic fields"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_010",
+      "question_text": "What is the primary function of the salt bridge in a standard Daniell electrochemical cell?",
+      "correct_option": "B",
+      "correct_text": "It completes the electrical circuit and maintains electrical neutrality in both half-cells",
+      "target_dist_key": "A",
+      "target_dist_text": "It accelerates the melting of copper metal electrodes",
+      "all_options": {
+        "A": "It accelerates the melting of copper metal electrodes",
+        "B": "It completes the electrical circuit and maintains electrical neutrality in both half-cells",
+        "C": "It filters insoluble impurities from distilled water",
+        "D": "It supplies external voltage to recharge batteries"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_017",
+      "question_text": "The solubility of a solute in a solvent at a specified temperature is defined as:",
+      "correct_option": "D",
+      "correct_text": "The maximum amount of solute in moles or grams that dissolves in 1 dm\u00b3 (or 100 g) of solvent at that temperature",
+      "target_dist_key": "B",
+      "target_dist_text": "The speed at which crystals sink to the bottom of a beaker",
+      "all_options": {
+        "A": "The boiling point of a dilute acid solution",
+        "B": "The speed at which crystals sink to the bottom of a beaker",
+        "C": "The electrical conductivity of pure molten salt",
+        "D": "The maximum amount of solute in moles or grams that dissolves in 1 dm\u00b3 (or 100 g) of solvent at that temperature"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_020",
+      "question_text": "A separation method that separates two soluble salts from a hot saturated solution based on differences in their solubilities at lower temperatures is:",
+      "correct_option": "A",
+      "correct_text": "Fractional crystallization",
+      "target_dist_key": "B",
+      "target_dist_text": "Paper chromatography",
+      "all_options": {
+        "A": "Fractional crystallization",
+        "B": "Paper chromatography",
+        "C": "Simple distillation",
+        "D": "Magnetic separation"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_021",
+      "question_text": "A dynamic chemical equilibrium is established in a closed system when:",
+      "correct_option": "A",
+      "correct_text": "The rate of the forward reaction equals the rate of the reverse reaction",
+      "target_dist_key": "D",
+      "target_dist_text": "The reaction vessel is permanently opened to the atmosphere",
+      "all_options": {
+        "A": "The rate of the forward reaction equals the rate of the reverse reaction",
+        "B": "All chemical reactants are completely exhausted",
+        "C": "The concentration of products becomes zero",
+        "D": "The reaction vessel is permanently opened to the atmosphere"
+      }
+    },
+    {
+      "id": "Q_SS2_CHM_022",
+      "question_text": "Le Chatelier's Principle states that if an external constraint (temperature, pressure, concentration) is applied to a system at equilibrium, the system will:",
+      "correct_option": "C",
+      "correct_text": "Shift in the direction that tends to counteract and neutralize the applied change",
+      "target_dist_key": "B",
+      "target_dist_text": "Stop all microscopic molecular collisions completely",
+      "all_options": {
+        "A": "Explode violently",
+        "B": "Stop all microscopic molecular collisions completely",
+        "C": "Shift in the direction that tends to counteract and neutralize the applied change",
+        "D": "Double the mass of all atoms present"
+      }
+    }
+  ],
+  "Physics": [
+    {
+      "id": "Q_SS2_PHY_001",
+      "question_text": "The natural property of light travelling in straight lines in a uniform, homogeneous medium is known as:",
+      "correct_option": "B",
+      "correct_text": "Rectilinear propagation of light",
+      "target_dist_key": "D",
+      "target_dist_text": "Total internal reflection",
+      "all_options": {
+        "A": "Diffraction of light",
+        "B": "Rectilinear propagation of light",
+        "C": "Polarization of light",
+        "D": "Total internal reflection"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_002",
+      "question_text": "What type of image is formed by a plane mirror on a vertical wall?",
+      "correct_option": "D",
+      "correct_text": "Virtual, erect, laterally inverted, and the same size as the object",
+      "target_dist_key": "A",
+      "target_dist_text": "Virtual, inverted, and enlarged",
+      "all_options": {
+        "A": "Virtual, inverted, and enlarged",
+        "B": "Real, inverted, and magnified",
+        "C": "Real, erect, and diminished",
+        "D": "Virtual, erect, laterally inverted, and the same size as the object"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_004",
+      "question_text": "Why are convex mirrors preferred over plane mirrors as side driving mirrors in motor cars?",
+      "correct_option": "A",
+      "correct_text": "They always form upright virtual images and provide a much wider field of view",
+      "target_dist_key": "C",
+      "target_dist_text": "They form real inverted images on windshields",
+      "all_options": {
+        "A": "They always form upright virtual images and provide a much wider field of view",
+        "B": "They magnify the sizes of distant vehicles",
+        "C": "They form real inverted images on windshields",
+        "D": "They eliminate all road vibrations"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_006",
+      "question_text": "Snell's Law of refraction mathematically states that for two given media:",
+      "correct_option": "A",
+      "correct_text": "sin(i) / sin(r) = constant (refractive index n)",
+      "target_dist_key": "D",
+      "target_dist_text": "cos(i) / cos(r) = constant",
+      "all_options": {
+        "A": "sin(i) / sin(r) = constant (refractive index n)",
+        "B": "i / r = constant",
+        "C": "sin(i) \u00d7 sin(r) = 1",
+        "D": "cos(i) / cos(r) = constant"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_007",
+      "question_text": "What two conditions are necessary for total internal reflection to occur at an optical interface?",
+      "correct_option": "C",
+      "correct_text": "Light must travel from an optically denser to a less dense medium, and angle of incidence must exceed the critical angle",
+      "target_dist_key": "B",
+      "target_dist_text": "Light must travel from vacuum into glass at normal incidence",
+      "all_options": {
+        "A": "Angle of incidence must equal 0\u00b0 in air",
+        "B": "Light must travel from vacuum into glass at normal incidence",
+        "C": "Light must travel from an optically denser to a less dense medium, and angle of incidence must exceed the critical angle",
+        "D": "The medium must be completely opaque"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_009",
+      "question_text": "Sound waves in air are classified as mechanical waves because they:",
+      "correct_option": "B",
+      "correct_text": "Require a material medium for transmission and cannot travel through a vacuum",
+      "target_dist_key": "C",
+      "target_dist_text": "Consist of oscillating electromagnetic transverse fields",
+      "all_options": {
+        "A": "Can travel across empty space at the speed of light",
+        "B": "Require a material medium for transmission and cannot travel through a vacuum",
+        "C": "Consist of oscillating electromagnetic transverse fields",
+        "D": "Are unaffected by temperature or pressure"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_010",
+      "question_text": "The subjective pitch of a musical sound note is directly determined by which physical wave property?",
+      "correct_option": "B",
+      "correct_text": "Frequency of the sound wave",
+      "target_dist_key": "D",
+      "target_dist_text": "Mass of the tuning fork",
+      "all_options": {
+        "A": "Amplitude of the wave",
+        "B": "Frequency of the sound wave",
+        "C": "Velocity of the wind",
+        "D": "Mass of the tuning fork"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_011",
+      "question_text": "The loudness of a musical sound heard by a human ear depends primarily on the wave's:",
+      "correct_option": "D",
+      "correct_text": "Amplitude of vibration",
+      "target_dist_key": "A",
+      "target_dist_text": "Harmonic number",
+      "all_options": {
+        "A": "Harmonic number",
+        "B": "Phase velocity",
+        "C": "Wavelength",
+        "D": "Amplitude of vibration"
+      }
+    },
+    {
+      "id": "Q_SS2_PHY_012",
+      "question_text": "The characteristic quality (or timbre) of a musical sound which enables listeners to distinguish between a piano and a violin playing the same pitch arises from:",
+      "correct_option": "A",
+      "correct_text": "The number, frequencies, and relative intensities of accompanying overtones (harmonics)",
+      "target_dist_key": "C",
+      "target_dist_text": "The atmospheric air pressure in the concert hall",
+      "all_options": {
+        "A": "The number, frequencies, and relative intensities of accompanying overtones (harmonics)",
+        "B": "The speed of sound in the wooden floor",
+        "C": "The atmospheric air pressure in the concert hall",
+        "D": "The distance of the listener from the stage"
+      }
+    }
+  ],
+  "English Language": [
+    {
+      "id": "Q_SS2_ENG_005",
+      "question_text": "How many consonant sounds form the cluster at the beginning of the word 'street' (/stri\u02d0t/)?",
+      "correct_option": "C",
+      "correct_text": "Three",
+      "target_dist_key": "A",
+      "target_dist_text": "Four",
+      "all_options": {
+        "A": "Four",
+        "B": "Two",
+        "C": "Three",
+        "D": "One"
+      }
+    },
+    {
+      "id": "Q_SS2_ENG_012",
+      "question_text": "Choose the word closest in meaning to 'exonerate':",
+      "correct_option": "C",
+      "correct_text": "Acquit or clear of blame",
+      "target_dist_key": "D",
+      "target_dist_text": "Interrogate",
+      "all_options": {
+        "A": "Imprison",
+        "B": "Convict",
+        "C": "Acquit or clear of blame",
+        "D": "Interrogate"
+      }
+    },
+    {
+      "id": "Q_SS2_ENG_014",
+      "question_text": "In answering summary questions in SS2 examinations, students must strictly avoid:",
+      "correct_option": "A",
+      "correct_text": "Lifting word-for-word extracts directly from the passage without paraphrasing",
+      "target_dist_key": "C",
+      "target_dist_text": "Focusing directly on the main points required by the question",
+      "all_options": {
+        "A": "Lifting word-for-word extracts directly from the passage without paraphrasing",
+        "B": "Writing concise, complete sentences in their own words",
+        "C": "Focusing directly on the main points required by the question",
+        "D": "Keeping to the specified word count limit"
+      }
+    }
+  ],
+  "Literature in English": [
+    {
+      "id": "Q_SS2_LIT_002",
+      "question_text": "What does the expression 'laugh with their teeth' signify in Gabriel Okara's 'Once Upon a Time'?",
+      "correct_option": "B",
+      "correct_text": "Fake, superficial friendliness without genuine emotion",
+      "target_dist_key": "D",
+      "target_dist_text": "A mockery of traditional dances",
+      "all_options": {
+        "A": "Sincere, heartfelt amusement",
+        "B": "Fake, superficial friendliness without genuine emotion",
+        "C": "Physical pain and suffering",
+        "D": "A mockery of traditional dances"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_003",
+      "question_text": "In 'Once Upon a Time', the speaker compares his own acquired social smiles to:",
+      "correct_option": "A",
+      "correct_text": "Dresses and a fixed portrait smile",
+      "target_dist_key": "B",
+      "target_dist_text": "Flowing rivers of fresh water",
+      "all_options": {
+        "A": "Dresses and a fixed portrait smile",
+        "B": "Flowing rivers of fresh water",
+        "C": "Roaring thunder in a storm",
+        "D": "Blooming morning flowers"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_004",
+      "question_text": "What is the primary desire of the speaker at the end of Okara's 'Once Upon a Time'?",
+      "correct_option": "B",
+      "correct_text": "To unlearn all the deceitful habits and regain childhood innocence from his son",
+      "target_dist_key": "D",
+      "target_dist_text": "To punish those who introduced hypocrisy into his community",
+      "all_options": {
+        "A": "To acquire modern wealth and commercial influence",
+        "B": "To unlearn all the deceitful habits and regain childhood innocence from his son",
+        "C": "To travel abroad and leave his ancestral homeland",
+        "D": "To punish those who introduced hypocrisy into his community"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_006",
+      "question_text": "In Wole Soyinka's poem 'Night', the night is personified as:",
+      "correct_option": "C",
+      "correct_text": "An overwhelming, mysterious, and shadowy sovereign presence",
+      "target_dist_key": "D",
+      "target_dist_text": "A mechanical factory grinding stones",
+      "all_options": {
+        "A": "A harsh desert sun scorching crops",
+        "B": "A playful infant running on a beach",
+        "C": "An overwhelming, mysterious, and shadowy sovereign presence",
+        "D": "A mechanical factory grinding stones"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_008",
+      "question_text": "Which dominant poetic device is used in the phrase 'Your hand is heavy, Night, upon my forehead' in Soyinka's 'Night'?",
+      "correct_option": "A",
+      "correct_text": "Personification and Apostrophe",
+      "target_dist_key": "C",
+      "target_dist_text": "Oxymoron and Hyperbole",
+      "all_options": {
+        "A": "Personification and Apostrophe",
+        "B": "Onomatopoeia and Pun",
+        "C": "Oxymoron and Hyperbole",
+        "D": "Litotes and Simile"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_009",
+      "question_text": "In Niyi Osundare's poem 'Not My Business', what is the central thematic concern?",
+      "correct_option": "D",
+      "correct_text": "The danger of civic apathy and indifference towards state tyranny",
+      "target_dist_key": "A",
+      "target_dist_text": "The educational benefits of modern computer technology",
+      "all_options": {
+        "A": "The educational benefits of modern computer technology",
+        "B": "The joy of commercial trading in local markets",
+        "C": "The beauty of African wildlife and natural landscapes",
+        "D": "The danger of civic apathy and indifference towards state tyranny"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_010",
+      "question_text": "In 'Not My Business', what repeated refrain does the speaker utter when his colleagues are seized by security agents?",
+      "correct_option": "B",
+      "correct_text": "'What business of mine is it / so long they don't take the yam from my savouring mouth?'",
+      "target_dist_key": "D",
+      "target_dist_text": "'I shall flee to the neighbouring city before dawn'",
+      "all_options": {
+        "A": "'Let us arise and fight for our collective freedom'",
+        "B": "'What business of mine is it / so long they don't take the yam from my savouring mouth?'",
+        "C": "'Tomorrow will bring peace to the streets'",
+        "D": "'I shall flee to the neighbouring city before dawn'"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_012",
+      "question_text": "What happens in the final stanza of 'Not My Business'?",
+      "correct_option": "C",
+      "correct_text": "A strange knock comes to the speaker's own door and no one is left to defend him",
+      "target_dist_key": "A",
+      "target_dist_text": "The speaker leaves the country on an overseas scholarship",
+      "all_options": {
+        "A": "The speaker leaves the country on an overseas scholarship",
+        "B": "The oppressive government collapses and citizens rejoice",
+        "C": "A strange knock comes to the speaker's own door and no one is left to defend him",
+        "D": "The victims return unharmed to celebrate a festival"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_013",
+      "question_text": "Syl Cheney-Coker, the poet of 'The Breast of the Sea', hails from which West African nation?",
+      "correct_option": "D",
+      "correct_text": "Sierra Leone",
+      "target_dist_key": "A",
+      "target_dist_text": "The Gambia",
+      "all_options": {
+        "A": "The Gambia",
+        "B": "Nigeria",
+        "C": "Ghana",
+        "D": "Sierra Leone"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_014",
+      "question_text": "In 'The Breast of the Sea', the imagery of the sea primarily symbolizes:",
+      "correct_option": "A",
+      "correct_text": "The historical agony of the slave trade, exile, and ancestral heritage",
+      "target_dist_key": "B",
+      "target_dist_text": "A commercial holiday resort for tourists",
+      "all_options": {
+        "A": "The historical agony of the slave trade, exile, and ancestral heritage",
+        "B": "A commercial holiday resort for tourists",
+        "C": "Industrial container shipping routes",
+        "D": "Modern offshore oil exploration"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_015",
+      "question_text": "The tone of Syl Cheney-Coker's 'The Breast of the Sea' can best be described as:",
+      "correct_option": "D",
+      "correct_text": "Anguished, reflective, and sorrowful",
+      "target_dist_key": "C",
+      "target_dist_text": "Aloof, indifferent, and detached",
+      "all_options": {
+        "A": "Triumphant and joyous",
+        "B": "Light, celebratory, and humorous",
+        "C": "Aloof, indifferent, and detached",
+        "D": "Anguished, reflective, and sorrowful"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_017",
+      "question_text": "In S.O.H. Afriyie-Vidza's poem 'Hearty Garlands', garlands are presented as symbols of:",
+      "correct_option": "C",
+      "correct_text": "Honour, celebration, and victory",
+      "target_dist_key": "B",
+      "target_dist_text": "Defeat and humiliation",
+      "all_options": {
+        "A": "Mourning at a funeral",
+        "B": "Defeat and humiliation",
+        "C": "Honour, celebration, and victory",
+        "D": "Financial bankruptcy"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_018",
+      "question_text": "In Elizabeth L. A. Kamara's poem 'New Tongue', what does 'tongue' signify metaphorically?",
+      "correct_option": "C",
+      "correct_text": "Language, voice, and cultural expression",
+      "target_dist_key": "B",
+      "target_dist_text": "A physical anatomical muscle",
+      "all_options": {
+        "A": "Cooking recipe ingredients",
+        "B": "A physical anatomical muscle",
+        "C": "Language, voice, and cultural expression",
+        "D": "Agricultural implements"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_019",
+      "question_text": "A major thematic tension explored in Kamara's 'New Tongue' is:",
+      "correct_option": "D",
+      "correct_text": "The conflict between colonial/foreign language adoption and indigenous cultural identity",
+      "target_dist_key": "B",
+      "target_dist_text": "The rivalry between two football teams in a national tournament",
+      "all_options": {
+        "A": "The benefits of commercial irrigation farming",
+        "B": "The rivalry between two football teams in a national tournament",
+        "C": "The physical construction of suspension bridges",
+        "D": "The conflict between colonial/foreign language adoption and indigenous cultural identity"
+      }
+    },
+    {
+      "id": "Q_SS2_LIT_020",
+      "question_text": "What is the prevailing mood in S.O.H. Afriyie-Vidza's 'Hearty Garlands'?",
+      "correct_option": "A",
+      "correct_text": "Joyful, uplifting, and appreciative",
+      "target_dist_key": "B",
+      "target_dist_text": "Melancholic and bitter",
+      "all_options": {
+        "A": "Joyful, uplifting, and appreciative",
+        "B": "Melancholic and bitter",
+        "C": "Fearful and paranoid",
+        "D": "Sarcastic and hostile"
+      }
+    }
+  ],
+  "Christian Religious Studies": [
+    {
+      "id": "Q_SS2_CRS_001",
+      "question_text": "Which special gift aroused intense jealousy and hatred from Joseph's brothers towards him?",
+      "correct_option": "A",
+      "correct_text": "His prophetic dreams of rulership and the coat of many colours given by his father",
+      "target_dist_key": "C",
+      "target_dist_text": "His military victories over neighbouring tribes",
+      "all_options": {
+        "A": "His prophetic dreams of rulership and the coat of many colours given by his father",
+        "B": "His exceptional physical strength in wrestling",
+        "C": "His military victories over neighbouring tribes",
+        "D": "His skill in playing musical instruments"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_003",
+      "question_text": "What crucial qualification did God require of Joshua when commissioning him as Moses' successor in Joshua 1?",
+      "correct_option": "C",
+      "correct_text": "To be strong, courageous, and meditate day and night on the Book of the Law",
+      "target_dist_key": "D",
+      "target_dist_text": "To establish dynastic kingship over the twelve tribes",
+      "all_options": {
+        "A": "To construct a golden temple before crossing Jordan",
+        "B": "To recruit five thousand chariots from Egypt",
+        "C": "To be strong, courageous, and meditate day and night on the Book of the Law",
+        "D": "To establish dynastic kingship over the twelve tribes"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_004",
+      "question_text": "Deborah, who served as a prophetess and judge in Israel, delivered her judgments while seated under:",
+      "correct_option": "A",
+      "correct_text": "The palm tree of Deborah between Ramah and Bethel",
+      "target_dist_key": "B",
+      "target_dist_text": "The oak of Mamre near Hebron",
+      "all_options": {
+        "A": "The palm tree of Deborah between Ramah and Bethel",
+        "B": "The oak of Mamre near Hebron",
+        "C": "The gate of Jerusalem",
+        "D": "The tabernacle at Shiloh"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_005",
+      "question_text": "How did Joseph demonstrate exemplary administrative leadership during his prime ministership in Egypt?",
+      "correct_option": "A",
+      "correct_text": "He stored surplus grain during the seven years of plenty to feed nations during the famine",
+      "target_dist_key": "B",
+      "target_dist_text": "He levied destructive taxes on the poor to build monumental pyramids",
+      "all_options": {
+        "A": "He stored surplus grain during the seven years of plenty to feed nations during the famine",
+        "B": "He levied destructive taxes on the poor to build monumental pyramids",
+        "C": "He banished all Egyptian farmers from the cities",
+        "D": "He abolished the worship of all gods and proclaimed himself Pharaoh"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_007",
+      "question_text": "Who struck down Sisera, the Canaanite general, fulfilling Deborah's prophecy that the Lord would sell him into the hand of a woman?",
+      "correct_option": "D",
+      "correct_text": "Jael, the wife of Heber the Kenite",
+      "target_dist_key": "A",
+      "target_dist_text": "Hannah, the mother of Samuel",
+      "all_options": {
+        "A": "Hannah, the mother of Samuel",
+        "B": "Miriam, the sister of Moses",
+        "C": "Rahab the harlot",
+        "D": "Jael, the wife of Heber the Kenite"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_008",
+      "question_text": "Under Joshua's leadership, what miraculous event allowed Israel to march across into Canaan on dry ground?",
+      "correct_option": "A",
+      "correct_text": "The parting of the River Jordan when the priests carrying the ark stepped into the waters",
+      "target_dist_key": "D",
+      "target_dist_text": "The redirection of the river into the Dead Sea by digging a canal",
+      "all_options": {
+        "A": "The parting of the River Jordan when the priests carrying the ark stepped into the waters",
+        "B": "A heavy freeze that turned the Jordan into ice",
+        "C": "The construction of a pontoon bridge by the tribe of Dan",
+        "D": "The redirection of the river into the Dead Sea by digging a canal"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_009",
+      "question_text": "What vital moral lesson can contemporary political and church leaders learn from Joseph's attitude toward his brothers?",
+      "correct_option": "A",
+      "correct_text": "Forgiveness, reconciliation, and refraining from vengeance",
+      "target_dist_key": "C",
+      "target_dist_text": "Favoring only family members in government contracts",
+      "all_options": {
+        "A": "Forgiveness, reconciliation, and refraining from vengeance",
+        "B": "Using high office to punish past offenders",
+        "C": "Favoring only family members in government contracts",
+        "D": "Amassing personal overseas assets secretly"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_010",
+      "question_text": "Deborah's national leadership in Israel demonstrates that:",
+      "correct_option": "D",
+      "correct_text": "God calls and empowers women for spiritual, civic, and judicial leadership",
+      "target_dist_key": "A",
+      "target_dist_text": "Judges in Israel were strictly forbidden from offering counsel",
+      "all_options": {
+        "A": "Judges in Israel were strictly forbidden from offering counsel",
+        "B": "Women should never be involved in civic decision-making",
+        "C": "Military victory depends solely on chariot numbers",
+        "D": "God calls and empowers women for spiritual, civic, and judicial leadership"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_011",
+      "question_text": "Moses demonstrated intercessory leadership when Israel sinned with the golden calf at Sinai by:",
+      "correct_option": "D",
+      "correct_text": "Pleading with God to forgive them or blot his own name out of His book",
+      "target_dist_key": "A",
+      "target_dist_text": "Calling for an immediate military alliance with Amalek",
+      "all_options": {
+        "A": "Calling for an immediate military alliance with Amalek",
+        "B": "Instantly fleeing to Midian to save himself",
+        "C": "Joining Aaron to worship the idol",
+        "D": "Pleading with God to forgive them or blot his own name out of His book"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_012",
+      "question_text": "In his farewell address to Israel (Joshua 24), Joshua challenged modern citizens and leaders with the decision:",
+      "correct_option": "C",
+      "correct_text": "'Choose for yourselves this day whom you will serve... but as for me and my house, we will serve the Lord'",
+      "target_dist_key": "B",
+      "target_dist_text": "'Make covenants with the Canaanite kings for commercial profit'",
+      "all_options": {
+        "A": "'Appoint hereditary kings over your lands'",
+        "B": "'Make covenants with the Canaanite kings for commercial profit'",
+        "C": "'Choose for yourselves this day whom you will serve... but as for me and my house, we will serve the Lord'",
+        "D": "'Rely on iron chariots for national security'"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_013",
+      "question_text": "How did God visibly guide and protect the Israelites on their wilderness journey from Egypt?",
+      "correct_option": "B",
+      "correct_text": "By a pillar of cloud by day and a pillar of fire by night",
+      "target_dist_key": "A",
+      "target_dist_text": "By a giant golden eagle flying ahead of the camp",
+      "all_options": {
+        "A": "By a giant golden eagle flying ahead of the camp",
+        "B": "By a pillar of cloud by day and a pillar of fire by night",
+        "C": "By brass signposts planted in the desert sands",
+        "D": "By Egyptian military escorts"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_015",
+      "question_text": "When the Israelites were trapped between Pharaoh's advancing army and the Red Sea, Moses declared:",
+      "correct_option": "D",
+      "correct_text": "'Do not be afraid. Stand still, and see the salvation of the Lord... The Egyptians whom you see today, you shall see again no more forever'",
+      "target_dist_key": "A",
+      "target_dist_text": "'Draw swords and attack the Egyptian chariots immediately'",
+      "all_options": {
+        "A": "'Draw swords and attack the Egyptian chariots immediately'",
+        "B": "'Surrender peacefully and return to Egyptian bondage'",
+        "C": "'Every man must cast lots and jump into the sea'",
+        "D": "'Do not be afraid. Stand still, and see the salvation of the Lord... The Egyptians whom you see today, you shall see again no more forever'"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_016",
+      "question_text": "How did God provide drinking water for the thirsty Israelites at Rephidim?",
+      "correct_option": "B",
+      "correct_text": "God instructed Moses to strike the rock in Horeb with his rod, and water gushed out",
+      "target_dist_key": "C",
+      "target_dist_text": "The Israelites dug deep wells with bronze shovels",
+      "all_options": {
+        "A": "A heavy thunderstorm filled dry trenches",
+        "B": "God instructed Moses to strike the rock in Horeb with his rod, and water gushed out",
+        "C": "The Israelites dug deep wells with bronze shovels",
+        "D": "Caravans from Midian brought water jars"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_018",
+      "question_text": "What sacrilegious sins were committed by Eli's sons in the sanctuary?",
+      "correct_option": "A",
+      "correct_text": "They treated the Lord's offerings with contempt by taking raw meat by force and committed immorality with women serving at the tabernacle door",
+      "target_dist_key": "C",
+      "target_dist_text": "They refused to wear priestly robes during festivals",
+      "all_options": {
+        "A": "They treated the Lord's offerings with contempt by taking raw meat by force and committed immorality with women serving at the tabernacle door",
+        "B": "They destroyed the Ark of the Covenant",
+        "C": "They refused to wear priestly robes during festivals",
+        "D": "They broke the golden lampstand in anger"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_019",
+      "question_text": "Why did God pronounce severe judgment on Eli's house?",
+      "correct_option": "D",
+      "correct_text": "Because Eli knew his sons were blaspheming God yet failed to restrain them",
+      "target_dist_key": "A",
+      "target_dist_text": "Because Eli failed to build a stone temple at Shiloh",
+      "all_options": {
+        "A": "Because Eli failed to build a stone temple at Shiloh",
+        "B": "Because Eli refused to appoint Samuel as priest",
+        "C": "Because Eli lost a battle against the Moabites",
+        "D": "Because Eli knew his sons were blaspheming God yet failed to restrain them"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_020",
+      "question_text": "What tragic events occurred on the day of divine judgment on Eli's household?",
+      "correct_option": "B",
+      "correct_text": "Israel was defeated by the Philistines, the Ark of God was captured, Hophni and Phinehas died in battle, and Eli fell backwards and died",
+      "target_dist_key": "C",
+      "target_dist_text": "Eli's sons repented and offered sacrifices of cleansing",
+      "all_options": {
+        "A": "A famine struck Shiloh and destroyed the crops",
+        "B": "Israel was defeated by the Philistines, the Ark of God was captured, Hophni and Phinehas died in battle, and Eli fell backwards and died",
+        "C": "Eli's sons repented and offered sacrifices of cleansing",
+        "D": "Pharaoh captured the city of Shiloh"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_021",
+      "question_text": "How did King Saul disobey God's specific instructions regarding the Amalekites in 1 Samuel 15?",
+      "correct_option": "C",
+      "correct_text": "He spared King Agag and the best of the sheep, oxen, and lambs instead of destroying them completely",
+      "target_dist_key": "A",
+      "target_dist_text": "He surrendered Israel's weapons to the king of Amalek",
+      "all_options": {
+        "A": "He surrendered Israel's weapons to the king of Amalek",
+        "B": "He refused to go to war against the Amalekites",
+        "C": "He spared King Agag and the best of the sheep, oxen, and lambs instead of destroying them completely",
+        "D": "He built an altar to an Amalekite deity in Gilgal"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_022",
+      "question_text": "What memorable rebuke did Prophet Samuel deliver to Saul concerning obedience?",
+      "correct_option": "C",
+      "correct_text": "'To obey is better than sacrifice, and to heed than the fat of rams'",
+      "target_dist_key": "A",
+      "target_dist_text": "'Gold and silver are of greater value than listening to prophets'",
+      "all_options": {
+        "A": "'Gold and silver are of greater value than listening to prophets'",
+        "B": "'Bring more burnt offerings to appease the Lord'",
+        "C": "'To obey is better than sacrifice, and to heed than the fat of rams'",
+        "D": "'Kings are not subject to the word of the Lord'"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_023",
+      "question_text": "What was the ultimate divine consequence of Saul's persistent disobedience?",
+      "correct_option": "D",
+      "correct_text": "God rejected him from being king over Israel and transferred the kingdom to David",
+      "target_dist_key": "C",
+      "target_dist_text": "He was carried captive to Babylon immediately",
+      "all_options": {
+        "A": "His palace was burned by fire from heaven",
+        "B": "He was struck with leprosy like Uzziah",
+        "C": "He was carried captive to Babylon immediately",
+        "D": "God rejected him from being king over Israel and transferred the kingdom to David"
+      }
+    },
+    {
+      "id": "Q_SS2_CRS_024",
+      "question_text": "When Abraham demonstrated prompt obedience by preparing to offer Isaac on Mount Moriah, God promised that:",
+      "correct_option": "D",
+      "correct_text": "'In your seed all the nations of the earth shall be blessed, because you have obeyed My voice'",
+      "target_dist_key": "C",
+      "target_dist_text": "Isaac would immediately become the king of Canaan",
+      "all_options": {
+        "A": "The Philistines would become his servants forever",
+        "B": "He would never experience any trials again",
+        "C": "Isaac would immediately become the king of Canaan",
+        "D": "'In your seed all the nations of the earth shall be blessed, because you have obeyed My voice'"
+      }
+    }
+  ],
+  "Citizenship and Heritage Studies": [
+    {
+      "id": "Q_SS2_CHS_001",
+      "question_text": "What does the supremacy of the 1999 Constitution of the Federal Republic of Nigeria imply?",
+      "correct_option": "D",
+      "correct_text": "Its provisions have binding force on all authorities and persons throughout Nigeria, and any law inconsistent with it is void",
+      "target_dist_key": "B",
+      "target_dist_text": "The President is above the law and cannot be questioned by courts",
+      "all_options": {
+        "A": "Customary practices override written constitutional provisions",
+        "B": "The President is above the law and cannot be questioned by courts",
+        "C": "State laws always supersede federal laws in all circumstances",
+        "D": "Its provisions have binding force on all authorities and persons throughout Nigeria, and any law inconsistent with it is void"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_006",
+      "question_text": "The constitutional principle that requires appointments in federal agencies to reflect the diverse linguistic and ethnic makeup of Nigeria is called:",
+      "correct_option": "B",
+      "correct_text": "Federal Character Principle",
+      "target_dist_key": "C",
+      "target_dist_text": "Unitary Representation",
+      "all_options": {
+        "A": "Judicial Precedent",
+        "B": "Federal Character Principle",
+        "C": "Unitary Representation",
+        "D": "Privatization Policy"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_007",
+      "question_text": "In Nigeria, the educational objectives under Chapter II obligate the state to strive towards providing:",
+      "correct_option": "A",
+      "correct_text": "Free, compulsory, and universal primary education as and when practicable",
+      "target_dist_key": "C",
+      "target_dist_text": "Compulsory overseas university education for all citizens",
+      "all_options": {
+        "A": "Free, compulsory, and universal primary education as and when practicable",
+        "B": "Paid commercial schooling only for urban elites",
+        "C": "Compulsory overseas university education for all citizens",
+        "D": "The abolition of all public secondary schools"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_008",
+      "question_text": "Why are the Fundamental Objectives and Directive Principles in Chapter II generally described as non-justiciable?",
+      "correct_option": "D",
+      "correct_text": "Citizens cannot directly sue the government in a law court solely for failure to provide them",
+      "target_dist_key": "A",
+      "target_dist_text": "They expire automatically after every general election",
+      "all_options": {
+        "A": "They expire automatically after every general election",
+        "B": "They were drafted by foreign military officers",
+        "C": "They apply only to foreigners visiting the country",
+        "D": "Citizens cannot directly sue the government in a law court solely for failure to provide them"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_009",
+      "question_text": "Which political philosopher popularized the doctrine of separation of powers in his work 'The Spirit of the Laws'?",
+      "correct_option": "C",
+      "correct_text": "Baron de Montesquieu",
+      "target_dist_key": "D",
+      "target_dist_text": "Niccol\u00f2 Machiavelli",
+      "all_options": {
+        "A": "Karl Marx",
+        "B": "Thomas Hobbes",
+        "C": "Baron de Montesquieu",
+        "D": "Niccol\u00f2 Machiavelli"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_010",
+      "question_text": "In Nigeria's presidential system, the primary constitutional duty of the National Assembly (Legislature) is to:",
+      "correct_option": "A",
+      "correct_text": "Make laws for the peace, order, and good governance of the federation",
+      "target_dist_key": "C",
+      "target_dist_text": "Interpret the constitution and judge court cases",
+      "all_options": {
+        "A": "Make laws for the peace, order, and good governance of the federation",
+        "B": "Execute laws and enforce judicial warrants",
+        "C": "Interpret the constitution and judge court cases",
+        "D": "Command the armed forces directly in battle"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_011",
+      "question_text": "How does the Nigerian Judiciary exercise a check on the powers of the Executive and Legislature?",
+      "correct_option": "D",
+      "correct_text": "Through the power of judicial review to declare unconstitutional laws and executive actions null and void",
+      "target_dist_key": "B",
+      "target_dist_text": "By voting to dismiss ministers during senate plenary",
+      "all_options": {
+        "A": "By ordering military generals into armed combat",
+        "B": "By voting to dismiss ministers during senate plenary",
+        "C": "By preparing the annual national budget estimates",
+        "D": "Through the power of judicial review to declare unconstitutional laws and executive actions null and void"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_014",
+      "question_text": "The principle of political neutrality requires civil servants to:",
+      "correct_option": "A",
+      "correct_text": "Serve the government of the day faithfully without openly engaging in partisan politics",
+      "target_dist_key": "D",
+      "target_dist_text": "Contest for parliamentary seats while remaining in active service",
+      "all_options": {
+        "A": "Serve the government of the day faithfully without openly engaging in partisan politics",
+        "B": "Campaign openly for the ruling political party during elections",
+        "C": "Refuse to execute policies formulated by newly elected leaders",
+        "D": "Contest for parliamentary seats while remaining in active service"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_015",
+      "question_text": "Which of the following is a major administrative bottleneck confronting the Nigerian public service?",
+      "correct_option": "A",
+      "correct_text": "Excessive red tape and bureaucratic delays",
+      "target_dist_key": "C",
+      "target_dist_text": "Total absence of hierarchy in ministries",
+      "all_options": {
+        "A": "Excessive red tape and bureaucratic delays",
+        "B": "Lack of written government regulations",
+        "C": "Total absence of hierarchy in ministries",
+        "D": "Too few ministries in the federation"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_016",
+      "question_text": "The independent government watchdog established to investigate citizen complaints against administrative injustice or maladministration is the:",
+      "correct_option": "C",
+      "correct_text": "Public Complaints Commission (Ombudsman)",
+      "target_dist_key": "D",
+      "target_dist_text": "Corporate Affairs Commission",
+      "all_options": {
+        "A": "National Orientation Agency",
+        "B": "Federal Road Safety Corps",
+        "C": "Public Complaints Commission (Ombudsman)",
+        "D": "Corporate Affairs Commission"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_017",
+      "question_text": "Which of the following sites in Nigeria was the first to be inscribed as a UNESCO World Heritage Site in 1999?",
+      "correct_option": "D",
+      "correct_text": "Sukur Cultural Landscape in Adamawa State",
+      "target_dist_key": "B",
+      "target_dist_text": "Osun-Osogbo Sacred Grove",
+      "all_options": {
+        "A": "Zuma Rock in Niger State",
+        "B": "Osun-Osogbo Sacred Grove",
+        "C": "Yankari Game Reserve",
+        "D": "Sukur Cultural Landscape in Adamawa State"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_019",
+      "question_text": "Which Nigerian national park is internationally renowned for its warm spring (Wikki Warm Springs) and wildlife conservation?",
+      "correct_option": "B",
+      "correct_text": "Yankari National Park (Bauchi State)",
+      "target_dist_key": "C",
+      "target_dist_text": "Cross River National Park",
+      "all_options": {
+        "A": "Kainji Lake National Park",
+        "B": "Yankari National Park (Bauchi State)",
+        "C": "Cross River National Park",
+        "D": "Kamuku National Park"
+      }
+    },
+    {
+      "id": "Q_SS2_CHS_020",
+      "question_text": "Why is the preservation of national heritage sites critical to Nigerian citizenship and national development?",
+      "correct_option": "C",
+      "correct_text": "It fosters cultural pride, preserves historical identity, and generates ecotourism revenue",
+      "target_dist_key": "A",
+      "target_dist_text": "It encourages the deforestation of indigenous rain forests",
+      "all_options": {
+        "A": "It encourages the deforestation of indigenous rain forests",
+        "B": "It provides land for foreign military weapon testing",
+        "C": "It fosters cultural pride, preserves historical identity, and generates ecotourism revenue",
+        "D": "It replaces modern scientific education with mythology"
+      }
+    }
+  ],
+  "Government": [
+    {
+      "id": "Q_SS2_GOV_002",
+      "question_text": "Why was Indirect Rule particularly successful in the Northern Protectorate of Nigeria?",
+      "correct_option": "B",
+      "correct_text": "The existing centralized Sokoto Caliphate system with established Emirs, courts, and direct taxation made administration straightforward",
+      "target_dist_key": "C",
+      "target_dist_text": "The local people had embraced Christianity prior to Lugard's arrival",
+      "all_options": {
+        "A": "All traditional rulers had attended British military academies",
+        "B": "The existing centralized Sokoto Caliphate system with established Emirs, courts, and direct taxation made administration straightforward",
+        "C": "The local people had embraced Christianity prior to Lugard's arrival",
+        "D": "No traditional authority existed in the region before colonial rule"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_003",
+      "question_text": "Why did Indirect Rule encounter widespread failure and violent resistance in Eastern Nigeria?",
+      "correct_option": "B",
+      "correct_text": "The Igbo society was largely egalitarian and republican without centralized traditional kings, leading to resentment of artificial 'Warrant Chiefs'",
+      "target_dist_key": "A",
+      "target_dist_text": "The British refused to collect taxes in the Eastern region",
+      "all_options": {
+        "A": "The British refused to collect taxes in the Eastern region",
+        "B": "The Igbo society was largely egalitarian and republican without centralized traditional kings, leading to resentment of artificial 'Warrant Chiefs'",
+        "C": "The French military had already colonized Eastern Nigeria",
+        "D": "The region had no agricultural produce to export"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_004",
+      "question_text": "In contrast to the British Indirect Rule, the French colonial administration primarily practiced the policy of:",
+      "correct_option": "B",
+      "correct_text": "Assimilation and Direct Rule",
+      "target_dist_key": "D",
+      "target_dist_text": "Constitutional Monarchy",
+      "all_options": {
+        "A": "Dual Mandate",
+        "B": "Assimilation and Direct Rule",
+        "C": "Federal Association",
+        "D": "Constitutional Monarchy"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_005",
+      "question_text": "Who is universally recognized as the 'Father of Nigerian Nationalism'?",
+      "correct_option": "C",
+      "correct_text": "Herbert Macaulay",
+      "target_dist_key": "A",
+      "target_dist_text": "Obafemi Awolowo",
+      "all_options": {
+        "A": "Obafemi Awolowo",
+        "B": "Nnamdi Azikiwe",
+        "C": "Herbert Macaulay",
+        "D": "Ahmadu Bello"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_006",
+      "question_text": "Which influential nationalist newspaper was established by Dr. Nnamdi Azikiwe in 1937 to champion African emancipation?",
+      "correct_option": "A",
+      "correct_text": "The West African Pilot",
+      "target_dist_key": "D",
+      "target_dist_text": "The Nigerian Tribune",
+      "all_options": {
+        "A": "The West African Pilot",
+        "B": "Lagos Weekly Record",
+        "C": "The Daily Times",
+        "D": "The Nigerian Tribune"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_008",
+      "question_text": "Which external factor significantly accelerated the pace of Nigerian nationalism after 1945?",
+      "correct_option": "A",
+      "correct_text": "The return of WWII ex-servicemen who had fought alongside Europeans and shattered the myth of white superiority",
+      "target_dist_key": "D",
+      "target_dist_text": "The immediate withdrawal of all British banks from Africa",
+      "all_options": {
+        "A": "The return of WWII ex-servicemen who had fought alongside Europeans and shattered the myth of white superiority",
+        "B": "The invasion of West Africa by the Japanese empire",
+        "C": "The direct intervention of the League of Nations",
+        "D": "The immediate withdrawal of all British banks from Africa"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_011",
+      "question_text": "Why was the 1951 Macpherson Constitution widely praised for its participatory process?",
+      "correct_option": "C",
+      "correct_text": "Extensive grassroots consultations were conducted from village meetings to provincial, regional, and national conferences at Ibadan",
+      "target_dist_key": "D",
+      "target_dist_text": "It completely abolished the office of the colonial Governor",
+      "all_options": {
+        "A": "It was approved by a direct referendum of all voters",
+        "B": "It was drafted entirely by university students in London",
+        "C": "Extensive grassroots consultations were conducted from village meetings to provincial, regional, and national conferences at Ibadan",
+        "D": "It completely abolished the office of the colonial Governor"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_012",
+      "question_text": "A major demerit of the Richards Constitution of 1946 was that:",
+      "correct_option": "A",
+      "correct_text": "It was enacted without consulting the Nigerian people or nationalist leaders",
+      "target_dist_key": "C",
+      "target_dist_text": "It excluded traditional rulers entirely from the regional houses of chiefs",
+      "all_options": {
+        "A": "It was enacted without consulting the Nigerian people or nationalist leaders",
+        "B": "It granted immediate independence before political parties were formed",
+        "C": "It excluded traditional rulers entirely from the regional houses of chiefs",
+        "D": "It abolished the Supreme Court of Nigeria"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_014",
+      "question_text": "Under the Independence Constitution of 1960, who served as Nigeria's Head of State?",
+      "correct_option": "D",
+      "correct_text": "The British Monarch (represented by the Governor-General)",
+      "target_dist_key": "C",
+      "target_dist_text": "The Chief Justice of the Federation",
+      "all_options": {
+        "A": "The President of the Senate",
+        "B": "An elected executive President",
+        "C": "The Chief Justice of the Federation",
+        "D": "The British Monarch (represented by the Governor-General)"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_015",
+      "question_text": "What fundamental change was introduced by the 1963 Republican Constitution of Nigeria?",
+      "correct_option": "A",
+      "correct_text": "It severed monarchical ties with Britain, made Nigeria a republic with an indigenous President, and made the Supreme Court the highest appellate court",
+      "target_dist_key": "B",
+      "target_dist_text": "It unified the three regions into a single unitary system",
+      "all_options": {
+        "A": "It severed monarchical ties with Britain, made Nigeria a republic with an indigenous President, and made the Supreme Court the highest appellate court",
+        "B": "It unified the three regions into a single unitary system",
+        "C": "It abolished the position of Prime Minister",
+        "D": "It adopted the French civil law system"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_018",
+      "question_text": "Which of the following was a major cause cited for military intervention in Nigerian politics?",
+      "correct_option": "A",
+      "correct_text": "Rampant corruption, widespread election rigging, and political instability",
+      "target_dist_key": "B",
+      "target_dist_text": "Surplus revenue from excessive export of manufacturing goods",
+      "all_options": {
+        "A": "Rampant corruption, widespread election rigging, and political instability",
+        "B": "Surplus revenue from excessive export of manufacturing goods",
+        "C": "The complete absence of political parties",
+        "D": "Invasion by neighbouring West African countries"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_019",
+      "question_text": "Which national integration program was instituted by General Yakubu Gowon's military regime in 1973?",
+      "correct_option": "D",
+      "correct_text": "National Youth Service Corps (NYSC)",
+      "target_dist_key": "A",
+      "target_dist_text": "National Health Insurance Scheme",
+      "all_options": {
+        "A": "National Health Insurance Scheme",
+        "B": "Universal Basic Education (UBE)",
+        "C": "Better Life for Rural Women",
+        "D": "National Youth Service Corps (NYSC)"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_020",
+      "question_text": "A major systemic defect of military administration in governance is:",
+      "correct_option": "D",
+      "correct_text": "Suppression of fundamental human rights, lack of democratic accountability, and rule by arbitrary decrees",
+      "target_dist_key": "A",
+      "target_dist_text": "Strict compliance with constitutional separation of powers",
+      "all_options": {
+        "A": "Strict compliance with constitutional separation of powers",
+        "B": "Excessive public consultation before policy decisions",
+        "C": "Frequent nationwide referendums on local issues",
+        "D": "Suppression of fundamental human rights, lack of democratic accountability, and rule by arbitrary decrees"
+      }
+    },
+    {
+      "id": "Q_SS2_GOV_021",
+      "question_text": "Civil rule is fundamentally characterized by:",
+      "correct_option": "D",
+      "correct_text": "Government by elected civilian representatives guided by a constitution and the rule of law",
+      "target_dist_key": "B",
+      "target_dist_text": "Government headed by uniformed military officers ruling by decrees",
+      "all_options": {
+        "A": "Direct military tribunal control over civilian courts",
+        "B": "Government headed by uniformed military officers ruling by decrees",
+        "C": "Absolute hereditary succession without elections",
+        "D": "Government by elected civilian representatives guided by a constitution and the rule of law"
+      }
+    }
+  ],
+  "Geography": [
+    {
+      "id": "Q_SS2_GEO_003",
+      "question_text": "Why are cement manufacturing factories in Nigeria, such as Dangote Cement at Obajana and Ewekoro, located close to their raw materials?",
+      "correct_option": "C",
+      "correct_text": "Limestone is heavy and bulky (weight-losing during processing), making transport over long distances expensive",
+      "target_dist_key": "D",
+      "target_dist_text": "Government regulations ban the movement of limestone across state borders",
+      "all_options": {
+        "A": "Cement must be sold within two hours of production",
+        "B": "Limestone must be frozen immediately upon extraction",
+        "C": "Limestone is heavy and bulky (weight-losing during processing), making transport over long distances expensive",
+        "D": "Government regulations ban the movement of limestone across state borders"
+      }
+    },
+    {
+      "id": "Q_SS2_GEO_005",
+      "question_text": "Which industrial zone is the most heavily concentrated manufacturing hub in Nigeria?",
+      "correct_option": "D",
+      "correct_text": "Lagos-Ikeja-Ota industrial axis",
+      "target_dist_key": "C",
+      "target_dist_text": "Maiduguri-Yola axis",
+      "all_options": {
+        "A": "Lokoja-Kabba axis",
+        "B": "Sokoto-Gusau axis",
+        "C": "Maiduguri-Yola axis",
+        "D": "Lagos-Ikeja-Ota industrial axis"
+      }
+    },
+    {
+      "id": "Q_SS2_GEO_009",
+      "question_text": "Which of the following is a vital real-world application of GIS?",
+      "correct_option": "C",
+      "correct_text": "Urban planning, disaster hazard mapping, and vehicle route navigation",
+      "target_dist_key": "B",
+      "target_dist_text": "Printing physical postage stamps manually",
+      "all_options": {
+        "A": "Manufacturing manual hand pumps",
+        "B": "Printing physical postage stamps manually",
+        "C": "Urban planning, disaster hazard mapping, and vehicle route navigation",
+        "D": "Grading handwritten classroom essays"
+      }
+    },
+    {
+      "id": "Q_SS2_GEO_010",
+      "question_text": "How does GIS differ fundamentally from a traditional static paper map?",
+      "correct_option": "B",
+      "correct_text": "GIS integrates spatial maps with dynamic relational databases for interactive querying and spatial analysis",
+      "target_dist_key": "C",
+      "target_dist_text": "Paper maps can be updated instantly in real time over satellite feeds",
+      "all_options": {
+        "A": "GIS cannot display physical roads or water bodies",
+        "B": "GIS integrates spatial maps with dynamic relational databases for interactive querying and spatial analysis",
+        "C": "Paper maps can be updated instantly in real time over satellite feeds",
+        "D": "GIS does not require any geographic coordinate system"
+      }
+    },
+    {
+      "id": "Q_SS2_GEO_013",
+      "question_text": "In GIS spatial data modeling, vector data represents real-world geographic features using:",
+      "correct_option": "A",
+      "correct_text": "Points, lines (arcs), and polygons (areas)",
+      "target_dist_key": "B",
+      "target_dist_text": "A grid of pixels containing colour values",
+      "all_options": {
+        "A": "Points, lines (arcs), and polygons (areas)",
+        "B": "A grid of pixels containing colour values",
+        "C": "Audio recording sound waves",
+        "D": "Continuous analog magnetic tapes"
+      }
+    },
+    {
+      "id": "Q_SS2_GEO_014",
+      "question_text": "Raster data in GIS is structured as:",
+      "correct_option": "A",
+      "correct_text": "A matrix or grid of cells (pixels), where each cell has a specific coordinate and value",
+      "target_dist_key": "C",
+      "target_dist_text": "Isolated vector nodes connected by rubber bands",
+      "all_options": {
+        "A": "A matrix or grid of cells (pixels), where each cell has a specific coordinate and value",
+        "B": "A sequence of handwritten letters",
+        "C": "Isolated vector nodes connected by rubber bands",
+        "D": "A collection of paper survey field notes"
+      }
+    }
+  ],
+  "Economics": [
+    {
+      "id": "Q_SS2_ECO_003",
+      "question_text": "To stimulate economic activity and combat unemployment during an economic recession, the government should adopt:",
+      "correct_option": "A",
+      "correct_text": "An expansionary fiscal policy (increasing government spending and reducing taxes)",
+      "target_dist_key": "B",
+      "target_dist_text": "A contractionary fiscal policy (reducing spending and raising taxes)",
+      "all_options": {
+        "A": "An expansionary fiscal policy (increasing government spending and reducing taxes)",
+        "B": "A contractionary fiscal policy (reducing spending and raising taxes)",
+        "C": "A complete ban on commercial bank lending",
+        "D": "A fixed ceiling on workers' wages"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_006",
+      "question_text": "A budget deficit occurs when:",
+      "correct_option": "B",
+      "correct_text": "Total government expenditure exceeds total expected revenue",
+      "target_dist_key": "A",
+      "target_dist_text": "Total government revenue exceeds total expenditure",
+      "all_options": {
+        "A": "Total government revenue exceeds total expenditure",
+        "B": "Total government expenditure exceeds total expected revenue",
+        "C": "Exports exceed imports",
+        "D": "External debt is completely repaid"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_007",
+      "question_text": "Which of the following is a common method used by governments to finance a budget deficit?",
+      "correct_option": "C",
+      "correct_text": "Issuing government bonds, treasury bills, and domestic/external borrowing",
+      "target_dist_key": "B",
+      "target_dist_text": "Reducing the price of consumer commodities",
+      "all_options": {
+        "A": "Closing down all commercial ports",
+        "B": "Reducing the price of consumer commodities",
+        "C": "Issuing government bonds, treasury bills, and domestic/external borrowing",
+        "D": "Disbanding the national revenue agency"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_011",
+      "question_text": "Net National Product (NNP) at market prices is mathematically defined as:",
+      "correct_option": "C",
+      "correct_text": "GNP minus Depreciation (Capital Consumption Allowance)",
+      "target_dist_key": "D",
+      "target_dist_text": "National Income plus Transfer Payments",
+      "all_options": {
+        "A": "GNP plus Subsidies",
+        "B": "GDP plus Indirect Taxes",
+        "C": "GNP minus Depreciation (Capital Consumption Allowance)",
+        "D": "National Income plus Transfer Payments"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_012",
+      "question_text": "Which of the following is a major challenge in accurately computing national income in developing countries like Nigeria?",
+      "correct_option": "C",
+      "correct_text": "The large non-monetized subsistence sector and informal economic transactions",
+      "target_dist_key": "A",
+      "target_dist_text": "Excessive reliance on automated electronic census data",
+      "all_options": {
+        "A": "Excessive reliance on automated electronic census data",
+        "B": "The total absence of commercial banks in cities",
+        "C": "The large non-monetized subsistence sector and informal economic transactions",
+        "D": "The lack of imported foreign products"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_014",
+      "question_text": "Holding liquid cash to meet unforeseen emergencies, sudden illness, or urgent unexpected expenses represents the:",
+      "correct_option": "B",
+      "correct_text": "Precautionary motive",
+      "target_dist_key": "C",
+      "target_dist_text": "Transactions motive",
+      "all_options": {
+        "A": "Speculative motive",
+        "B": "Precautionary motive",
+        "C": "Transactions motive",
+        "D": "Barter motive"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_016",
+      "question_text": "The total supply of money in an economy is officially controlled and regulated by the:",
+      "correct_option": "D",
+      "correct_text": "Central Bank (e.g. Central Bank of Nigeria)",
+      "target_dist_key": "A",
+      "target_dist_text": "Securities and Exchange Commission",
+      "all_options": {
+        "A": "Securities and Exchange Commission",
+        "B": "Commercial stockbrokers",
+        "C": "Federal Inland Revenue Service",
+        "D": "Central Bank (e.g. Central Bank of Nigeria)"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_017",
+      "question_text": "Inflation is defined as:",
+      "correct_option": "A",
+      "correct_text": "A persistent and generalized increase in the general price level of goods and services over time",
+      "target_dist_key": "B",
+      "target_dist_text": "A temporary rise in the price of a single commodity",
+      "all_options": {
+        "A": "A persistent and generalized increase in the general price level of goods and services over time",
+        "B": "A temporary rise in the price of a single commodity",
+        "C": "A fall in the general price level",
+        "D": "An increase in the value of the national currency"
+      }
+    },
+    {
+      "id": "Q_SS2_ECO_018",
+      "question_text": "Inflation caused by aggregate demand exceeding aggregate supply when an economy is near full capacity is called:",
+      "correct_option": "D",
+      "correct_text": "Demand-pull inflation",
+      "target_dist_key": "C",
+      "target_dist_text": "Structural inflation",
+      "all_options": {
+        "A": "Imported inflation",
+        "B": "Cost-push inflation",
+        "C": "Structural inflation",
+        "D": "Demand-pull inflation"
+      }
+    }
+  ],
+  "Financial Accounting": [
+    {
+      "id": "Q_SS2_ACC_001",
+      "question_text": "What is the primary purpose of preparing a Profit and Loss Appropriation Account in a partnership?",
+      "correct_option": "B",
+      "correct_text": "To show how the net profit or loss of the partnership is shared among the partners according to their agreement",
+      "target_dist_key": "D",
+      "target_dist_text": "To list the non-current assets and liabilities of the firm",
+      "all_options": {
+        "A": "To calculate the gross trading profit on goods sold",
+        "B": "To show how the net profit or loss of the partnership is shared among the partners according to their agreement",
+        "C": "To record daily cash receipts and bank lodgements",
+        "D": "To list the non-current assets and liabilities of the firm"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_002",
+      "question_text": "Which of the following items is credited to the Profit and Loss Appropriation Account?",
+      "correct_option": "A",
+      "correct_text": "Interest on partners' drawings",
+      "target_dist_key": "B",
+      "target_dist_text": "Interest on partners' capital",
+      "all_options": {
+        "A": "Interest on partners' drawings",
+        "B": "Interest on partners' capital",
+        "C": "Partners' salaries",
+        "D": "Partners' commissions"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_006",
+      "question_text": "Under the fluctuating capital method, how is a partner's capital account maintained?",
+      "correct_option": "B",
+      "correct_text": "All transactions including capital introduced, drawings, interest, salary, and profit share are recorded in a single Capital Account",
+      "target_dist_key": "A",
+      "target_dist_text": "The Capital Account balance remains permanently unchanged",
+      "all_options": {
+        "A": "The Capital Account balance remains permanently unchanged",
+        "B": "All transactions including capital introduced, drawings, interest, salary, and profit share are recorded in a single Capital Account",
+        "C": "No Capital Account is opened in the general ledger",
+        "D": "Only drawings are recorded in the Capital Account"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_007",
+      "question_text": "Under the fixed capital method, what is recorded in the partner's Capital Account?",
+      "correct_option": "B",
+      "correct_text": "Only the initial capital contributed and any permanent additions or withdrawals of capital",
+      "target_dist_key": "D",
+      "target_dist_text": "Monthly salary payments to partners",
+      "all_options": {
+        "A": "Daily drawings of cash and goods",
+        "B": "Only the initial capital contributed and any permanent additions or withdrawals of capital",
+        "C": "Annual share of profit and loss",
+        "D": "Monthly salary payments to partners"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_009",
+      "question_text": "Which side of a partner's Capital Account normally reflects a credit balance?",
+      "correct_option": "A",
+      "correct_text": "Credit side, representing equity owed by the firm to the partner",
+      "target_dist_key": "D",
+      "target_dist_text": "Neither side, as capital accounts carry zero balances",
+      "all_options": {
+        "A": "Credit side, representing equity owed by the firm to the partner",
+        "B": "Debit side, representing an asset of the partner",
+        "C": "Both sides equally at all times",
+        "D": "Neither side, as capital accounts carry zero balances"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_010",
+      "question_text": "A major advantage of maintaining fixed capital accounts over fluctuating accounts is that:",
+      "correct_option": "A",
+      "correct_text": "It keeps the original capital investment clearly identifiable and separate from operational profits and drawings",
+      "target_dist_key": "D",
+      "target_dist_text": "It exempts the partnership from paying commercial taxes",
+      "all_options": {
+        "A": "It keeps the original capital investment clearly identifiable and separate from operational profits and drawings",
+        "B": "It eliminates the need to prepare a balance sheet",
+        "C": "It prevents partners from ever withdrawing any profits",
+        "D": "It exempts the partnership from paying commercial taxes"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_011",
+      "question_text": "Which of the following items is debited to a partner's Current Account?",
+      "correct_option": "C",
+      "correct_text": "Drawings made by the partner",
+      "target_dist_key": "D",
+      "target_dist_text": "Share of net profit",
+      "all_options": {
+        "A": "Interest on capital",
+        "B": "Partner's salary",
+        "C": "Drawings made by the partner",
+        "D": "Share of net profit"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_012",
+      "question_text": "Interest on capital credited to a partner's Current Account is calculated as a percentage of:",
+      "correct_option": "D",
+      "correct_text": "The agreed capital balance contributed by the partner",
+      "target_dist_key": "C",
+      "target_dist_text": "The total drawings taken during the year",
+      "all_options": {
+        "A": "The bank overdraft limit",
+        "B": "The total sales turnover of the firm",
+        "C": "The total drawings taken during the year",
+        "D": "The agreed capital balance contributed by the partner"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_014",
+      "question_text": "A debit balance on a partner's Current Account in the final balance sheet indicates that:",
+      "correct_option": "D",
+      "correct_text": "The partner has overdrawn their account and owes money to the partnership",
+      "target_dist_key": "C",
+      "target_dist_text": "The partner is entitled to a bonus payment",
+      "all_options": {
+        "A": "The partnership has ceased trading",
+        "B": "The partnership owes money to the partner",
+        "C": "The partner is entitled to a bonus payment",
+        "D": "The partner has overdrawn their account and owes money to the partnership"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_015",
+      "question_text": "Where is a partner's salary credited in partnership accounting?",
+      "correct_option": "A",
+      "correct_text": "Partner's Current Account",
+      "target_dist_key": "C",
+      "target_dist_text": "Drawings Account",
+      "all_options": {
+        "A": "Partner's Current Account",
+        "B": "Trading Account",
+        "C": "Drawings Account",
+        "D": "Sales Account"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_016",
+      "question_text": "In a partnership balance sheet prepared under the fixed capital method, how are partners' interests presented?",
+      "correct_option": "D",
+      "correct_text": "Capital Account balances are shown separately from Current Account balances in the equity section",
+      "target_dist_key": "B",
+      "target_dist_text": "Capital and Current accounts are combined into a single cash balance",
+      "all_options": {
+        "A": "Capital accounts are completely omitted",
+        "B": "Capital and Current accounts are combined into a single cash balance",
+        "C": "Current accounts are listed under non-current liabilities",
+        "D": "Capital Account balances are shown separately from Current Account balances in the equity section"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_017",
+      "question_text": "A partner withdraws goods costing \u20a68,000 for private domestic use. What is the correct accounting entry?",
+      "correct_option": "C",
+      "correct_text": "Debit Partner's Drawings Account (or Current Account); Credit Purchases Account",
+      "target_dist_key": "B",
+      "target_dist_text": "Debit Sales Account; Credit Partner's Current Account",
+      "all_options": {
+        "A": "Debit Purchases Account; Credit Inventory Account",
+        "B": "Debit Sales Account; Credit Partner's Current Account",
+        "C": "Debit Partner's Drawings Account (or Current Account); Credit Purchases Account",
+        "D": "Debit Trading Account; Credit Capital Account"
+      }
+    },
+    {
+      "id": "Q_SS2_ACC_018",
+      "question_text": "Interest on drawings of 5% is charged on a partner's total annual drawings of \u20a640,000. What is the journal entry to record this charge?",
+      "correct_option": "A",
+      "correct_text": "Debit Partner's Current Account \u20a62,000; Credit Profit and Loss Appropriation Account \u20a62,000",
+      "target_dist_key": "B",
+      "target_dist_text": "Debit Appropriation Account \u20a62,000; Credit Partner's Current Account \u20a62,000",
+      "all_options": {
+        "A": "Debit Partner's Current Account \u20a62,000; Credit Profit and Loss Appropriation Account \u20a62,000",
+        "B": "Debit Appropriation Account \u20a62,000; Credit Partner's Current Account \u20a62,000",
+        "C": "Debit Bank Account \u20a62,000; Credit Drawings Account \u20a62,000",
+        "D": "Debit Capital Account \u20a62,000; Credit Bank Account \u20a62,000"
+      }
+    }
+  ],
+  "Commerce": [
+    {
+      "id": "Q_SS2_COM_001",
+      "question_text": "Advertising is defined as:",
+      "correct_option": "D",
+      "correct_text": "Any paid form of non-personal presentation and promotion of ideas, goods, or services by an identified sponsor",
+      "target_dist_key": "C",
+      "target_dist_text": "The direct physical transportation of farm produce to market",
+      "all_options": {
+        "A": "The storage of inventory in a bonded warehouse",
+        "B": "Face-to-face oral communication between a buyer and a seller",
+        "C": "The direct physical transportation of farm produce to market",
+        "D": "Any paid form of non-personal presentation and promotion of ideas, goods, or services by an identified sponsor"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_003",
+      "question_text": "Competitive advertising is predominantly used by businesses to:",
+      "correct_option": "B",
+      "correct_text": "Convince consumers to choose their specific brand over rival competing brands in a saturated market",
+      "target_dist_key": "C",
+      "target_dist_text": "Comply with corporate annual tax audit regulations",
+      "all_options": {
+        "A": "Announce the dissolution of a partnership",
+        "B": "Convince consumers to choose their specific brand over rival competing brands in a saturated market",
+        "C": "Comply with corporate annual tax audit regulations",
+        "D": "Recruit entry-level university graduates"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_004",
+      "question_text": "Which of the following is a major economic criticism frequently leveled against commercial advertising?",
+      "correct_option": "C",
+      "correct_text": "High advertising expenditures can inflate the final selling price paid by consumers",
+      "target_dist_key": "B",
+      "target_dist_text": "It prevents consumers from learning about new products",
+      "all_options": {
+        "A": "It completely halts market competition",
+        "B": "It prevents consumers from learning about new products",
+        "C": "High advertising expenditures can inflate the final selling price paid by consumers",
+        "D": "It forces producers to shut down factories"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_005",
+      "question_text": "Which advertising medium combines sight, sound, motion, and colour to achieve the highest emotional impact on consumers?",
+      "correct_option": "B",
+      "correct_text": "Television",
+      "target_dist_key": "C",
+      "target_dist_text": "Newspaper",
+      "all_options": {
+        "A": "Radio",
+        "B": "Television",
+        "C": "Newspaper",
+        "D": "Handbill"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_006",
+      "question_text": "Why is radio advertising highly effective in reaching rural communities across Nigeria?",
+      "correct_option": "A",
+      "correct_text": "It overcomes literacy barriers and broadcasts in diverse local indigenous languages at affordable receiver cost",
+      "target_dist_key": "B",
+      "target_dist_text": "It requires broadband fibre-optic internet connection",
+      "all_options": {
+        "A": "It overcomes literacy barriers and broadcasts in diverse local indigenous languages at affordable receiver cost",
+        "B": "It requires broadband fibre-optic internet connection",
+        "C": "It is visible only in urban shopping malls",
+        "D": "It cannot be received without electrical grid power"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_008",
+      "question_text": "A notable merit of digital and social media advertising over traditional newspaper advertising is:",
+      "correct_option": "D",
+      "correct_text": "Precise demographic targeting and measurable real-time engagement analytics",
+      "target_dist_key": "A",
+      "target_dist_text": "Strict government censorship of every daily post",
+      "all_options": {
+        "A": "Strict government censorship of every daily post",
+        "B": "Higher printing costs per page",
+        "C": "Inability to reach young mobile users",
+        "D": "Precise demographic targeting and measurable real-time engagement analytics"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_009",
+      "question_text": "Tourism as a commercial activity involves:",
+      "correct_option": "D",
+      "correct_text": "Traveling to and staying in places outside one's usual environment for leisure, business, or recreation",
+      "target_dist_key": "B",
+      "target_dist_text": "Permanent migration to another country for citizenship",
+      "all_options": {
+        "A": "Smuggling contraband goods across creeks",
+        "B": "Permanent migration to another country for citizenship",
+        "C": "Military deployment along territorial borders",
+        "D": "Traveling to and staying in places outside one's usual environment for leisure, business, or recreation"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_010",
+      "question_text": "Which tourist center in Nigeria is famous for the confluence where hot and cold springs flow side by side while maintaining their thermal identities?",
+      "correct_option": "D",
+      "correct_text": "Ikogosi Warm Springs (Ekiti State)",
+      "target_dist_key": "C",
+      "target_dist_text": "Obudu Mountain Resort",
+      "all_options": {
+        "A": "Zuma Rock",
+        "B": "Olumo Rock (Abeokuta)",
+        "C": "Obudu Mountain Resort",
+        "D": "Ikogosi Warm Springs (Ekiti State)"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_011",
+      "question_text": "How does international tourism contribute significantly to Nigeria's national economy?",
+      "correct_option": "A",
+      "correct_text": "It earns foreign exchange, generates employment in hospitality, and stimulates local craft industries",
+      "target_dist_key": "B",
+      "target_dist_text": "It eliminates the need for domestic agriculture",
+      "all_options": {
+        "A": "It earns foreign exchange, generates employment in hospitality, and stimulates local craft industries",
+        "B": "It eliminates the need for domestic agriculture",
+        "C": "It increases the nation's external debt burden",
+        "D": "It replaces commercial banking systems"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_013",
+      "question_text": "The fundamental insurance principle of 'Indemnity' means that:",
+      "correct_option": "C",
+      "correct_text": "The insured is restored to their exact financial position immediately prior to the loss, without making a profit",
+      "target_dist_key": "A",
+      "target_dist_text": "The insurance company confiscates all property belonging to the insured",
+      "all_options": {
+        "A": "The insurance company confiscates all property belonging to the insured",
+        "B": "The insured receives double the monetary value of the damaged item",
+        "C": "The insured is restored to their exact financial position immediately prior to the loss, without making a profit",
+        "D": "Life policies pay out only after sixty years"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_014",
+      "question_text": "The principle of 'Uberrima Fides' (Utmost Good Faith) requires that:",
+      "correct_option": "D",
+      "correct_text": "Both parties disclose all material facts fully and honestly when entering into the contract",
+      "target_dist_key": "B",
+      "target_dist_text": "The insurance company pays claims even if the loss was caused intentionally by the insured",
+      "all_options": {
+        "A": "All claims must be settled in cash within 24 hours",
+        "B": "The insurance company pays claims even if the loss was caused intentionally by the insured",
+        "C": "The insured must insure the same risk with ten different companies",
+        "D": "Both parties disclose all material facts fully and honestly when entering into the contract"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_015",
+      "question_text": "Why is a person not permitted to take out a fire insurance policy on a neighbor's house?",
+      "correct_option": "A",
+      "correct_text": "The person lacks 'insurable interest' in the neighbor's property",
+      "target_dist_key": "B",
+      "target_dist_text": "Fire insurance can only be bought by government agencies",
+      "all_options": {
+        "A": "The person lacks 'insurable interest' in the neighbor's property",
+        "B": "Fire insurance can only be bought by government agencies",
+        "C": "Houses are too expensive to insure",
+        "D": "Private houses do not catch fire"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_018",
+      "question_text": "A bank overdraft is an arrangement where a commercial bank allows a current account customer to:",
+      "correct_option": "A",
+      "correct_text": "Draw cheques for an amount greater than the balance standing to their credit, up to an agreed limit",
+      "target_dist_key": "D",
+      "target_dist_text": "Open an account without any identification documents",
+      "all_options": {
+        "A": "Draw cheques for an amount greater than the balance standing to their credit, up to an agreed limit",
+        "B": "Receive interest on dormant accounts",
+        "C": "Print legal tender currency notes",
+        "D": "Open an account without any identification documents"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_019",
+      "question_text": "An account where funds are deposited for a predetermined specific duration (e.g. 90, 180, or 365 days) at an agreed fixed interest rate is a:",
+      "correct_option": "A",
+      "correct_text": "Fixed Deposit (Time Deposit) Account",
+      "target_dist_key": "C",
+      "target_dist_text": "Non-resident Nigerian Account",
+      "all_options": {
+        "A": "Fixed Deposit (Time Deposit) Account",
+        "B": "Current Account",
+        "C": "Non-resident Nigerian Account",
+        "D": "Dormant Account"
+      }
+    },
+    {
+      "id": "Q_SS2_COM_020",
+      "question_text": "Commercial banks actively create credit through which financial process?",
+      "correct_option": "C",
+      "correct_text": "Lending out a portion of deposited funds while retaining statutory cash reserves",
+      "target_dist_key": "A",
+      "target_dist_text": "Refusing to accept cash deposits from traders",
+      "all_options": {
+        "A": "Refusing to accept cash deposits from traders",
+        "B": "Printing paper banknotes in their branches",
+        "C": "Lending out a portion of deposited funds while retaining statutory cash reserves",
+        "D": "Investing only in gold bullion bars"
+      }
+    }
+  ],
+  "Marketing": [
+    {
+      "id": "Q_SS2_MKT_001",
+      "question_text": "Transportation contributes directly to marketing by creating which utility?",
+      "correct_option": "A",
+      "correct_text": "Place utility (moving goods from areas of surplus to areas of demand)",
+      "target_dist_key": "C",
+      "target_dist_text": "Information utility",
+      "all_options": {
+        "A": "Place utility (moving goods from areas of surplus to areas of demand)",
+        "B": "Form utility",
+        "C": "Information utility",
+        "D": "Legal utility"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_004",
+      "question_text": "A severe infrastructural bottleneck confronting marketing distribution in Nigeria is:",
+      "correct_option": "A",
+      "correct_text": "Poor road maintenance, high vehicle operating costs, and port congestion",
+      "target_dist_key": "D",
+      "target_dist_text": "The complete absence of private logistics firms",
+      "all_options": {
+        "A": "Poor road maintenance, high vehicle operating costs, and port congestion",
+        "B": "Excessive number of operational cargo airports",
+        "C": "Over-supply of modern bullet trains",
+        "D": "The complete absence of private logistics firms"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_006",
+      "question_text": "A private warehouse is owned and operated by:",
+      "correct_option": "B",
+      "correct_text": "An individual manufacturer or distributor for their own exclusive business storage",
+      "target_dist_key": "C",
+      "target_dist_text": "The United Nations food program",
+      "all_options": {
+        "A": "The federal ministry of sports",
+        "B": "An individual manufacturer or distributor for their own exclusive business storage",
+        "C": "The United Nations food program",
+        "D": "Municipal taxi drivers"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_008",
+      "question_text": "Modern automated warehouses utilize barcodes and RFID technology primarily to:",
+      "correct_option": "D",
+      "correct_text": "Track inventory movements in real time and minimize storage errors",
+      "target_dist_key": "C",
+      "target_dist_text": "Completely prevent goods from ever being sold",
+      "all_options": {
+        "A": "Replace electrical lighting with candlelight",
+        "B": "Increase manual paperwork in the warehouse",
+        "C": "Completely prevent goods from ever being sold",
+        "D": "Track inventory movements in real time and minimize storage errors"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_009",
+      "question_text": "A market union or trade association in Nigerian commercial markets is an organization formed by:",
+      "correct_option": "D",
+      "correct_text": "Traders selling similar goods to protect their business interests and regulate trade practices",
+      "target_dist_key": "B",
+      "target_dist_text": "Customers seeking to boycott all local markets",
+      "all_options": {
+        "A": "Traffic wardens on highways",
+        "B": "Customers seeking to boycott all local markets",
+        "C": "Foreign embassy trade attaches",
+        "D": "Traders selling similar goods to protect their business interests and regulate trade practices"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_010",
+      "question_text": "Which of the following is a constructive function performed by market unions?",
+      "correct_option": "D",
+      "correct_text": "Settling commercial disputes between member traders and maintaining environmental sanitation",
+      "target_dist_key": "B",
+      "target_dist_text": "Smuggling banned arms through the market stalls",
+      "all_options": {
+        "A": "Refusing to allow any buyer to enter the market",
+        "B": "Smuggling banned arms through the market stalls",
+        "C": "Eliminating all consumer choice by force",
+        "D": "Settling commercial disputes between member traders and maintaining environmental sanitation"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_011",
+      "question_text": "How can market unions sometimes act to the detriment of ordinary consumers?",
+      "correct_option": "B",
+      "correct_text": "By engaging in price-fixing cartels and barring non-union members from trading to restrict supply",
+      "target_dist_key": "A",
+      "target_dist_text": "By offering goods at massive discount prices every day",
+      "all_options": {
+        "A": "By offering goods at massive discount prices every day",
+        "B": "By engaging in price-fixing cartels and barring non-union members from trading to restrict supply",
+        "C": "By providing free home delivery to all shoppers",
+        "D": "By paying consumers' transport fares"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_012",
+      "question_text": "In market structure terminology, a local market where there are countless small buyers and sellers trading identical agricultural produce without price control is described as:",
+      "correct_option": "B",
+      "correct_text": "A competitive market",
+      "target_dist_key": "A",
+      "target_dist_text": "A pure monopoly",
+      "all_options": {
+        "A": "A pure monopoly",
+        "B": "A competitive market",
+        "C": "An oligopoly",
+        "D": "A monopsony"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_013",
+      "question_text": "Marketing facilitators (intermediaries) are defined as:",
+      "correct_option": "B",
+      "correct_text": "Individuals and organizations that assist in the distribution, financing, promotion, and movement of goods from producers to consumers",
+      "target_dist_key": "A",
+      "target_dist_text": "Government tax inspectors only",
+      "all_options": {
+        "A": "Government tax inspectors only",
+        "B": "Individuals and organizations that assist in the distribution, financing, promotion, and movement of goods from producers to consumers",
+        "C": "Judges in the appellate court",
+        "D": "Factory security guards"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_016",
+      "question_text": "Advertising agencies and market research firms function as marketing facilitators by:",
+      "correct_option": "C",
+      "correct_text": "Designing communication campaigns and analyzing consumer behavior to enhance sales efficiency",
+      "target_dist_key": "B",
+      "target_dist_text": "Manufacturing industrial assembly line robots",
+      "all_options": {
+        "A": "Mining coal and iron ore directly",
+        "B": "Manufacturing industrial assembly line robots",
+        "C": "Designing communication campaigns and analyzing consumer behavior to enhance sales efficiency",
+        "D": "Inspecting maritime shipping engines"
+      }
+    },
+    {
+      "id": "Q_SS2_MKT_017",
+      "question_text": "Which characteristic uniquely distinguishes mineral products in industrial marketing?",
+      "correct_option": "C",
+      "correct_text": "They are non-renewable, bulky, standardized natural raw materials extracted from the earth",
+      "target_dist_key": "D",
+      "target_dist_text": "They require no specialized transportation equipment",
+      "all_options": {
+        "A": "They perish within forty-eight hours of extraction",
+        "B": "They can be manufactured on local bakery ovens",
+        "C": "They are non-renewable, bulky, standardized natural raw materials extracted from the earth",
+        "D": "They require no specialized transportation equipment"
+      }
+    }
+  ],
+  "Digital Technologies": [
+    {
+      "id": "Q_SS2_DGT_001",
+      "question_text": "Which component is regarded as the 'brain' of the computer, executing program instructions and processing data?",
+      "correct_option": "D",
+      "correct_text": "Central Processing Unit (CPU)",
+      "target_dist_key": "B",
+      "target_dist_text": "Random Access Memory (RAM)",
+      "all_options": {
+        "A": "Power Supply Unit (PSU)",
+        "B": "Random Access Memory (RAM)",
+        "C": "Hard Disk Drive (HDD)",
+        "D": "Central Processing Unit (CPU)"
+      }
+    },
+    {
+      "id": "Q_SS2_DGT_002",
+      "question_text": "What type of computer memory is volatile, losing all its stored data immediately when electrical power is switched off?",
+      "correct_option": "D",
+      "correct_text": "RAM (Random Access Memory)",
+      "target_dist_key": "B",
+      "target_dist_text": "ROM (Read Only Memory)",
+      "all_options": {
+        "A": "Magnetic tape",
+        "B": "ROM (Read Only Memory)",
+        "C": "Flash memory",
+        "D": "RAM (Random Access Memory)"
+      }
+    },
+    {
+      "id": "Q_SS2_DGT_003",
+      "question_text": "An operating system performs which of the following vital computer functions?",
+      "correct_option": "A",
+      "correct_text": "Managing hardware resources, memory allocation, file systems, and providing a user interface",
+      "target_dist_key": "D",
+      "target_dist_text": "Generating physical electricity for peripheral devices",
+      "all_options": {
+        "A": "Managing hardware resources, memory allocation, file systems, and providing a user interface",
+        "B": "Directly manufacturing computer silicon microchips",
+        "C": "Cooling the computer motherboard with water",
+        "D": "Generating physical electricity for peripheral devices"
+      }
+    },
+    {
+      "id": "Q_SS2_DGT_006",
+      "question_text": "In advanced word processing, a macro is used to:",
+      "correct_option": "C",
+      "correct_text": "Record a sequence of repetitive commands or keystrokes so they can be executed with a single click or shortcut",
+      "target_dist_key": "B",
+      "target_dist_text": "Check grammatical spelling in French",
+      "all_options": {
+        "A": "Physically clean the keyboard keys",
+        "B": "Check grammatical spelling in French",
+        "C": "Record a sequence of repetitive commands or keystrokes so they can be executed with a single click or shortcut",
+        "D": "Print documents without printer ink"
+      }
+    },
+    {
+      "id": "Q_SS2_DGT_009",
+      "question_text": "In spreadsheet programs like Microsoft Excel, which powerful interactive tool is used to quickly summarize, reorganize, and analyze large datasets?",
+      "correct_option": "A",
+      "correct_text": "Pivot Table",
+      "target_dist_key": "D",
+      "target_dist_text": "Sparkline",
+      "all_options": {
+        "A": "Pivot Table",
+        "B": "Clip Art",
+        "C": "WordArt",
+        "D": "Sparkline"
+      }
+    },
+    {
+      "id": "Q_SS2_DGT_010",
+      "question_text": "What is the purpose of the VLOOKUP function in a spreadsheet?",
+      "correct_option": "A",
+      "correct_text": "To search vertically down the first column of a table for a value and return a corresponding value from another column",
+      "target_dist_key": "D",
+      "target_dist_text": "To delete all empty rows in a worksheet",
+      "all_options": {
+        "A": "To search vertically down the first column of a table for a value and return a corresponding value from another column",
+        "B": "To create a 3D animated bar chart",
+        "C": "To format cell text in bold uppercase",
+        "D": "To delete all empty rows in a worksheet"
+      }
+    },
+    {
+      "id": "Q_SS2_DGT_011",
+      "question_text": "Which spreadsheet function would you use to calculate the total sales made ONLY in the 'Lagos' region?",
+      "correct_option": "C",
+      "correct_text": "SUMIF (or SUMIFS)",
+      "target_dist_key": "A",
+      "target_dist_text": "AVERAGE",
+      "all_options": {
+        "A": "AVERAGE",
+        "B": "COUNT",
+        "C": "SUMIF (or SUMIFS)",
+        "D": "MAX"
+      }
+    }
+  ]
+}

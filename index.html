@@ -1,571 +1,333 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>STANDARD HEIGHT INTERNATIONAL SCHOOL - CBT PORTAL</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <style>
-        :root {
-            --primary-color: #0d47a1;
-            --secondary-color: #1565c0;
-            --light-bg: #f5f7fa;
-            --border-color: #cfd8dc;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Poppins', sans-serif;
-        }
-
-        body {
-            background-color: var(--light-bg);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            padding: 20px;
-            text-align: center;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-
-        header h1 { font-size: 1.8rem; letter-spacing: 1px; }
-        header h2 { font-size: 1.1rem; color: #ffeb3b; font-weight: 400; margin-top: 5px; }
-
-        .login-container {
-            max-width: 500px;
-            width: 90%;
-            margin: 60px auto;
-            background: white;
-            padding: 35px;
-            border-radius: 12px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-            border-top: 5px solid var(--primary-color);
-        }
-
-        .login-container h2 {
-            margin-bottom: 25px;
-            color: var(--primary-color);
-            text-align: center;
-        }
-
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; }
-        .form-group input, .form-group select {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            font-size: 1rem;
-        }
-        .form-group input:focus, .form-group select:focus {
-            border-color: var(--primary-color);
-            outline: none;
-            box-shadow: 0 0 0 3px rgba(13, 71, 161, 0.15);
-        }
-
-        .btn-start {
-            width: 100%;
-            background: var(--primary-color);
-            color: white;
-            border: none;
-            padding: 14px;
-            border-radius: 6px;
-            font-size: 1.1rem;
-            font-weight: 600;
-            cursor: pointer;
-            margin-top: 10px;
-        }
-        .btn-start:hover { background: var(--secondary-color); }
-        .error-message { color: #c62828; font-size: 0.9rem; text-align: center; margin-bottom: 15px; display: none; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Standard Height International School - Offline Computer-Based Testing (CBT) Academic Examination Portal">
+  <title>STANDARD HEIGHT INTERNATIONAL SCHOOL - CBT SYSTEM</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>STANDARD HEIGHT INTERNATIONAL SCHOOL</h1>
-        <h2>CENTRAL CBT EXAMINATION PORTAL</h2>
-    </header>
-
-    <div class="login-container">
-        <h2>Student Login</h2>
-        <div class="error-message" id="error-msg">Please fill out all required fields.</div>
-        
-        <div class="form-group">
-            <label>Full Name</label>
-            <input type="text" id="student-name" placeholder="Enter your full name" autocomplete="off">
-        </div>
-        
-        <div class="form-group">
-            <label>Registration Number</label>
-            <input type="text" id="reg-number" placeholder="Enter your Reg Number" autocomplete="off">
-        </div>
-
-        <div class="form-group">
-            <label>Class</label>
-            <select id="class-select">
-                <option value="">Select your class</option>
-                <option value="SS 1">SS 1</option>
-                <option value="SS 2">SS 2</option>
-            </select>
-        </div>
-
-        <div class="form-group" id="dept-group" style="display: none;">
-            <label>Department</label>
-            <select id="dept-select">
-                <option value="">Select your department</option>
-                <option value="Science" class="dept-opt sci">Science</option>
-                <option value="Commercial" class="dept-opt com">Commercial</option>
-                <option value="Arts" class="dept-opt art">Arts</option>
-            </select>
-        </div>
-
-        <div class="form-group" id="group-group" style="display: none;">
-            <label>Examination Group</label>
-            <select id="group-select">
-                <option value="">Select your subject group</option>
-                <!-- Options populated dynamically -->
-            </select>
-        </div>
-
-        <button class="btn-start" onclick="startExam()">Enter Examination <i class="fas fa-arrow-right"></i></button>
-
-        <div style="text-align: center; margin-top: 25px; border-top: 1px solid #eee; padding-top: 20px;">
-            <a href="offline_cbt.html" download style="display: inline-block; padding: 12px 25px; background-color: #2e7d32; color: white; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.2s, background 0.3s;" onmouseover="this.style.transform='translateY(-2px)'; this.style.backgroundColor='#1b5e20';" onmouseout="this.style.transform='translateY(0)'; this.style.backgroundColor='#2e7d32';">
-                <i class="fas fa-download" style="margin-right: 8px;"></i> Download Offline Portal
-            </a>
-            <p style="margin-top: 10px; font-size: 13px; color: #666;">Use this fully offline version for unlimited practice retakes.</p>
-        </div>
+  <!-- Top Application Header -->
+  <header class="app-header" role="banner">
+    <div class="header-container">
+      <div class="school-logo-badge" aria-label="SHIS Logo">SHIS</div>
+      <div class="school-titles">
+        <h1>Standard Height International School</h1>
+        <h2 id="header-portal-subtitle">COMPUTER-BASED TESTING PORTAL • ACADEMIC EXAMINATION SYSTEM</h2>
+      </div>
     </div>
+  </header>
 
-    <script>
-        // Full Curriculum Mapping
-        const curriculum = {
-            "SS 1": {
-                "Science": [
-                    { title: "CHS, Biology & Agric", file: "CHS, BIO & AGRIC SS 1.html" },
-                    { title: "English, Physics & Chemistry", file: "ENG, PHY & CHEM.html" },
-                    { title: "Economics & Geography", file: "ECONS & GEO ss1.html" },
-                    { title: "Maths, D.Tech & Livestock", file: "MATHS, D.TECH & LVSTCK-1.html" }
-                ],
-                "Commercial": [
-                    { title: "CHS & Accounting", file: "CHS & ACCT SS 1.html" },
-                    { title: "English & Commerce", file: "ENG & COMM SS 1.html" },
-                    { title: "Economics & Government", file: "ECONS & GOVT ss1.html" },
-                    { title: "Maths, D.Tech & Fashion", file: "MATHS, D.TECH & FASHION SS 1.html" }
-                ]
-            },
-            "SS 2": {
-                "Science": [
-                    { title: "CHS, Biology & Agric", file: "CHS, BIO & AGRICS.html" },
-                    { title: "English, Physics & Chemistry", file: "ENG, PHY & CHE.html" },
-                    { title: "Economics & Geography", file: "ECONS & GEO ss2.html" },
-                    { title: "Maths, D.Tech & Livestock", file: "MATHS, D.TECH & LVSTCK.html" }
-                ],
-                "Arts": [
-                    { title: "CHS & CRS", file: "CHS & CRS.html" },
-                    { title: "English & Literature", file: "ENG & LIT.html" },
-                    { title: "Economics, Government & Marketing", file: "ECONS,GOVT & MARKETING ss2.html" },
-                    { title: "Maths, D.Tech & Beauty", file: "MATHS, D.TECH & BEAUTY.html" }
-                ]
-            }
-        };
+  <!-- Main Container -->
+  <main class="main-content" role="main">
 
-        const classSelect = document.getElementById('class-select');
-        const deptSelect = document.getElementById('dept-select');
-        const groupSelect = document.getElementById('group-select');
-        const deptGroup = document.getElementById('dept-group');
-        const groupGroup = document.getElementById('group-group');
+    <!-- 1. Candidate Examination Login & Paper Selection Screen -->
+    <section id="login-screen" class="card login-wrapper" aria-labelledby="login-heading-text">
+      <div class="login-heading">
+        <h2 id="login-heading-text">Candidate Examination Portal</h2>
+        <p>Please enter your candidate credentials and verify your department and paper combination.</p>
+      </div>
 
-        classSelect.addEventListener('change', () => {
-            const cls = classSelect.value;
-            deptSelect.value = '';
-            groupSelect.innerHTML = '<option value="">Select your subject group</option>';
-            groupGroup.style.display = 'none';
+      <!-- Error / Lock Messages -->
+      <div id="login-error" class="alert-error hidden" role="alert" aria-live="assertive"></div>
+      <div id="lock-error" class="alert-lock hidden" role="alert" aria-live="polite"></div>
 
-            if (cls === "") {
-                deptGroup.style.display = 'none';
-                return;
-            }
-
-            deptGroup.style.display = 'block';
-
-            // Filter departments
-            document.querySelectorAll('.dept-opt').forEach(opt => opt.style.display = 'none');
-            if (cls === "SS 1") {
-                document.querySelector('.dept-opt.sci').style.display = 'block';
-                document.querySelector('.dept-opt.com').style.display = 'block';
-            } else if (cls === "SS 2") {
-                document.querySelector('.dept-opt.sci').style.display = 'block';
-                document.querySelector('.dept-opt.art').style.display = 'block';
-            }
-        });
-
-        deptSelect.addEventListener('change', () => {
-            const cls = classSelect.value;
-            const dept = deptSelect.value;
-            
-            groupSelect.innerHTML = '<option value="">Select your subject group</option>';
-            
-            if (cls && dept && curriculum[cls] && curriculum[cls][dept]) {
-                curriculum[cls][dept].forEach(group => {
-                    const opt = document.createElement('option');
-                    opt.value = group.file;
-                    opt.textContent = group.title;
-                    groupSelect.appendChild(opt);
-                });
-                groupGroup.style.display = 'block';
-            } else {
-                groupGroup.style.display = 'none';
-            }
-        });
-
-        function startExam() {
-            const name = document.getElementById('student-name').value.trim();
-            const regNum = document.getElementById('reg-number').value.trim();
-            const cls = document.getElementById('class-select').value;
-            const dept = document.getElementById('dept-select').value;
-            const targetFile = document.getElementById('group-select').value;
-            const groupTitle = document.getElementById('group-select').options[document.getElementById('group-select').selectedIndex]?.text;
-
-            if (!name || !regNum || !cls || !dept || !targetFile) {
-                document.getElementById('error-msg').style.display = 'block';
-                return;
-            }
-
-            // Save to localStorage
-            const sessionData = {
-                name: name,
-                regNum: regNum,
-                classLevel: cls,
-                department: dept,
-                subjectGroup: groupTitle,
-                timestamp: new Date().getTime()
-            };
-            
-            localStorage.setItem('authSession', JSON.stringify(sessionData));
-
-            // Redirect to the exam file
-            window.location.href = encodeURI(targetFile);
-        }
-    </script>
-
-
-
-
-
-<!-- ANTI-CHEAT SUSPEND ENGINE v2.0 -->
-<!-- ============================== -->
-<script>
-(function () {
-    'use strict';
-
-    function pad(n) { return n < 10 ? '0' + n : '' + n; }
-
-    function isValidPassword(input) {
-        var now = new Date();
-        var h24 = now.getHours();
-        var h12 = h24 % 12 || 12;
-        var m   = now.getMinutes();
-        var p24 = pad(h24) + pad(m);
-        var p12 = pad(h12) + pad(m);
-        return String(input).trim() === p24 || String(input).trim() === p12;
-    }
-
-    // Modal CSS & HTML Injection
-    var style = document.createElement('style');
-    style.innerHTML = `
-        #acModal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(139,0,0,0.95); z-index: 9999999; justify-content: center; align-items: center; }
-        .ac-content { background: white; padding: 35px; border-radius: 12px; width: 90%; max-width: 450px; text-align: center; box-shadow: 0 10px 40px rgba(0,0,0,0.8); font-family: 'Segoe UI', sans-serif; }
-        .ac-content h2 { color: #b71c1c; margin-top: 0; font-weight: 800; letter-spacing: 1px; font-size: 2rem; }
-        .ac-content p { font-size: 1.1rem; color: #333; font-weight: 500; margin-bottom: 20px; line-height: 1.5; }
-        .ac-content input { width: 80%; padding: 15px; font-size: 1.6rem; text-align: center; border: 3px solid #b71c1c; border-radius: 8px; margin: 20px 0; letter-spacing: 8px; font-weight: bold; color: #b71c1c; }
-        .ac-content input:focus { outline: none; box-shadow: 0 0 10px rgba(183, 28, 28, 0.5); }
-        .ac-btns { display: flex; gap: 15px; justify-content: center; margin-top: 15px; }
-        .ac-btn-resume { background: #b71c1c; color: white; border: none; padding: 14px 20px; font-size: 1.1rem; border-radius: 8px; cursor: pointer; flex: 1; font-weight: bold; text-transform: uppercase; }
-        .ac-btn-resume:hover { background: #d32f2f; }
-        .ac-btn-idk { background: #555; color: white; border: none; padding: 14px 20px; font-size: 1.1rem; border-radius: 8px; cursor: pointer; flex: 1; font-weight: bold; text-transform: uppercase; }
-        .ac-btn-idk:hover { background: #777; }
-        
-        /* Penalty Visuals */
-        .penalty-active .btn-prev, .penalty-active #btn-prev, .penalty-active #prev-btn, .penalty-active #btnPrev {
-            opacity: 0.3 !important;
-            pointer-events: none !important;
-            cursor: not-allowed !important;
-            background-color: #eee !important;
-            color: #999 !important;
-            border-color: #ddd !important;
-        }
-    `;
-    document.head.appendChild(style);
-
-    var modalHtml = `
-        <div id="acModal">
-            <div class="ac-content">
-                <h2>SECURITY LOCK</h2>
-                <p>You navigated away from the exam window. This is a security violation.</p>
-                <p style="font-size: 0.95rem; color: #666;">Enter the Authorization PIN (Time) to resume.</p>
-                <input type="password" id="ac-pass" placeholder="PIN" autocomplete="off" />
-                <div class="ac-btns">
-                    <button id="ac-btn-resume" class="ac-btn-resume">Resume</button>
-                    <button id="ac-btn-idk" class="ac-btn-idk">I don't know</button>
-                </div>
-            </div>
+      <form id="login-form" onsubmit="return false;" novalidate>
+        <div class="form-group">
+          <label for="student-name">Full Candidate Name (SURNAME First Middle):</label>
+          <input type="text" id="student-name" placeholder="e.g. ADEYEMI CHUKWUDI IBRAHIM" autocomplete="off" autofocus required aria-required="true">
         </div>
-    `;
-    var div = document.createElement('div');
-    div.innerHTML = modalHtml;
-    document.body.appendChild(div.firstElementChild);
 
-    var acModal = document.getElementById('acModal');
-    var acPass = document.getElementById('ac-pass');
-    var acBtnResume = document.getElementById('ac-btn-resume');
-    var acBtnIdk = document.getElementById('ac-btn-idk');
-    
-    var failsCounter = 0;
-    var isModalOpen = false;
-    var lastPenaltyTime = 0;
-    
-    function getQi() {
-        if (typeof currentQuestionIndex !== 'undefined') return currentQuestionIndex;
-        if (typeof currentQuestionGlobalIdx !== 'undefined') return currentQuestionGlobalIdx;
-        if (typeof currentGlobalIndex !== 'undefined') return currentGlobalIndex;
-        if (typeof gIdx !== 'undefined') return gIdx;
-        return 0;
-    }
-    
-    function getRegNum() {
-        try {
-            var sess = JSON.parse(localStorage.getItem('authSession') || '{}');
-            return sess.regNum || 'unknown';
-        } catch(e) { return 'unknown'; }
-    }
+        <div class="form-group">
+          <label for="reg-number">Registration Number:</label>
+          <input type="text" id="reg-number" placeholder="e.g. SHIS/SS1/014" autocomplete="off" required aria-required="true">
+        </div>
 
-    function enforcePenalty() {
-        document.body.classList.add('penalty-active');
-        
-        // Monkey patch known relative navigation functions to block backwards movement
-        var patchRelative = function(funcName) {
-            if (typeof window[funcName] === 'function' && !window[funcName].isPenaltyPatched) {
-                var orig = window[funcName];
-                window[funcName] = function(dir) {
-                    if (dir < 0) {
-                        alert("SECURITY PENALTY: You cannot return to previous questions.");
-                        return; 
-                    }
-                    orig.apply(this, arguments);
-                };
-                window[funcName].isPenaltyPatched = true;
-            }
-        };
+        <div class="form-row">
+          <div class="form-group">
+            <label for="class-select">Class Level:</label>
+            <select id="class-select" aria-label="Select Class Level">
+              <option value="SS1" selected>Senior Secondary 1 (SS1)</option>
+              <option value="SS2">Senior Secondary 2 (SS2)</option>
+              <option value="SS3">Senior Secondary 3 (SS3)</option>
+            </select>
+          </div>
 
-        // Monkey patch known absolute navigation functions to block backwards movement
-        var patchAbsolute = function(funcName) {
-            if (typeof window[funcName] === 'function' && !window[funcName].isPenaltyPatched) {
-                var orig = window[funcName];
-                window[funcName] = function(idx) {
-                    if (idx < getQi()) {
-                        alert("SECURITY PENALTY: You cannot return to previous questions.");
-                        return; 
-                    }
-                    orig.apply(this, arguments);
-                };
-                window[funcName].isPenaltyPatched = true;
-            }
-        };
+          <div class="form-group">
+            <label for="department-select">Department:</label>
+            <select id="department-select" aria-label="Select Academic Department">
+              <option value="SCIENCE" selected>Science Department</option>
+              <option value="COMMERCIAL">Commercial Department</option>
+              <option value="ARTS">Arts Department</option>
+            </select>
+          </div>
+        </div>
 
-        patchRelative('navigateQuestion');
-        patchRelative('navigate');
-        
-        patchAbsolute('loadQuestionIndexToWorkspace');
-        patchAbsolute('loadQuestion');
-        patchAbsolute('goToQuestion');
-        patchAbsolute('jumpToQuestion');
-        patchAbsolute('renderQuestion');
-        patchAbsolute('renderQuestionAtIndex');
-        patchAbsolute('selectQuestion');
-        
-        // Patch zero-arg functions that only go backwards
-        var patchZeroArgs = function(funcName) {
-            if (typeof window[funcName] === 'function' && !window[funcName].isPenaltyPatched) {
-                var orig = window[funcName];
-                window[funcName] = function() {
-                    alert("SECURITY PENALTY: You cannot return to previous questions.");
-                    return; 
-                };
-                window[funcName].isPenaltyPatched = true;
-            }
-        };
-        patchZeroArgs('goToPreviousQuestion');
-        
-        // Also aggressively disable Prev buttons via DOM polling
-        setInterval(function() {
-            var prevBtns = document.querySelectorAll('.btn-prev, #btn-prev, #prev-btn, #btnPrev');
-            prevBtns.forEach(b => { 
-                b.disabled = true; 
-                b.style.pointerEvents = 'none';
-                b.style.opacity = '0.3';
-                b.onclick = function(e){ e.preventDefault(); e.stopPropagation(); alert("SECURITY PENALTY: You cannot return to previous questions."); };
-            });
-        }, 1000);
-    }
-    
-    function triggerPenalty() {
-        localStorage.setItem('SHIS_PENALTY_' + getRegNum(), 'true');
-        enforcePenalty();
-        
-        // Force navigate to next question
-        if (typeof window.goToNextQuestion === 'function') {
-            try { window.goToNextQuestion(); } catch(e){}
-        } else if (typeof window.navigateQuestion === 'function') {
-            try { window.navigateQuestion(1); } catch(e){}
-        } else if (typeof window.navigate === 'function') {
-            try { window.navigate(1); } catch(e){}
-        } else {
-            // fallback to clicking the next button
-            var nextBtn = document.querySelector('.btn-next, #btn-next, #next-btn, #btnNext');
-            if (nextBtn && !nextBtn.disabled) nextBtn.click();
-        }
-    }
+        <div class="form-group">
+          <label for="paper-select">Paper Combination:</label>
+          <select id="paper-select" aria-label="Select Paper Combination"></select>
+        </div>
 
-    // Check penalty on load
-    if (localStorage.getItem('SHIS_PENALTY_' + getRegNum()) === 'true') {
-        enforcePenalty();
-    }
+        <!-- Dynamic Summary Box showing subjects, question count, and duration -->
+        <div id="paper-description" class="paper-info-box" aria-live="polite"></div>
 
-    function showSuspendModal() {
-        if (localStorage.getItem('shis_cbt_completed_status')) return;
-        
-        // 2-second cooldown to prevent stray blur events (like keyboard closing after an alert) from instantly reopening the modal
-        if (Date.now() - lastPenaltyTime < 2000) return; 
+        <button type="button" id="start-btn" class="btn btn-primary btn-block">Start Examination</button>
+      </form>
 
-        if (isModalOpen) return;
-        isModalOpen = true;
-        acModal.style.display = 'flex';
-        acPass.value = '';
-        try { acPass.focus(); } catch(e){}
-    }
+      <!-- Offline Download Section -->
+      <div class="offline-download-section" role="region" aria-labelledby="offline-download-heading">
+        <h3 id="offline-download-heading" class="offline-download-title">Need to use the CBT without internet?</h3>
+        <p class="offline-download-desc">The complete CBT application, curriculum questions, and examination features can run entirely offline in any modern web browser.</p>
+        <div class="offline-download-action">
+          <a href="./offline_cbt.html" download="offline_cbt.html" class="btn btn-download-offline" id="download-offline-btn" aria-label="Download Offline CBT Application File">
+            <span class="download-icon" aria-hidden="true">&#x2913;</span>
+            <span>Download Offline CBT</span>
+          </a>
+        </div>
+        <p class="offline-download-note">No installation or internet connection is required after download.</p>
+      </div>
+    </section>
 
-    // Standard DOM Event Listeners for Anti-Cheat
-    window.addEventListener('blur', showSuspendModal);
-    window.addEventListener('pagehide', showSuspendModal);
-    
-    document.addEventListener('visibilitychange', function() {
-        if (document.hidden || document.visibilityState === 'hidden') {
-            showSuspendModal();
-        }
-    });
+    <!-- 2. Active CBT Examination Screen -->
+    <section id="cbt-screen" class="hidden" aria-label="Active Examination Section">
 
-    acBtnResume.onclick = function() {
-        if (isValidPassword(acPass.value)) {
-            acModal.style.display = 'none';
-            isModalOpen = false;
-            failsCounter = 0;
-        } else {
-            failsCounter++;
-            if (failsCounter >= 3) {
-                lastPenaltyTime = Date.now();
-                alert("Too many failed attempts. Security Penalty activated.");
-                localStorage.setItem('SHIS_PENALTY_' + getRegNum(), 'true');
-                acModal.style.display = 'none';
-                isModalOpen = false;
-                setTimeout(triggerPenalty, 100);
-            } else {
-                alert("Incorrect Authorization PIN. Access Denied.");
-            }
-        }
-    };
+      <!-- Candidate Status & Sticky Timer Bar -->
+      <div class="exam-info-bar" role="region" aria-label="Candidate Exam Header">
+        <div class="candidate-meta">
+          <span class="candidate-name" id="disp-student-name">CANDIDATE NAME</span>
+          <span class="candidate-details">
+            Reg: <strong id="disp-reg-num">SHIS/000</strong> • <span id="disp-paper-title">SCIENCE - PAPER 1</span>
+          </span>
+        </div>
 
-    acBtnIdk.onclick = function() {
-        lastPenaltyTime = Date.now();
-        alert("Security Penalty activated. You have been forced to the next question and cannot go back.");
-        localStorage.setItem('SHIS_PENALTY_' + getRegNum(), 'true');
-        acModal.style.display = 'none';
-        isModalOpen = false;
-        setTimeout(triggerPenalty, 100);
-    };
+        <div class="progress-meta">
+          <div id="progress-text" aria-live="polite">0 of 0 Answered (0%)</div>
+        </div>
 
-})();
-</script>
+        <div class="timer-box" id="timer-box-container" aria-live="off">
+          <span class="timer-label">Time Remaining</span>
+          <div class="timer-display" id="timer-display">00:00</div>
+        </div>
+      </div>
 
-    
-    
-    
-    \n    
-    
-    \n    
-    
-    \n    
-    <!-- SHIS Webhook Engine -->
-    <script>
-    (function() {
-        var WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwZJoGyQhoELNi3KWBXyFQlDsrdt9rmL76jZUzgGIe8d2MVvw0gcHl1tqdM5EMubTRP7w/exec";
-        var webhookFired = false;
+      <!-- Linear Progress Bar -->
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="overall-progress-bar"></div>
+      </div>
 
-        function sendDataToGoogleSheets() {
-            if (webhookFired) return;
-            webhookFired = true;
+      <!-- Subject Section Tabs -->
+      <nav class="subject-tabs" id="subject-tabs-container" role="tablist" aria-label="Exam Subject Sections"></nav>
 
-            setTimeout(function() {
-                try {
-                    var authSession = JSON.parse(localStorage.getItem('authSession')) || {};
-                    var regNum = authSession.regNum || localStorage.getItem('activeCandidateReg') || "Unknown";
-                    var name = authSession.studentName || authSession.name || "Unknown";
-                    var studentClass = authSession.studentClass || authSession.class || "Unknown";
-                    var dept = authSession.dept || "Unknown";
-                    
-                    var score = "";
-                    var scoreIds = ['res-total-score', 'resGrandScore', 'resPercentage', 'res-total-pct', 'res-percentage', 'resAccPercent', 'res-grade', 'resCitPercent', 'res-score'];
-                    for (var i = 0; i < scoreIds.length; i++) {
-                        var el = document.getElementById(scoreIds[i]);
-                        if (el && el.innerText.trim() !== '' && el.innerText.trim() !== '---') {
-                            score += el.innerText.trim().replace(/\n/g, ' ') + " | ";
-                        }
-                    }
-                    if (score.endsWith(" | ")) score = score.substring(0, score.length - 3);
-                    if (!score) score = "Check Dashboard";
+      <!-- Two-Column Question & Console Grid -->
+      <div class="cbt-grid">
 
-                    var payload = {
-                        name: name,
-                        regNum: regNum,
-                        studentClass: studentClass,
-                        dept: dept,
-                        examTitle: document.title,
-                        score: score
-                    };
+        <!-- Question Area Card -->
+        <div class="card question-card" role="region" aria-labelledby="question-number-badge">
+          <div>
+            <div class="question-meta-header">
+              <div>
+                <span class="question-number-badge" id="question-number-badge">Question 1</span>
+                <span style="margin: 0 6px; color: var(--border-light);" aria-hidden="true">|</span>
+                <span style="font-weight: 600; color: var(--text-muted);" id="section-title">Subject</span>
+              </div>
+              <div class="curriculum-topic-badge" id="curriculum-topic-badge">Topic Reference</div>
+            </div>
 
-                    fetch(WEBHOOK_URL, {
-                        method: 'POST',
-                        mode: 'no-cors', // Bypass CORS restrictions
-                        headers: {
-                            'Content-Type': 'text/plain;charset=utf-8',
-                        },
-                        body: JSON.stringify(payload)
-                    }).catch(e => console.error("Webhook Error", e));
-                } catch(e) {
-                    console.error("Webhook Extraction Error", e);
-                }
-            }, 500); // 500ms delay to allow DOM to render the final score text
-        }
+            <div class="question-text" id="question-body">Loading examination question...</div>
 
-        // Intercept localStorage.setItem to detect exactly when the exam is submitted
-        var originalSetItem = localStorage.setItem;
-        localStorage.setItem = function(key, value) {
-            originalSetItem.apply(this, arguments);
-            if (key === 'shis_cbt_completed_status' && value === 'true') {
-                sendDataToGoogleSheets();
-            }
-        };
-    })();
-    </script>
-    \n    </body>
-    
+            <ul class="options-list" id="options-list" role="radiogroup" aria-label="Question Options"></ul>
+          </div>
+
+          <div class="nav-actions">
+            <div class="nav-group-left">
+              <button type="button" class="btn btn-outline" id="prev-btn" aria-label="Go to Previous Question">◄ Previous</button>
+              <button type="button" class="btn btn-primary" id="next-btn" aria-label="Go to Next Question">Next ►</button>
+            </div>
+
+            <div class="nav-group-right">
+              <button type="button" class="btn btn-outline" id="clear-btn" aria-label="Clear selected option">Clear Answer</button>
+              <button type="button" class="btn btn-outline" id="flag-btn" aria-label="Flag question for later review">☆ Flag for Review</button>
+              <button type="button" class="btn btn-success" id="submit-exam-btn" aria-label="Submit Examination Paper">Submit Paper</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar Question Console / Palette -->
+        <aside class="card matrix-card" aria-label="Question Palette Console">
+          <div class="matrix-title">
+            <span>Questions Console</span>
+          </div>
+
+          <div class="matrix-legend" aria-hidden="true">
+            <div class="legend-item"><span class="legend-dot current"></span> Current</div>
+            <div class="legend-item"><span class="legend-dot answered"></span> Answered</div>
+            <div class="legend-item"><span class="legend-dot flagged"></span> Flagged</div>
+            <div class="legend-item"><span class="legend-dot unanswered"></span> Unanswered</div>
+          </div>
+
+          <div class="matrix-grid" id="matrix-container" role="group" aria-label="Question Number Navigation Grid"></div>
+
+          <div style="margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border-light); font-size: 0.78rem; color: var(--text-muted); line-height: 1.4;">
+            <strong>Shortcuts:</strong> Keys <code>A</code>, <code>B</code>, <code>C</code>, <code>D</code> to answer; <code>←</code> / <code>→</code> or <code>P</code> / <code>N</code> to navigate; <code>F</code> to flag.
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- 3. Examination Statement of Result Screen -->
+    <section id="result-screen" class="card result-container hidden" aria-labelledby="result-heading-text">
+      <div class="result-header">
+        <div class="school-logo-badge" style="margin: 0 auto 12px;" aria-hidden="true">SHIS</div>
+        <h2 id="result-heading-text">STANDARD HEIGHT INTERNATIONAL SCHOOL</h2>
+        <p>OFFICIAL COMPUTER-BASED EXAMINATION STATEMENT OF RESULT</p>
+      </div>
+
+      <div class="result-meta-grid">
+        <div class="result-meta-item">
+          <strong>Candidate Name:</strong> <span id="res-student-name"></span>
+        </div>
+        <div class="result-meta-item">
+          <strong>Registration Number:</strong> <span id="res-reg-num"></span>
+        </div>
+        <div class="result-meta-item">
+          <strong>Department & Class:</strong> <span id="res-dept-class"></span>
+        </div>
+        <div class="result-meta-item">
+          <strong>Examination Paper:</strong> <span id="res-paper-title"></span>
+        </div>
+        <div class="result-meta-item">
+          <strong>Submission Date & Time:</strong> <span id="res-timestamp"></span>
+        </div>
+        <div class="result-meta-item">
+          <strong>Time Elapsed:</strong> <span id="res-time-taken"></span>
+        </div>
+        <div class="result-meta-item">
+          <strong>Focus & Integrity Audit:</strong> <span id="res-security-audit">Verified (0 Incidents)</span>
+        </div>
+      </div>
+
+      <div class="result-table-wrapper">
+        <table class="result-table" aria-label="Subject Performance Table">
+          <thead>
+            <tr>
+              <th scope="col">Subject Title</th>
+              <th scope="col" class="text-center">Questions</th>
+              <th scope="col" class="text-center">Score</th>
+              <th scope="col" class="text-center">Percentage</th>
+              <th scope="col" class="text-center">Grade</th>
+              <th scope="col" class="text-center">Performance Remark</th>
+            </tr>
+          </thead>
+          <tbody id="result-table-body"></tbody>
+        </table>
+      </div>
+
+      <!-- Overall Performance Rating Card -->
+      <div class="overall-score-card" id="overall-score-box"></div>
+
+      <!-- Formal Verification Footer for Printouts -->
+      <div class="official-verification-footer">
+        <div>
+          <em>Issued by Examination Directorate • Standard Height International School</em>
+        </div>
+        <div>
+          <em>Official System Generated Statement of Result</em>
+        </div>
+      </div>
+
+      <div class="result-footer-actions">
+        <button type="button" class="btn btn-primary" id="print-result-btn">🖨 Print / Save Result as PDF</button>
+        <button type="button" class="btn btn-outline" id="new-exam-btn">↺ Start New Candidate Session</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 4. Submission Confirmation Modal Dialog -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-confirm-title">
+    <div class="modal-dialog">
+      <div class="modal-title" id="modal-confirm-title">Confirm Paper Submission</div>
+      <div id="modal-summary-content"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="modal-cancel-btn">Return to Examination</button>
+        <button type="button" class="btn btn-success" id="modal-confirm-btn">Confirm & Submit Paper</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Resume Interrupted Attempt Modal Dialog -->
+  <div id="resume-modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-title" id="resume-modal-title">Resume Interrupted Examination</div>
+      <div id="resume-modal-content"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="resume-confirm-btn">Resume Examination</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Native Anti-Cheat Focus-Loss Security Overlay -->
+  <div id="security-overlay" class="security-overlay hidden" role="alertdialog" aria-modal="true" aria-labelledby="security-lock-title" aria-describedby="security-lock-desc">
+    <div class="security-card">
+      <div class="security-icon-badge" aria-hidden="true">🔒</div>
+      <h2 class="security-title" id="security-lock-title">SECURITY LOCK</h2>
+      <p class="security-message" id="security-lock-desc">
+        The examination window lost focus. An invigilator must authorize continuation.
+      </p>
+
+      <div class="security-violation-meta" id="security-violation-meta">
+        <!-- Dynamic violation count, reason, and timestamp -->
+      </div>
+
+      <form id="security-unlock-form" class="security-form" onsubmit="return false;" autocomplete="off">
+        <div class="form-group">
+          <label for="invigilator-pin-input" class="security-label">Invigilator PIN</label>
+          <input 
+            type="password" 
+            id="invigilator-pin-input" 
+            class="form-control security-pin-input" 
+            placeholder="••••" 
+            maxlength="4" 
+            pattern="\d{4}"
+            autocomplete="off" 
+            autocorrect="off" 
+            autocapitalize="off" 
+            spellcheck="false"
+            inputmode="numeric"
+            required
+          />
+        </div>
+
+        <div id="security-error-msg" class="security-error hidden" role="alert">
+          Incorrect invigilator PIN. Please verify authorization with exam proctor.
+        </div>
+
+        <div class="security-actions">
+          <button type="submit" id="security-unlock-btn" class="btn btn-primary security-btn">
+            Authorize &amp; Resume Examination
+          </button>
+        </div>
+      </form>
+      
+      <div class="security-notice">
+        <em>The examination timer continues running from your scheduled deadline. Focus loss does not grant additional time.</em>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local Offline Data & Application Scripts (Zero Online Dependencies) -->
+  <script src="js/curriculum.js"></script>
+  <script src="js/paper_config.js"></script>
+  <script src="js/question_bank_ss1.js"></script>
+  <script src="js/question_bank_ss2.js"></script>
+  <script src="js/question_bank_ss3.js"></script>
+  <script src="js/question_bank_schema.js"></script>
+  <script src="js/question_selector.js"></script>
+  <script src="js/anti_cheat.js"></script>
+  <script src="js/cbt_app.js"></script>
+
+</body>
 </html>

@@ -1,0 +1,58 @@
+{
+  "browser": "Microsoft Edge (Headless CDP)",
+  "app_target": "offline_cbt.html",
+  "timestamp": "2026-10-22T21:17:14Z",
+  "overall_status": "ALL_TESTS_PASSED",
+  "tests": [
+    [
+      "Test 1: Responsive Layout & Zero Overflow",
+      "PASS",
+      "All viewports strictly within viewport bounds across Login, Exam, and Result screens; 6 mobile screenshots verified"
+    ],
+    [
+      "Test 2: Registration & Paper Config",
+      "PASS",
+      "Dynamic 60 Qs, 45 mins calculated correctly"
+    ],
+    [
+      "Test 3: Exam Launch & Timer Deadline",
+      "PASS",
+      "Exam UI rendered, 20 section questions in matrix, absolute deadline initialized"
+    ],
+    [
+      "Test 4: Answering, Flagging & Navigation",
+      "PASS",
+      "Answers, flags, and section badges updated accurately"
+    ],
+    [
+      "Test 5: Submission & Result Sheet",
+      "PASS",
+      "Result sheet generated cleanly, zero answers leaked"
+    ],
+    [
+      "Test 6: Retake Lock Enforcement",
+      "PASS",
+      "Retake locked and Start button disabled"
+    ],
+    [
+      "Test 7: Cross-Department Shared Paper Lock",
+      "PASS",
+      "Paper 4 locked across Commercial and Arts after Science completion"
+    ],
+    [
+      "Test 8: Absolute Deadline Auto-Submit & Grading Fidelity",
+      "PASS",
+      "Genuine 60-question exam auto-submitted on reload upon deadline expiry, zero recursive leaks, authentic master bank score fidelity verified, retake locked"
+    ],
+    [
+      "Test 9: Absence of Discard Button",
+      "PASS",
+      "No candidate-facing Discard Attempt button exists"
+    ],
+    [
+      "Test 10: Anti-Cheat Focus-Loss, PIN Authorization & Responsive Overlay",
+      "PASS",
+      "Focus-loss lock triggered, mobile 360/390 layout verified, bad PIN rejected, reload restored lock, submission modal bypass prevented, audit history preserved across reload/resume, sequential candidate started with zero violations, expired session auto-submitted with preserved security history, and truthful fullscreen re-entry verified"
+    ]
+  ]
+}

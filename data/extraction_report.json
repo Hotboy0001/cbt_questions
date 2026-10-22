@@ -1,0 +1,3994 @@
+{
+  "metadata": {
+    "source_document": "NEW SCHEME OF WORK .pdf",
+    "authority": "Nigerian National Curriculum (NEW NERDC SCHEME)",
+    "classes_covered": [
+      "SS1",
+      "SS2",
+      "SS3"
+    ],
+    "term": "First Term",
+    "total_schemes_extracted": 51,
+    "generated_date": "2026-10-16"
+  },
+  "subjects": {
+    "English Language": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "English Language",
+        "source_pages": [
+          199,
+          200
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 10,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Spoken English: Oral Composition\nSkills I (Narrative) Vocabulary\nDevelopment: Vocabulary\nAssociated with the Home\nGrammar: Nouns - Numbers",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Reading Comprehension: Word\nMeanings through Context\nVocabulary Development:\nVocabulary Associated with Family\nLife Listening Comprehension\nContinuous Writing: Narrative\nGrammar: Nouns and Gender",
+            "subtopics_count": 6
+          },
+          {
+            "week": "Week 3",
+            "topic": "Spoken English: Selected Consonant\nSounds (\u03b8, \u00f0, \u0292, \u0283) Vocabulary\nDevelopment: Vocabulary\nAssociated with Agriculture Reading\nComprehension",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Grammar: Countable and\nUncountable Nouns Listening\nComprehension Reading\nComprehension Continuous Writing:\nNarrative Grammar: Types of Nouns",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 6",
+            "topic": "Spoken English: Consonants\nfollowed by /w/ Vocabulary\nDevelopment: Agriculture\n(Implements) Listening\nComprehension Grammar: Noun\nPhrases with the Definite Article",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Listening Comprehension: Grasping\nMain Ideas Reading\nComprehension: Contextual Word\nMeaning Continuous Writing:\nNarrative Grammar: Noun Phrases\nwith Definite Article (exceptions)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Spoken English: Oral Composition\nSkills II (Descriptive) Vocabulary\nDevelopment: Vocabulary\nAssociated with Fishing Continuous\nWriting: Descriptive Grammar:\nNominalization of Adjectives",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Listening Comprehension: Grasping\nMain Points Reading\nComprehension: Comprehending\nMain Ideas Continuous Writing:\nDescriptive Grammar:\nNominalization of Verbs",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 11",
+            "topic": "Vocabulary Development:\nVocabulary Associated with Animal\nHusbandry Spoken English:\nConsonants followed by /j/\nContinuous Writing: Descriptive\nGrammar: Irregular Verbs",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 12",
+            "topic": "Spoken English: Consonants\nfollowed by /j/ and /u:/ sounds\nListening Comprehension: Short\nDebate Reading Comprehension:\nMain Ideas Grammar: Irregular\nVerbs (continued)",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Revision, Examination and Closing",
+            "reason": "General Revision week without new teachable topics"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "English Language",
+        "source_pages": [
+          291,
+          292
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Grammar, Oral, Summary,\nVocabulary",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Oral,\nVocabulary/Comprehension,\nWriting, Vocabulary",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Structure, Oral,\nVocabulary/Comprehension,\nVocabulary",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Structure, Summary,\nVocabulary/Comprehension,\nVocabulary",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 6",
+            "topic": "Oral,\nComprehension/Listening,\nWriting, Vocabulary",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Structure, Comprehension,\nOral, Vocabulary",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Comprehension, Oral,\nSummary, Vocabulary",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Structure, Vocabulary,\nComprehension, Writing,\nVocabulary",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Mid-Term Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Mid-Term Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "Closing week"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "English Language",
+        "source_pages": [
+          381
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 10,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Vocabulary\nDevelopment (Culture,\nInstitutions and\nCeremonies)",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Grammatical Structures\n- Nouns and Noun\nPhrases",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Writing - Continuous\nWriting (Expository)",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Comprehension - Silent\nReading",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Summary Writing -\nSummarizing a\nTalk/Lecture",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Spoken English -\nConsonant Clusters",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Vocabulary\nDevelopment - Motor\nVehicles",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 11",
+            "topic": "Grammatical Structures\n- Pronouns",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 12",
+            "topic": "Listening\nComprehension",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 13",
+            "topic": "Spoken English - Words\nwith Schwa /\u0259/",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 2",
+            "topic": "Spoken English -\nRevision of Intonation\nPatterns",
+            "reason": "Revision-only week (Revision of Intonation Patterns)"
+          }
+        ]
+      }
+    },
+    "General Mathematics": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "General Mathematics",
+        "source_pages": [
+          205
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 10,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Number Base\nSystem",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Modular Arithmetic",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Indices",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Logarithms",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 6",
+            "topic": "Effective Use of\nLogarithm Tables",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Simple Equations\nand Variations",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Quadratic\nEquations I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Quadratic\nEquations II",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 11",
+            "topic": "Logical Reasoning I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 12",
+            "topic": "Logical Reasoning\nII",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Revision,\nExamination &\nClosing",
+            "reason": "General Revision week without new teachable topics"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "General Mathematics",
+        "source_pages": [
+          297
+        ],
+        "total_weeks": 12,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 2",
+            "topic": "Numbers and\nApproximation",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 3",
+            "topic": "Use of Logarithm\nTables and Calculators",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Sequences and Series",
+            "subtopics_count": 6
+          },
+          {
+            "week": "Week 6",
+            "topic": "Quadratic Equations I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Quadratic Equations II",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Simultaneous\nEquations",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Graphical Solutions",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 1",
+            "topic": "Revision of Previous\nWork",
+            "reason": "Revision-only week (Revision of Previous Work)"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "General Mathematics",
+        "source_pages": [
+          383
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 2",
+            "topic": "Logic",
+            "subtopics_count": 6
+          },
+          {
+            "week": "Week 3",
+            "topic": "Application of Surds to\nTrigonometry",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Matrices and\nDeterminants",
+            "subtopics_count": 6
+          },
+          {
+            "week": "Week 6",
+            "topic": "Linear and Quadratic\nEquations",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Surface Area and\nVolume of Spheres and\nHemispheres",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Longitude and Latitude\nI",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Longitude and Latitude\nII",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 11",
+            "topic": "Binary Operations",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 12",
+            "topic": "Arithmetic of Finance",
+            "subtopics_count": 5
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Revision / Examination\n/ Closing",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 1",
+            "topic": "Welcome Test and\nReview of Difficult SS2\nTopics",
+            "reason": "Welcome test and revision-only week (Review of Difficult SS2 Topics)"
+          }
+        ]
+      }
+    },
+    "Citizenship and Heritage Studies": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Citizenship and Heritage Studies",
+        "source_pages": [
+          208
+        ],
+        "total_weeks": 11,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to Citizenship\n& Heritage Studies",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Origin of Citizenship",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Rights of Citizens",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Duties and Obligations of\nCitizens",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "National Symbols & Their\nMeanings",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Nigerian Heritage",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Preservation of Nigerian\nHeritage",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Threats to National Heritage",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Test",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Weeks 11\u201313",
+            "topic": "Revision & Exams",
+            "reason": "General Revision week without new teachable topics"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Citizenship and Heritage Studies",
+        "source_pages": [
+          300
+        ],
+        "total_weeks": 11,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Nigerian Constitution",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Fundamental Objectives & Directive\nPrinciples",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Separation of Powers",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Public Service & Citizenship",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Nigerian Heritage Sites",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Traditional Institutions",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Colonial Heritage",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Preservation of Historical Records",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Test",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Weeks 11\u201313",
+            "topic": "Revision & Exams",
+            "reason": "General Revision week without new teachable topics"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Citizenship and Heritage Studies",
+        "source_pages": [
+          385
+        ],
+        "total_weeks": 11,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 2",
+            "topic": "National Identity & Citizenship",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Global Peace & Citizenship",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Justice & Fairness",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Heritage in Modern Nigeria",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Civic Entrepreneurship",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Ethics & Integrity",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "National Rebirth & Transformation Agenda",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Test",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Weeks 11\u201313",
+            "topic": "Revision & Exams",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 1",
+            "topic": "Review of Citizenship Concepts",
+            "reason": "Revision-only week (Review of Citizenship Concepts)"
+          }
+        ]
+      }
+    },
+    "Digital Technologies": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Digital Technologies",
+        "source_pages": [
+          211
+        ],
+        "total_weeks": 11,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to Digital Technologies",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "History & Evolution of Digital\nTechnologies",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "Number Systems",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Computer Hardware",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Computer Software",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Operating Systems",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Computer Maintenance & Safety",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Data Representation",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Test",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Weeks 11\u201313",
+            "topic": "Revision & Exams",
+            "reason": "General Revision week without new teachable topics"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Digital Technologies",
+        "source_pages": [
+          303
+        ],
+        "total_weeks": 11,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 2",
+            "topic": "Advanced Word Processing",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Advanced Spreadsheet I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Advanced Spreadsheet II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Advanced Presentation Tools",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Web Design I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Web Design II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Web Publishing & Hosting",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Test",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Weeks 11\u201313",
+            "topic": "Revision & Exams",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 1",
+            "topic": "Review of SS1 Work",
+            "reason": "Revision-only week (Review of SS1 work)"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Digital Technologies",
+        "source_pages": [
+          388
+        ],
+        "total_weeks": 11,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 2",
+            "topic": "Advanced Programming I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Advanced Programming II",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Software Development Life Cycle (SDLC)",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Networking II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Cloud & Virtualization",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Internet of Things (IoT) Applications",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Data Protection & Backup Systems",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Test",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Weeks 11\u201313",
+            "topic": "Revision & Exams",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 1",
+            "topic": "Review of SS2 Work",
+            "reason": "Revision-only week (Review of SS2 Work)"
+          }
+        ]
+      }
+    },
+    "Biology": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Biology",
+        "source_pages": [
+          214
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Recognizing Living Things",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Classification of Living Things",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Kingdoms of Living Things",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "The Cell",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Cell and Its Environment",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Properties and Functions of the\nCell",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Respiration",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Growth and Irritability",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Biology",
+        "source_pages": [
+          306
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Digestive System I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Digestive System II",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Transportation\nSystem I",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Transportation\nSystem II",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 6",
+            "topic": "Respiratory System I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Respiratory System\nII",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Excretory System",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 10",
+            "topic": "Nutrient Cycling in\nNature",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Biology",
+        "source_pages": [
+          391
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Reproductive\nBehaviours in Animals",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 2",
+            "topic": "Biology of Heredity\n(Genetics I)",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Genetics II",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 4",
+            "topic": "Variation and Evolution\nI",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 6",
+            "topic": "Evolution II",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 8",
+            "topic": "Human Evolution",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Application of Genetics\nand Evolution",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Ethical, Social and\nEconomic Implications\nof Genetics and\nEvolution",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Chemistry": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Chemistry",
+        "source_pages": [
+          217
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to Chemistry",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Chemical Industries and Laboratory\nApparatus",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Nature of Matter",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Separation Techniques",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Atomic Structure",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Periodic Table",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Chemical Combination",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Acids, Bases, and Salts",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 11",
+            "topic": "Chemical Symbols, Formulae, and\nEquations",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Chemistry",
+        "source_pages": [
+          309
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Environmental\nChemistry",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Electrolysis",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Electrochemical Cells",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Acid-Base Titration",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Solubility and Solubility\nCurves",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Chemical Equilibrium",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Chemical Kinetics",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Heat of Reaction",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 11",
+            "topic": "Energetics of Reactions",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "Examination week"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Chemistry",
+        "source_pages": [
+          392
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 6,
+        "excluded_weeks_count": 7,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Food Chemistry",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Drugs and Their Effects",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Chemistry in Industry and\nEveryday Life",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Environmental Chemistry",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Industrial Chemistry",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 11",
+            "topic": "Chemical Calculations\nPractice",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination week"
+          },
+          {
+            "week": "Week 8",
+            "topic": "Revision of Organic\nChemistry",
+            "reason": "Revision-only week (Revision of Organic Chemistry)"
+          },
+          {
+            "week": "Week 9",
+            "topic": "Revision of Inorganic\nChemistry",
+            "reason": "Revision-only week (Revision of Inorganic Chemistry)"
+          },
+          {
+            "week": "Week 10",
+            "topic": "Revision of Physical\nChemistry",
+            "reason": "Revision-only week (Revision of Physical Chemistry)"
+          }
+        ]
+      }
+    },
+    "Physics": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Physics",
+        "source_pages": [
+          220
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Fundamentals and Derived\nQuantities and Units",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Measurements of Mass, Weight,\nLength and Time",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Position, Distance and\nDisplacement",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Scalars and Vectors",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Speed, Velocity and Acceleration",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Motion",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Motion (Continued)",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Motion (Continued)",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Physics",
+        "source_pages": [
+          312
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Light Waves I",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 2",
+            "topic": "Light Waves II",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Sound Waves",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Human Eye",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Application of Sound\nWaves",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Electric Charges",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Description and\nProperties of Fields",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Gravitational Field",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Physics",
+        "source_pages": [
+          395
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Conversion of\nEnergy",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Transmission\nSystem",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Uses of Machines",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Repair and\nMaintenance of\nMachines",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 6",
+            "topic": "Dams and Energy\nProduction",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 8",
+            "topic": "Rockets and\nSatellites",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Niger-SAT 1",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 10",
+            "topic": "NICOM-SAT 1",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Agricultural Science": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Agricultural Science",
+        "source_pages": [
+          223
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Meaning and Importance of\nAgriculture",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Problems of Agricultural\nDevelopment and Solutions",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "Subsistence and Commercial\nAgriculture",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Role of Government in\nAgricultural Development",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Role of NGOs in Agricultural\nDevelopment",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Agricultural Laws and Reforms",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Land and Its Uses",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Agricultural Ecology",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 11",
+            "topic": "Factors affecting Land\nAvailability",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Agricultural Science",
+        "source_pages": [
+          315
+        ],
+        "total_weeks": 12,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Farm Surveying and Planning",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 2",
+            "topic": "Farm Planning",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 3",
+            "topic": "Principles of Farmstead\nPlanning and Location of\nBuildings/Structures",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Forest Management",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 5",
+            "topic": "Agro-Forestry Practices in\nNigeria",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Importance of Ornamental\nPlants",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 7",
+            "topic": "Common Types of Ornamental\nPlants",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Settings and Locations for\nPlanting Each Type of\nOrnamental Plant",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Methods of Cultivating\nOrnamental Plants",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 10",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Agricultural Science",
+        "source_pages": [
+          396
+        ],
+        "total_weeks": 14,
+        "teaching_weeks_count": 10,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Crop Improvement",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Animal\nImprovement",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Animal Health\nManagement",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Aquaculture",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 6",
+            "topic": "Apiculture (Bee\nKeeping)",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 8",
+            "topic": "Agricultural\nFinance",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Farm Records and\nAccounts",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Marketing of\nAgricultural\nProduce",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 11",
+            "topic": "Agricultural\nInsurance",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 12",
+            "topic": "Agricultural\nExtension",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 14",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Further Mathematics": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Further Mathematics",
+        "source_pages": [
+          226
+        ],
+        "total_weeks": 11,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Weeks 1\u20132",
+            "topic": "Sets",
+            "subtopics_count": 9
+          },
+          {
+            "week": "Week 3",
+            "topic": "Indices and\nLogarithms",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 4",
+            "topic": "Surds",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Linear\nInequalities",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Binary\nOperations",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Functions",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Sequence and\nSeries",
+            "subtopics_count": 5
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Further Mathematics",
+        "source_pages": [
+          318
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 11,
+        "excluded_weeks_count": 2,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Solution to Quadratic Equation",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Tangent and Normal to Curve",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Polynomials I",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Polynomials II",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 6",
+            "topic": "Polynomials II (Cont.)",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Cubic Equations and their Factorization",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Logical Reasoning I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Logical Reasoning II",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 11",
+            "topic": "Trigonometric Function",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 12",
+            "topic": "Graphs of Trigonometric Function",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 13",
+            "topic": "Trigonometric Identity & Graphs of\nInverse Trigonometric Ratios;\nPythagoras Theorem",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Further Mathematics",
+        "source_pages": [
+          397
+        ],
+        "total_weeks": 8,
+        "teaching_weeks_count": 6,
+        "excluded_weeks_count": 2,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Inequalities",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Weeks 2\u20133",
+            "topic": "Matrices and\nDeterminants",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 4",
+            "topic": "Partial Fractions",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Weeks 5\u20136",
+            "topic": "Probability\nDistributions",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Weeks 7\u20138",
+            "topic": "Variance",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Weeks 9\u201310",
+            "topic": "Correlation",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Geography": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Geography",
+        "source_pages": [
+          232
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to Geography",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "The Earth and Other Planets",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Earth\u2019s Rotation and\nRevolution",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Latitudes and Longitudes",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "The Earth\u2019s Structure",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Rocks",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Town/Village",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "The Local Government Area\n(LGA)",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Geography",
+        "source_pages": [
+          324
+        ],
+        "total_weeks": 12,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Industry",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Basic Concepts of GIS",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "Components of GIS",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Earth\u2019s External Processes and\nLandform Development",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 6",
+            "topic": "Climate II",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Climatic Classification",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Environmental Resources",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 10",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Geography",
+        "source_pages": [
+          403
+        ],
+        "total_weeks": 14,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Denudation\nProcesses",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Weathering",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Mass\nMovements",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Climatic\nChange",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 6",
+            "topic": "ECOWAS",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 8",
+            "topic": "Trade",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 9",
+            "topic": "Tourism",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 10",
+            "topic": "Satellite\nRemote Sensing",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 11",
+            "topic": "GIS\nApplication",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 14",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Government": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Government",
+        "source_pages": [
+          241
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Meaning, Nature and Scope of\nGovernment",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Basic Concepts of Government",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Basic Principles of Government",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Types and Characteristics of\nGovernment",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 6",
+            "topic": "Systems of Government",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Political Ideologies",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Constitution",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Rule of Law and its Limitations",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Government",
+        "source_pages": [
+          333
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Colonial\nAdministration in\nNigeria: British, French,\nIndirect Rule",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Nationalism in Nigeria:\nCauses, Effects, Key\nPersonalities",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Constitutional\nDevelopment in Nigeria\nI",
+            "subtopics_count": 6
+          },
+          {
+            "week": "Week 4",
+            "topic": "Constitutional\nDevelopment in Nigeria\nII",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 6",
+            "topic": "Military Rule in\nNigeria: Causes,\nAchievements, Failures",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Civil Rule in Nigeria:\nFeatures, Merits,\nChallenges",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Nigerian Federalism I:\nFeatures and Evolution",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Nigerian Federalism II:\nProblems and Solutions",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Government",
+        "source_pages": [
+          409,
+          410
+        ],
+        "total_weeks": 12,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Weeks 1\u20132",
+            "topic": "Military Rule in Nigeria",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Conflict Resolution and Management",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Peace Education",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 5",
+            "topic": "The Interdependence of Nations and\nGlobalization",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Nigeria\u2019s Foreign Policy I",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 8",
+            "topic": "Nigeria\u2019s Foreign Policy II",
+            "subtopics_count": 6
+          },
+          {
+            "week": "Week 9",
+            "topic": "International Organisation: United\nNations Organisation (UNO)",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 10",
+            "topic": "International Organisation: Organisation of African Unity (OAU) / African Union (AU)",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 11",
+            "topic": "International Organisation: Commonwealth",
+            "subtopics_count": 6
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 7",
+            "topic": "Midterm Test / Open Day / Midterm\nBreak",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Weeks 13\u201314",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Christian Religious Studies": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Christian Religious Studies",
+        "source_pages": [
+          244
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Jesus as the Lamb, the Door, and\nthe Good Shepherd I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Jesus as the Lamb, the Door, and\nthe Good Shepherd II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Jesus the Light of the World",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Jesus as the True Vine",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 6",
+            "topic": "Jesus as the Living Bread and\nWater",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "God\u2019s Love for Man",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "God\u2019s Love for One Another",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Justification by Faith",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Christian Religious Studies",
+        "source_pages": [
+          336
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Leadership of Joseph, Moses,\nJoshua and Deborah I",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Leadership of Joseph, Moses,\nJoshua and Deborah II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Leadership of Joseph, Moses,\nJoshua and Deborah III",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "God Cares for His People -\nProtection",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 6",
+            "topic": "Parental Responsibility (Eli and\nHis Sons)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Consequences of Obedience and\nDisobedience",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Friendship",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Trust in God (Submission to the\nWill of God)",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Christian Religious Studies",
+        "source_pages": [
+          412
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Civic\nResponsibilities",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "HIV/AIDS I",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 3",
+            "topic": "HIV/AIDS II",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Independence and\nSelf-Actualization",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 6",
+            "topic": "Dignity of Labour",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 8",
+            "topic": "Christian Attitude\nto Corruption",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 9",
+            "topic": "Forgiveness",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 10",
+            "topic": "Perseverance,\nWealth and Poverty",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Literature in English": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Literature in English",
+        "source_pages": [
+          252
+        ],
+        "total_weeks": 12,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 4,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to Literature",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Literary Appreciation",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "Literary Devices I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Literary Devices II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Genres/Branches of\nLiterature",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Shakespearean Text: Antony\nand Cleopatra I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Shakespearean Text: Antony\nand Cleopatra II",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Shakespearean Text: Antony\nand Cleopatra III",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Literature in English",
+        "source_pages": [
+          343
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to\nAfrican Poetry",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "African Poetry",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "African Poetry",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "African Poetry",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 6",
+            "topic": "African Poetry",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 8",
+            "topic": "Non-African Poetry",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Non-African Poetry",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Non-African Poetry",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Literature in English",
+        "source_pages": [
+          419,
+          420
+        ],
+        "total_weeks": 12,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 3,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to William Shakespeare's Antony and Cleopatra",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Dramatic Personae of William\nShakespeare\u2019s Antony and Cleopatra",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "Antony and Cleopatra - Act I",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Antony and Cleopatra - Act II",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 5",
+            "topic": "Antony and Cleopatra - Act III",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Antony and Cleopatra - Acts IV & V",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "Introduction to Unseen Prose",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Weeks 9\u201310",
+            "topic": "Introduction to Unseen Poem",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 11",
+            "topic": "Principles of Answering Context and\nLiterature Questions",
+            "subtopics_count": 2
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 7",
+            "topic": "Mid-Term Break / Open Day",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Revision",
+            "reason": "Revision-only week"
+          }
+        ]
+      }
+    },
+    "Financial Accounting": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Financial Accounting",
+        "source_pages": [
+          259
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Book-Keeping and\nAccounting",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Ethics of Accounting",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Principles of Double\nEntry (Part 1)",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Principles of Double\nEntry (Part 2)",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Accounting Concepts\n(Part 1)",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Accounting Concepts\n(Part 2)",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "General Journal",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Analytical Cash Book",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Financial Accounting",
+        "source_pages": [
+          349
+        ],
+        "total_weeks": 12,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Profit and Loss\nAppropriation Account",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Partnership Capital\nAccount",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Partnership Current\nAccount",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Current Account in\nPartnership Accounting",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Admission of a New\nPartner and Goodwill\nAccount",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 8",
+            "topic": "Receipts and Payments\nAccount / Income and\nExpenditure Account",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 9",
+            "topic": "Single Entry (Incomplete\nRecords)",
+            "subtopics_count": 5
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 10",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Financial Accounting",
+        "source_pages": [
+          424
+        ],
+        "total_weeks": 9,
+        "teaching_weeks_count": 7,
+        "excluded_weeks_count": 2,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Consignment\nAccount -\nMeaning and\nFeatures",
+            "subtopics_count": 7
+          },
+          {
+            "week": "Week 2",
+            "topic": "Consignment\nAccount -\nAccounting\nTreatment",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 3",
+            "topic": "Joint Venture\nAccount",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Contract Account",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 6",
+            "topic": "Departmental\nAccount",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 8",
+            "topic": "Branch Account",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Public Sector\nAccounting",
+            "subtopics_count": 5
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 7",
+            "topic": "Midterm break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 10",
+            "topic": "Revision &\nExamination",
+            "reason": "General Revision week without new teachable topics"
+          }
+        ]
+      }
+    },
+    "Commerce": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Commerce",
+        "source_pages": [
+          262
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction: Meaning of Commerce",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "History of Commerce",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Meaning of Occupation",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Production, Division of Labour,\nSpecialization and Exchange I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Production, Division of Labour,\nSpecialization and Exchange II",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Trade",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Home Trade",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Foreign Trade",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Commerce",
+        "source_pages": [
+          352
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Advertising I",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Advertising II",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "Tourism in\nNigeria",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Insurance",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Banking I",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Banking II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Banking III",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Warehousing",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm\nExamination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Commerce",
+        "source_pages": [
+          425
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "History of the Nigerian\nCapital Market",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Stock Exchange",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 3",
+            "topic": "Second Tier Securities\nMarket (SSM) I",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 4",
+            "topic": "Second Tier Securities\nMarket (SSM) II",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Economic Grouping in\nWest Africa",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 8",
+            "topic": "Business Law",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Contract of Employment\nand Government\nRegulation of Business",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Meaning of Negotiable\nInstrument",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      }
+    },
+    "Marketing": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Marketing",
+        "source_pages": [
+          265
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Introduction to Marketing I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Introduction to Marketing II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Marketing Concepts",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 4",
+            "topic": "Classification of Products I",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 6",
+            "topic": "Classification of Products II",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Marketing Mix",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Marketing Environment",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "What Do Markets Do",
+            "subtopics_count": 1
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Marketing",
+        "source_pages": [
+          355
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Transportation",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 2",
+            "topic": "Warehousing",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Structure and Market Unions\nfor Sales of Goods",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Meaning and Roles of\nFacilitators",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Marketing of Mineral\nProducts",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 8",
+            "topic": "International Marketing",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Organizing for International\nMarketing",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Application of ICT in\nInternational Marketing",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Marketing",
+        "source_pages": [
+          426
+        ],
+        "total_weeks": 14,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "International Marketing",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Importance of\nInternational Market",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "International Trade\nSystem - Import and\nExport Trade",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Market Decision and\nReasons - Wider Market\nEscape from Competition",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 6",
+            "topic": "Features of International\nMarket",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Legal, Social, Cultural and\nDemographic Features of\nInternational Market",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 9",
+            "topic": "Approaches to\nInternational Market",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 10",
+            "topic": "Regulations Guiding\nInternational Marketing",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 11",
+            "topic": "Information and\nCommunication\nTechnology (ICT) in\nInternational Marketing",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination week"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Examination",
+            "reason": "Examination week"
+          },
+          {
+            "week": "Week 14",
+            "topic": "Closing",
+            "reason": "Closing week"
+          }
+        ]
+      }
+    },
+    "Economics": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Economics",
+        "source_pages": [
+          268
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Meaning of Economics and\nRelated Concepts",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 2",
+            "topic": "Basic Tools of Economic\nAnalysis",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 3",
+            "topic": "Concept of Demand and\nSupply",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 4",
+            "topic": "Theory of Production",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Basic Economic Problems of\nSociety",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 8",
+            "topic": "Firms and Industry",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Population",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "Labour Market",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Economics",
+        "source_pages": [
+          358
+        ],
+        "total_weeks": 13,
+        "teaching_weeks_count": 8,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Elementary Treatment of\nFiscal Policy",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Balanced and Unbalanced\nBudget",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Elements of National Income\nAccounting",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Money: Demand for and\nSupply of Money",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Money: Inflation and\nDeflation",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 8",
+            "topic": "Economic Lessons from\nAsian Tigers, Japan, Europe,\nand America",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 9",
+            "topic": "Human Capital Development",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 10",
+            "topic": "Petroleum and the Nigerian\nEconomy",
+            "subtopics_count": 4
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination / Assessment on previous weeks"
+          },
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 11",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Examination",
+            "reason": "End of term Examination or Closing activities"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Closing",
+            "reason": "End of term Examination or Closing activities"
+          }
+        ]
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Economics",
+        "source_pages": [
+          428,
+          429
+        ],
+        "total_weeks": 14,
+        "teaching_weeks_count": 9,
+        "excluded_weeks_count": 5,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Economics Lessons from Asian\nTigers, Japan, Europe, and\nAmerica (1)",
+            "subtopics_count": 1
+          },
+          {
+            "week": "Week 2",
+            "topic": "Economics Lessons from Asian\nTigers, Japan, Europe, and\nAmerica (2)",
+            "subtopics_count": 2
+          },
+          {
+            "week": "Week 3",
+            "topic": "Human Capital Development",
+            "subtopics_count": 5
+          },
+          {
+            "week": "Week 4",
+            "topic": "Petroleum and the Nigerian\nEconomy",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Manufacturing and Construction",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 8",
+            "topic": "Service Industries",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 9",
+            "topic": "Agencies that Regulate Financial\nMarkets",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 10",
+            "topic": "International Trade (1)",
+            "subtopics_count": 4
+          },
+          {
+            "week": "Week 11",
+            "topic": "International Trade (2)",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": [
+          {
+            "week": "Week 7",
+            "topic": "Midterm Break",
+            "reason": "Midterm Break / Holiday (No academic instruction)"
+          },
+          {
+            "week": "Week 12",
+            "topic": "Revision",
+            "reason": "General Revision week without new teachable topics"
+          },
+          {
+            "week": "Week 5",
+            "topic": "Midterm Examination",
+            "reason": "Midterm Examination week"
+          },
+          {
+            "week": "Week 13",
+            "topic": "Examination",
+            "reason": "Examination week"
+          },
+          {
+            "week": "Week 14",
+            "topic": "Closing",
+            "reason": "Closing week"
+          }
+        ]
+      }
+    }
+  },
+  "overall_summary": {
+    "total_weeks_extracted": 637,
+    "total_teaching_weeks": 417,
+    "total_excluded_weeks": 220,
+    "total_anomalies_detected": 4
+  },
+  "anomalies_and_clarifications": [
+    {
+      "class": "SS2",
+      "subject": "English Language",
+      "page": 292,
+      "type": "Table Cell Spillover Across Page Break",
+      "description": "Content continued onto page 292 without week/topic cell. Successfully joined with preceding Week 6.",
+      "resolved": true
+    },
+    {
+      "class": "SS3",
+      "subject": "Government",
+      "page": 410,
+      "type": "Table Cell Spillover Across Page Break",
+      "description": "Content continued onto page 410 without week/topic cell. Successfully joined with preceding Week 8.",
+      "resolved": true
+    },
+    {
+      "class": "SS3",
+      "subject": "Literature in English",
+      "page": 420,
+      "type": "Table Cell Spillover Across Page Break",
+      "description": "Content continued onto page 420 without week/topic cell. Successfully joined with preceding Week 11.",
+      "resolved": true
+    },
+    {
+      "class": "SS3",
+      "subject": "Economics",
+      "page": 429,
+      "type": "Table Cell Spillover Across Page Break",
+      "description": "Content continued onto page 429 without week/topic cell. Successfully joined with preceding Week 8.",
+      "resolved": true
+    }
+  ]
+}

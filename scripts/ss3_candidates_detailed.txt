@@ -1,0 +1,1760 @@
+
+==================== Biology (4) ====================
+
+ID: Q_SS3_BIO_001
+Question: Which of the following describes a courtship display performed by male animals to attract a mate?
+Correct [D]: Displaying colourful plumage or distinctive mating calls (len: 56)
+Target Distractor [B]: Abandoning established feeding territories permanently (len: 54)
+All Options:
+  A: Ceasing all physiological hormonal secretion (len: 44)
+  B: Abandoning established feeding territories permanently (len: 54) [TARGET]
+  C: Entering a prolonged state of winter hibernation (len: 48)
+  D: Displaying colourful plumage or distinctive mating calls (len: 56) [CORRECT]
+
+ID: Q_SS3_BIO_004
+Question: Territorial behaviour among male lizards and antelopes during breeding serves primarily to:
+Correct [B]: Ensure exclusive access to mates and vital nesting resources (len: 60)
+Target Distractor [A]: Facilitate cross-species hybridisation in wild habitats (len: 55)
+All Options:
+  A: Facilitate cross-species hybridisation in wild habitats (len: 55) [TARGET]
+  B: Ensure exclusive access to mates and vital nesting resources (len: 60) [CORRECT]
+  C: Eliminate the need for internal gamete transfer (len: 47)
+  D: Stimulate rapid somatic cell division through mitosis (len: 53)
+
+ID: Q_SS3_BIO_007
+Question: Gregor Mendel's Law of Segregation states that during gamete formation:
+Correct [C]: Allele pairs separate so that each gamete carries only one allele (len: 65)
+Target Distractor [D]: Genes located on the same chromosome always assort together (len: 59)
+All Options:
+  A: Dominant genes convert recessive genes into dominant forms (len: 58)
+  B: Non-homologous chromosomes fuse permanently together (len: 52)
+  C: Allele pairs separate so that each gamete carries only one allele (len: 65) [CORRECT]
+  D: Genes located on the same chromosome always assort together (len: 59) [TARGET]
+
+ID: Q_SS3_BIO_013
+Question: Which of the following is an example of discontinuous variation in humans?
+Correct [B]: ABO blood group system (len: 22)
+Target Distractor [C]: Skin pigmentation (len: 17)
+All Options:
+  A: Adult body height (len: 17)
+  B: ABO blood group system (len: 22) [CORRECT]
+  C: Skin pigmentation (len: 17) [TARGET]
+  D: Body weight (len: 11)
+
+==================== Chemistry (10) ====================
+
+ID: Q_SS3_CHM_003
+Question: The alkaline hydrolysis of fats and vegetable oils with sodium hydroxide solution produces soap and:
+Correct [D]: Glycerol (propane-1,2,3-triol) (len: 30)
+Target Distractor [B]: Ethanol (ethyl alcohol) (len: 23)
+All Options:
+  A: Ethanoic acid (len: 13)
+  B: Ethanol (ethyl alcohol) (len: 23) [TARGET]
+  C: Glucose monosaccharide (len: 22)
+  D: Glycerol (propane-1,2,3-triol) (len: 30) [CORRECT]
+
+ID: Q_SS3_CHM_006
+Question: Which agency in Nigeria is legally responsible for regulating and controlling the manufacture, importation, and sale of drugs and food products?
+Correct [B]: NAFDAC (len: 6)
+Target Distractor [D]: NEMA (len: 4)
+All Options:
+  A: EFCC (len: 4)
+  B: NAFDAC (len: 6) [CORRECT]
+  C: FRSC (len: 4)
+  D: NEMA (len: 4) [TARGET]
+
+ID: Q_SS3_CHM_007
+Question: Paracetamol and acetylsalicylic acid (aspirin) are classified pharmacologically as:
+Correct [A]: Analgesics and antipyretics (len: 27)
+Target Distractor [C]: Broad-spectrum antibiotics (len: 26)
+All Options:
+  A: Analgesics and antipyretics (len: 27) [CORRECT]
+  B: Narcotic hallucinogens (len: 22)
+  C: Broad-spectrum antibiotics (len: 26) [TARGET]
+  D: General anaesthetics (len: 20)
+
+ID: Q_SS3_CHM_008
+Question: Repeated non-medical misuse of central nervous system depressants or stimulants leading to physiological tolerance and withdrawal symptoms is known as:
+Correct [B]: Drug addiction (dependence) (len: 27)
+Target Distractor [D]: Biological magnification (len: 24)
+All Options:
+  A: Chemotherapy (len: 12)
+  B: Drug addiction (dependence) (len: 27) [CORRECT]
+  C: Immune tolerance (len: 16)
+  D: Biological magnification (len: 24) [TARGET]
+
+ID: Q_SS3_CHM_010
+Question: Synthetic detergents are generally preferred over ordinary soaps for washing in hard water because they:
+Correct [D]: Do not form insoluble scum with calcium and magnesium ions (len: 58)
+Target Distractor [C]: Release toxic chlorine gas during the washing process (len: 53)
+All Options:
+  A: Acidify the wash water to dissolve grease instantly (len: 51)
+  B: Are completely insoluble in cold domestic water (len: 47)
+  C: Release toxic chlorine gas during the washing process (len: 53) [TARGET]
+  D: Do not form insoluble scum with calcium and magnesium ions (len: 58) [CORRECT]
+
+ID: Q_SS3_CHM_011
+Question: In the dyeing of textile fabrics, a mordant is a chemical compound used to:
+Correct [D]: Fix the dye chemically to the fibres so it resists washing (len: 58)
+Target Distractor [C]: Neutralise volatile solvents present in synthetic yarn (len: 54)
+All Options:
+  A: Prevent polymerisation of cellulosic monomers (len: 45)
+  B: Bleach the natural colour of cotton before spinning (len: 51)
+  C: Neutralise volatile solvents present in synthetic yarn (len: 54) [TARGET]
+  D: Fix the dye chemically to the fibres so it resists washing (len: 58) [CORRECT]
+
+ID: Q_SS3_CHM_012
+Question: Which chemical compound is the primary active ingredient in ordinary household chlorine bleach?
+Correct [C]: Sodium hypochlorite (NaOCl) (len: 27)
+Target Distractor [B]: Sodium carbonate (Na2CO3) (len: 25)
+All Options:
+  A: Ammonium nitrate (NH4NO3) (len: 25)
+  B: Sodium carbonate (Na2CO3) (len: 25) [TARGET]
+  C: Sodium hypochlorite (NaOCl) (len: 27) [CORRECT]
+  D: Calcium sulfate (CaSO4) (len: 23)
+
+ID: Q_SS3_CHM_014
+Question: The thinning of the stratospheric ozone layer is predominantly caused by atmospheric emissions of:
+Correct [D]: Chlorofluorocarbons (CFCs) (len: 26)
+Target Distractor [A]: Water vapour (len: 12)
+All Options:
+  A: Water vapour (len: 12) [TARGET]
+  B: Helium gas (len: 10)
+  C: Argon gas (len: 9)
+  D: Chlorofluorocarbons (CFCs) (len: 26) [CORRECT]
+
+ID: Q_SS3_CHM_015
+Question: Acid rain with pH below 5.6 is primarily caused by atmospheric dissolution of which pairs of industrial gases?
+Correct [A]: Sulfur dioxide (SO2) and nitrogen oxides (NOx) (len: 46)
+Target Distractor [C]: Oxygen (O2) and carbon monoxide (CO) (len: 36)
+All Options:
+  A: Sulfur dioxide (SO2) and nitrogen oxides (NOx) (len: 46) [CORRECT]
+  B: Methane (CH4) and hydrogen gas (H2) (len: 35)
+  C: Oxygen (O2) and carbon monoxide (CO) (len: 36) [TARGET]
+  D: Ammonia (NH3) and neon (Ne) (len: 27)
+
+ID: Q_SS3_CHM_019
+Question: Which valuable co-products are obtained from the industrial electrolysis of concentrated sodium chloride solution (brine) in a diaphragm cell?
+Correct [B]: Chlorine gas (Cl2) and sodium hydroxide (NaOH) (len: 46)
+Target Distractor [D]: Sulfur dioxide and calcium chloride (len: 35)
+All Options:
+  A: Oxygen gas and metallic sodium (len: 30)
+  B: Chlorine gas (Cl2) and sodium hydroxide (NaOH) (len: 46) [CORRECT]
+  C: Hydrochloric acid and nitrogen gas (len: 34)
+  D: Sulfur dioxide and calcium chloride (len: 35) [TARGET]
+
+==================== Physics (15) ====================
+
+ID: Q_SS3_PHY_001
+Question: The law of conservation of energy states that:
+Correct [C]: Energy cannot be created or destroyed, but can only be converted from one form to another (len: 89)
+Target Distractor [A]: Thermal energy can be created out of nothing provided temperatures exceed absolute zero (len: 87)
+All Options:
+  A: Thermal energy can be created out of nothing provided temperatures exceed absolute zero (len: 87) [TARGET]
+  B: Mechanical energy in any closed system always increases spontaneously with time (len: 79)
+  C: Energy cannot be created or destroyed, but can only be converted from one form to another (len: 89) [CORRECT]
+  D: Total energy in an isolated system fluctuates directly with atmospheric pressure (len: 80)
+
+ID: Q_SS3_PHY_002
+Question: In an electric generator, the primary energy conversion taking place is from:
+Correct [B]: Mechanical energy to electrical energy (len: 38)
+Target Distractor [D]: Solar energy to electrostatic energy (len: 36)
+All Options:
+  A: Electrical energy to chemical energy (len: 36)
+  B: Mechanical energy to electrical energy (len: 38) [CORRECT]
+  C: Thermal energy to nuclear energy (len: 32)
+  D: Solar energy to electrostatic energy (len: 36) [TARGET]
+
+ID: Q_SS3_PHY_003
+Question: A photovoltaic solar panel converts solar radiant energy directly into electrical energy through the:
+Correct [C]: Photoelectric effect in semiconductor materials (len: 47)
+Target Distractor [A]: Thermal expansion of mercury capillary tubes (len: 44)
+All Options:
+  A: Thermal expansion of mercury capillary tubes (len: 44) [TARGET]
+  B: Combustion of silicon hydride vapours (len: 37)
+  C: Photoelectric effect in semiconductor materials (len: 47) [CORRECT]
+  D: Nuclear fission of quartz crystals (len: 34)
+
+ID: Q_SS3_PHY_004
+Question: An electric iron rated at 1000 W converts electrical energy into heat. How much energy is dissipated as heat in 5 minutes?
+Correct [C]: 300,000 J (300 kJ) (len: 18)
+Target Distractor [D]: 12,000 J (len: 8)
+All Options:
+  A: 50,000 J (len: 8)
+  B: 5,000 J (len: 7)
+  C: 300,000 J (300 kJ) (len: 18) [CORRECT]
+  D: 12,000 J (len: 8) [TARGET]
+
+ID: Q_SS3_PHY_005
+Question: Why is electrical power transmitted across long distances at very high voltages over the national grid?
+Correct [C]: To reduce current and minimize I2R power losses in transmission cables (len: 70)
+Target Distractor [B]: To accelerate the velocity of light along aluminum conductors (len: 61)
+All Options:
+  A: To enable electricity to flow through wooden support poles (len: 58)
+  B: To accelerate the velocity of light along aluminum conductors (len: 61) [TARGET]
+  C: To reduce current and minimize I2R power losses in transmission cables (len: 70) [CORRECT]
+  D: To eliminate the need for earth wires at local sub-stations (len: 59)
+
+ID: Q_SS3_PHY_008
+Question: The iron core of a power transmission transformer is laminated in thin sheets rather than being solid in order to:
+Correct [B]: Minimize energy losses caused by induced eddy currents (len: 54)
+Target Distractor [C]: Prevent copper corrosion from atmospheric moisture (len: 50)
+All Options:
+  A: Increase magnetic resistance to the primary flux (len: 48)
+  B: Minimize energy losses caused by induced eddy currents (len: 54) [CORRECT]
+  C: Prevent copper corrosion from atmospheric moisture (len: 50) [TARGET]
+  D: Reduce the total weight of copper windings (len: 42)
+
+ID: Q_SS3_PHY_009
+Question: The velocity ratio (V.R.) of a simple machine is defined as the ratio of the:
+Correct [B]: Distance moved by effort to distance moved by load (len: 50)
+Target Distractor [D]: Frictional resistance to mechanical advantage (len: 45)
+All Options:
+  A: Load overcome to effort applied (len: 31)
+  B: Distance moved by effort to distance moved by load (len: 50) [CORRECT]
+  C: Useful work output to total work input (len: 38)
+  D: Frictional resistance to mechanical advantage (len: 45) [TARGET]
+
+ID: Q_SS3_PHY_010
+Question: Why can the efficiency of a practical real-world machine never reach 100%?
+Correct [D]: Some work input is always lost in overcoming friction and moving parts (len: 70)
+Target Distractor [C]: Atmospheric air pressure prevents full mechanical advantage (len: 59)
+All Options:
+  A: Effort applied always moves faster than the speed of sound (len: 58)
+  B: The velocity ratio of real machines always approaches zero (len: 58)
+  C: Atmospheric air pressure prevents full mechanical advantage (len: 59) [TARGET]
+  D: Some work input is always lost in overcoming friction and moving parts (len: 70) [CORRECT]
+
+ID: Q_SS3_PHY_013
+Question: Applying lubricating oil or grease to machine bearings is done primarily to:
+Correct [A]: Reduce friction and minimize wear of contacting surfaces (len: 56)
+Target Distractor [B]: Increase thermal conductivity across insulating gaskets (len: 55)
+All Options:
+  A: Reduce friction and minimize wear of contacting surfaces (len: 56) [CORRECT]
+  B: Increase thermal conductivity across insulating gaskets (len: 55) [TARGET]
+  C: Multiply the mechanical velocity ratio indefinitely (len: 51)
+  D: Prevent electrical current from charging the chassis (len: 52)
+
+ID: Q_SS3_PHY_016
+Question: Why must machine operators promptly replace worn rubber seals and gaskets in hydraulic systems?
+Correct [C]: To prevent leakage of hydraulic fluid and maintain system operating pressure (len: 76)
+Target Distractor [A]: To eliminate the need for an effort piston in the system (len: 56)
+All Options:
+  A: To eliminate the need for an effort piston in the system (len: 56) [TARGET]
+  B: To increase the boiling point of the hydraulic fluid (len: 52)
+  C: To prevent leakage of hydraulic fluid and maintain system operating pressure (len: 76) [CORRECT]
+  D: To stop metallic parts from conducting electric charges (len: 55)
+
+ID: Q_SS3_PHY_018
+Question: The sequence of energy transformations that occurs in a hydroelectric power plant is:
+Correct [A]: Potential energy -> Kinetic energy -> Mechanical energy -> Electrical energy (len: 76)
+Target Distractor [B]: Chemical energy -> Nuclear energy -> Thermal energy -> Electrical energy (len: 72)
+All Options:
+  A: Potential energy -> Kinetic energy -> Mechanical energy -> Electrical energy (len: 76) [CORRECT]
+  B: Chemical energy -> Nuclear energy -> Thermal energy -> Electrical energy (len: 72) [TARGET]
+  C: Electrical energy -> Magnetic energy -> Potential energy -> Heat (len: 64)
+  D: Solar energy -> Chemical energy -> Radiant energy -> Kinetic energy (len: 67)
+
+ID: Q_SS3_PHY_019
+Question: Why are hydroelectric dam walls built considerably thicker at the bottom than at the top?
+Correct [D]: Liquid pressure increases directly with increasing water depth (P = h * rho * g) (len: 80)
+Target Distractor [A]: Water temperature at the dam bed is high enough to melt thin concrete (len: 69)
+All Options:
+  A: Water temperature at the dam bed is high enough to melt thin concrete (len: 69) [TARGET]
+  B: Water density decreases sharply near the bottom of a reservoir (len: 62)
+  C: To provide convenient space for road transport on top of the dam (len: 64)
+  D: Liquid pressure increases directly with increasing water depth (P = h * rho * g) (len: 80) [CORRECT]
+
+ID: Q_SS3_PHY_020
+Question: An environmental disadvantage associated with the construction of large hydroelectric dams is the:
+Correct [A]: Inundation of upstream ecosystems and displacement of local settlements (len: 71)
+Target Distractor [D]: Permanent reduction in the gravitational field strength of the region (len: 69)
+All Options:
+  A: Inundation of upstream ecosystems and displacement of local settlements (len: 71) [CORRECT]
+  B: Continuous emission of greenhouse sulfur dioxide into the atmosphere (len: 68)
+  C: Depletion of radioactive uranium reserves in the earth's crust (len: 62)
+  D: Permanent reduction in the gravitational field strength of the region (len: 69) [TARGET]
+
+ID: Q_SS3_PHY_021
+Question: Rocket propulsion in space operates on the fundamental physical principle of:
+Correct [B]: Newton's third law of motion (action and reaction) (len: 50)
+Target Distractor [D]: Boyle's law of isothermal gas compression (len: 41)
+All Options:
+  A: Archimedes' principle of buoyancy (len: 33)
+  B: Newton's third law of motion (action and reaction) (len: 50) [CORRECT]
+  C: Ohm's law of electrical conduction (len: 34)
+  D: Boyle's law of isothermal gas compression (len: 41) [TARGET]
+
+ID: Q_SS3_PHY_022
+Question: A geostationary satellite appears stationary relative to an observer on the Earth's equator because its orbital period is:
+Correct [A]: Exactly 24 hours, matching the Earth's rotational period (len: 56)
+Target Distractor [B]: 12 hours exactly (len: 16)
+All Options:
+  A: Exactly 24 hours, matching the Earth's rotational period (len: 56) [CORRECT]
+  B: 12 hours exactly (len: 16) [TARGET]
+  C: 365 days (len: 8)
+  D: 90 minutes (len: 10)
+
+==================== Agricultural Science (11) ====================
+
+ID: Q_SS3_AGR_002
+Question: The primary objective of crop improvement programs in Nigeria is to:
+Correct [D]: Develop high-yielding, pest-resistant, and early-maturing crop varieties (len: 72)
+Target Distractor [C]: Ensure that plants do not produce floral reproductive organs (len: 60)
+All Options:
+  A: Convert all domestic crops into biennial woody trees (len: 52)
+  B: Eliminate the need for water during seed germination (len: 52)
+  C: Ensure that plants do not produce floral reproductive organs (len: 60) [TARGET]
+  D: Develop high-yielding, pest-resistant, and early-maturing crop varieties (len: 72) [CORRECT]
+
+ID: Q_SS3_AGR_004
+Question: Why must introduced exotic crop plants undergo strict quarantine inspection at points of entry into Nigeria?
+Correct [B]: To prevent the introduction of foreign pests, diseases, and noxious weeds (len: 73)
+Target Distractor [A]: To ensure that all introduced seeds lose their germination viability (len: 68)
+All Options:
+  A: To ensure that all introduced seeds lose their germination viability (len: 68) [TARGET]
+  B: To prevent the introduction of foreign pests, diseases, and noxious weeds (len: 73) [CORRECT]
+  C: To extract mineral nutrients from plant leaves for analysis (len: 59)
+  D: To verify that the plants do not absorb atmospheric nitrogen (len: 60)
+
+ID: Q_SS3_AGR_006
+Question: The technique of collecting semen from a proven superior male animal and depositing it into the female reproductive tract without natural mating is called:
+Correct [D]: Artificial insemination (len: 23)
+Target Distractor [A]: Embryonic cleavage (len: 18)
+All Options:
+  A: Embryonic cleavage (len: 18) [TARGET]
+  B: Castration (len: 10)
+  C: Candling (len: 8)
+  D: Artificial insemination (len: 23) [CORRECT]
+
+ID: Q_SS3_AGR_007
+Question: Crossing an imported temperate dairy bull (e.g., Holstein-Friesian) with a local zebu cow (e.g., White Fulani) aims primarily to:
+Correct [A]: Combine high milk yield with local heat and tick resistance (heterosis) (len: 71)
+Target Distractor [C]: Eliminate the need for vaccination and balanced concentrate feeding (len: 67)
+All Options:
+  A: Combine high milk yield with local heat and tick resistance (heterosis) (len: 71) [CORRECT]
+  B: Produce hornless cattle unable to defend against farm predators (len: 63)
+  C: Eliminate the need for vaccination and balanced concentrate feeding (len: 67) [TARGET]
+  D: Shorten the cow's gestation period from 9 months to 3 weeks (len: 59)
+
+ID: Q_SS3_AGR_008
+Question: A major operational limitation of artificial insemination in livestock farming in rural areas is:
+Correct [C]: Requirement for specialized veterinary skills and liquid nitrogen cold storage (len: 78)
+Target Distractor [A]: Immediate death of all semen upon contact with sterile glass tubes (len: 66)
+All Options:
+  A: Immediate death of all semen upon contact with sterile glass tubes (len: 66) [TARGET]
+  B: Inability of female animals to produce viable ova (len: 49)
+  C: Requirement for specialized veterinary skills and liquid nitrogen cold storage (len: 78) [CORRECT]
+  D: Permanent infertility induced in all treated cows (len: 49)
+
+ID: Q_SS3_AGR_011
+Question: Anthrax is a deadly zoonotic disease of cattle caused by Bacillus anthracis. A crucial diagnostic sign in a carcass is:
+Correct [B]: Discharge of dark, uncoagulated tar-like blood from natural body orifices (len: 73)
+Target Distractor [A]: Complete absence of body stiffness (rigor mortis) after several days (len: 68)
+All Options:
+  A: Complete absence of body stiffness (rigor mortis) after several days (len: 68) [TARGET]
+  B: Discharge of dark, uncoagulated tar-like blood from natural body orifices (len: 73) [CORRECT]
+  C: Rapid sprouting of fungal mycelia on the outer horns (len: 52)
+  D: Excessive lactation in non-pregnant female animals (len: 50)
+
+ID: Q_SS3_AGR_012
+Question: Why must livestock farmers practice rotational grazing to control endoparasites like stomach worms and liver flukes?
+Correct [B]: It breaks the life cycle of parasites by starving infective larvae on rested pastures (len: 85)
+Target Distractor [A]: It enables forage grasses to synthesize synthetic anthelmintic chemicals (len: 72)
+All Options:
+  A: It enables forage grasses to synthesize synthetic anthelmintic chemicals (len: 72) [TARGET]
+  B: It breaks the life cycle of parasites by starving infective larvae on rested pastures (len: 85) [CORRECT]
+  C: It permanently raises soil salinity to sterilize grazing fields (len: 63)
+  D: It eliminates the need for ruminants to chew cud (len: 48)
+
+ID: Q_SS3_AGR_014
+Question: Which freshwater fish species is most widely cultured in fish ponds across Nigeria due to its rapid growth and hardy nature?
+Correct [A]: African catfish (Clarias gariepinus) (len: 36)
+Target Distractor [D]: Pacific salmon (len: 14)
+All Options:
+  A: African catfish (Clarias gariepinus) (len: 36) [CORRECT]
+  B: Atlantic cod (len: 12)
+  C: Rainbow trout (len: 13)
+  D: Pacific salmon (len: 14) [TARGET]
+
+ID: Q_SS3_AGR_015
+Question: Applying agricultural lime (calcium carbonate) to the bottom of an excavated earthen fish pond before filling it with water helps to:
+Correct [A]: Neutralise soil acidity, improve water alkalinity, and destroy pond parasites (len: 77)
+Target Distractor [D]: Prevent sunlight from penetrating into the water column (len: 55)
+All Options:
+  A: Neutralise soil acidity, improve water alkalinity, and destroy pond parasites (len: 77) [CORRECT]
+  B: Acidify the water to prevent plankton reproduction (len: 50)
+  C: Attract predatory wild water birds to the pond margins (len: 54)
+  D: Prevent sunlight from penetrating into the water column (len: 55) [TARGET]
+
+ID: Q_SS3_AGR_016
+Question: Why must fish farmers routinely monitor the dissolved oxygen (DO) concentration in commercial fish ponds?
+Correct [D]: Low dissolved oxygen causes suffocation, reduced feeding, and fish mortality (len: 76)
+Target Distractor [C]: High dissolved oxygen causes fish bones to dissolve completely (len: 62)
+All Options:
+  A: Oxygen promotes the rapid accumulation of un-ionized ammonia (len: 60)
+  B: Fish cannot digest dietary protein in the presence of oxygen (len: 60)
+  C: High dissolved oxygen causes fish bones to dissolve completely (len: 62) [TARGET]
+  D: Low dissolved oxygen causes suffocation, reduced feeding, and fish mortality (len: 76) [CORRECT]
+
+ID: Q_SS3_AGR_018
+Question: In a honeybee colony, the sole function of the fertile queen bee is to:
+Correct [D]: Lay eggs to sustain and expand the colony population (len: 52)
+Target Distractor [C]: Build wax combs and guard the hive entrance (len: 43)
+All Options:
+  A: Aerate the hive by rapid wing fanning (len: 37)
+  B: Forage for flower nectar and tree pollen (len: 40)
+  C: Build wax combs and guard the hive entrance (len: 43) [TARGET]
+  D: Lay eggs to sustain and expand the colony population (len: 52) [CORRECT]
+
+==================== English Language (8) ====================
+
+ID: Q_SS3_ENG_001
+Question: The traditional ceremony at which a newly selected community monarch is formally invested with royal authority is called an:
+Correct [D]: Coronation (or installation) (len: 28)
+Target Distractor [A]: Excommunication (len: 15)
+All Options:
+  A: Excommunication (len: 15) [TARGET]
+  B: Inquest (len: 7)
+  C: Adjournment (len: 11)
+  D: Coronation (or installation) (len: 28) [CORRECT]
+
+ID: Q_SS3_ENG_008
+Question: In listing items in a sentence (e.g., 'She bought oranges, mangoes, pineapples, and bananas'), what intonation pattern is used?
+Correct [A]: Rising tune on non-final items and a falling tune on the final item (len: 67)
+Target Distractor [C]: Rising tune on the final item only and falling on the rest (len: 58)
+All Options:
+  A: Rising tune on non-final items and a falling tune on the final item (len: 67) [CORRECT]
+  B: Falling tune on all items without exception (len: 43)
+  C: Rising tune on the final item only and falling on the rest (len: 58) [TARGET]
+  D: Level pitch on every syllable in the sentence (len: 45)
+
+ID: Q_SS3_ENG_011
+Question: In the sentence 'Professor Adeyemi, our distinguished guest lecturer, addressed the students', what is the grammatical function of the underlined phrase 'our distinguished guest lecturer'?
+Correct [D]: Noun phrase in apposition to 'Professor Adeyemi' (len: 48)
+Target Distractor [A]: Object complement of 'students' (len: 31)
+All Options:
+  A: Object complement of 'students' (len: 31) [TARGET]
+  B: Adverbial modifier of time (len: 26)
+  C: Indirect object of the verb (len: 27)
+  D: Noun phrase in apposition to 'Professor Adeyemi' (len: 48) [CORRECT]
+
+ID: Q_SS3_ENG_012
+Question: In the sentence 'The school board appointed Mr. Okon the principal', what grammatical role does the noun phrase 'the principal' perform?
+Correct [D]: Object complement modifying 'Mr. Okon' (len: 38)
+Target Distractor [A]: Adverbial clause of condition (len: 29)
+All Options:
+  A: Adverbial clause of condition (len: 29) [TARGET]
+  B: Subject of the sentence (len: 23)
+  C: Direct object of 'appointed' (len: 28)
+  D: Object complement modifying 'Mr. Okon' (len: 38) [CORRECT]
+
+ID: Q_SS3_ENG_013
+Question: The primary aim of an expository essay is to:
+Correct [A]: Explain, inform, and clarify a topic objectively to the reader (len: 62)
+Target Distractor [C]: Persuade an audience using aggressive emotional appeals (len: 55)
+All Options:
+  A: Explain, inform, and clarify a topic objectively to the reader (len: 62) [CORRECT]
+  B: Narrate a suspenseful fictional detective story (len: 47)
+  C: Persuade an audience using aggressive emotional appeals (len: 55) [TARGET]
+  D: Express personal lyric poetic sentiments (len: 40)
+
+ID: Q_SS3_ENG_016
+Question: Which transitional cohesive device is best suited to introduce an additional supporting argument in an expository essay?
+Correct [C]: Furthermore (or In addition) (len: 28)
+Target Distractor [D]: Notwithstanding (len: 15)
+All Options:
+  A: Conversely (len: 10)
+  B: Nevertheless (len: 12)
+  C: Furthermore (or In addition) (len: 28) [CORRECT]
+  D: Notwithstanding (len: 15) [TARGET]
+
+ID: Q_SS3_ENG_019
+Question: A comprehension question that requires a candidate to deduce an author's unstated attitude or hidden implication tests:
+Correct [C]: Inferential comprehension (len: 25)
+Target Distractor [D]: Surface transcription (len: 21)
+All Options:
+  A: Mechanical word count (len: 21)
+  B: Literal recall (len: 14)
+  C: Inferential comprehension (len: 25) [CORRECT]
+  D: Surface transcription (len: 21) [TARGET]
+
+ID: Q_SS3_ENG_020
+Question: In reading comprehension passages on topical issues, the term 'register' refers to:
+Correct [C]: The specialized vocabulary and style appropriate to a particular field or profession (len: 84)
+Target Distractor [B]: The attendance sheet signed by candidates before reading (len: 56)
+All Options:
+  A: The musical pitch of the speaker's vocal cords (len: 46)
+  B: The attendance sheet signed by candidates before reading (len: 56) [TARGET]
+  C: The specialized vocabulary and style appropriate to a particular field or profession (len: 84) [CORRECT]
+  D: The number of paragraphs contained in an article (len: 48)
+
+==================== Literature in English (14) ====================
+
+ID: Q_SS3_LIT_001
+Question: William Shakespeare's historical tragedy 'Antony and Cleopatra' is set against the backdrop of which two contrasting civilizations?
+Correct [A]: Imperial Rome and Ptolemaic Egypt (len: 33)
+Target Distractor [C]: Renaissance Venice and Cyprus (len: 29)
+All Options:
+  A: Imperial Rome and Ptolemaic Egypt (len: 33) [CORRECT]
+  B: Classical Greece and Persia (len: 27)
+  C: Renaissance Venice and Cyprus (len: 29) [TARGET]
+  D: Medieval England and France (len: 27)
+
+ID: Q_SS3_LIT_003
+Question: The primary historical source text utilized by William Shakespeare for writing 'Antony and Cleopatra' was:
+Correct [C]: Sir Thomas North's translation of Plutarch's 'Lives of the Noble Grecians and Romans' (len: 85)
+Target Distractor [B]: Holinshed's Chronicles of England, Scotland, and Ireland (len: 56)
+All Options:
+  A: Homer's Iliad and Odyssey (len: 25)
+  B: Holinshed's Chronicles of England, Scotland, and Ireland (len: 56) [TARGET]
+  C: Sir Thomas North's translation of Plutarch's 'Lives of the Noble Grecians and Romans' (len: 85) [CORRECT]
+  D: Virgil's Aeneid (len: 15)
+
+ID: Q_SS3_LIT_004
+Question: In the thematic structure of 'Antony and Cleopatra', Rome represents:
+Correct [A]: Discipline, military duty, and calculated political pragmatism (len: 62)
+Target Distractor [B]: Boundless pleasure, exotic luxury, and emotional abandonment (len: 60)
+All Options:
+  A: Discipline, military duty, and calculated political pragmatism (len: 62) [CORRECT]
+  B: Boundless pleasure, exotic luxury, and emotional abandonment (len: 60) [TARGET]
+  C: Religious mysticism and agrarian isolation (len: 42)
+  D: Democracy and absolute social egalitarianism (len: 44)
+
+ID: Q_SS3_LIT_005
+Question: Who is the ruler of Egypt whose captivating beauty and wit hold Mark Antony enthralled in Alexandria?
+Correct [A]: Cleopatra (len: 9)
+Target Distractor [D]: Charmian (len: 8)
+All Options:
+  A: Cleopatra (len: 9) [CORRECT]
+  B: Octavia (len: 7)
+  C: Fulvia (len: 6)
+  D: Charmian (len: 8) [TARGET]
+
+ID: Q_SS3_LIT_006
+Question: Which character serves as Mark Antony's closest and most realistic military confidant, offering cynical commentary throughout the play?
+Correct [B]: Domitius Enobarbus (len: 18)
+Target Distractor [C]: Agrippa (len: 7)
+All Options:
+  A: Lepidus (len: 7)
+  B: Domitius Enobarbus (len: 18) [CORRECT]
+  C: Agrippa (len: 7) [TARGET]
+  D: Alexas (len: 6)
+
+ID: Q_SS3_LIT_007
+Question: Octavius Caesar is portrayed in the play primarily as a leader who is:
+Correct [A]: Cold, disciplined, ambitious, and politically calculated (len: 56)
+Target Distractor [D]: Cowardly in military command and dependent on Antony (len: 52)
+All Options:
+  A: Cold, disciplined, ambitious, and politically calculated (len: 56) [CORRECT]
+  B: Impulsive, emotional, and easily swayed by romance (len: 50)
+  C: Submissive to Egyptian customs and religious rites (len: 50)
+  D: Cowardly in military command and dependent on Antony (len: 52) [TARGET]
+
+ID: Q_SS3_LIT_008
+Question: Charmian and Iras in 'Antony and Cleopatra' are best described as:
+Correct [A]: Cleopatra's devoted and loyal Egyptian handmaidens (len: 50)
+Target Distractor [B]: Roman spies reporting secretly to Octavius Caesar (len: 49)
+All Options:
+  A: Cleopatra's devoted and loyal Egyptian handmaidens (len: 50) [CORRECT]
+  B: Roman spies reporting secretly to Octavius Caesar (len: 49) [TARGET]
+  C: Octavia's aristocratic attendants in Rome (len: 41)
+  D: Commanders of Pompey's naval pirate fleet (len: 41)
+
+ID: Q_SS3_LIT_010
+Question: What urgent news from Rome in Act I compels Mark Antony to tear himself away from Cleopatra and return to Italy?
+Correct [A]: The death of his wife Fulvia and the rising threat of Pompey's rebellion (len: 72)
+Target Distractor [D]: The immediate collapse of the Roman Senate building (len: 51)
+All Options:
+  A: The death of his wife Fulvia and the rising threat of Pompey's rebellion (len: 72) [CORRECT]
+  B: The burning of the royal library of Alexandria (len: 46)
+  C: The coronation of Cleopatra as Empress of the world (len: 51)
+  D: The immediate collapse of the Roman Senate building (len: 51) [TARGET]
+
+ID: Q_SS3_LIT_011
+Question: In Act I, Scene 2, the Egyptian soothsayer summoned by Charmian and Iras foretells that:
+Correct [A]: Their fortunes will outlive their youth and they will love without limit (len: 72)
+Target Distractor [C]: Cleopatra will marry Octavius Caesar in Alexandria (len: 50)
+All Options:
+  A: Their fortunes will outlive their youth and they will love without limit (len: 72) [CORRECT]
+  B: They will conquer Rome alongside Mark Antony (len: 44)
+  C: Cleopatra will marry Octavius Caesar in Alexandria (len: 50) [TARGET]
+  D: Egypt will become a cold and barren desert (len: 42)
+
+ID: Q_SS3_LIT_012
+Question: In Act I, Scene 4, what is Octavius Caesar's chief grievance against Mark Antony?
+Correct [B]: That Antony is wasting precious time in drunken revelry while Rome faces military peril (len: 87)
+Target Distractor [D]: That Antony ordered the execution of Lepidus without consulting him (len: 67)
+All Options:
+  A: That Antony has secretly poisoned the drinking water of Rome (len: 60)
+  B: That Antony is wasting precious time in drunken revelry while Rome faces military peril (len: 87) [CORRECT]
+  C: That Antony refuses to surrender his share of Egyptian gold (len: 59)
+  D: That Antony ordered the execution of Lepidus without consulting him (len: 67) [TARGET]
+
+ID: Q_SS3_LIT_013
+Question: To cement a political reconciliation between Antony and Caesar in Act II, Agrippa proposes that Antony should marry:
+Correct [C]: Octavia, the virtuous sister of Octavius Caesar (len: 47)
+Target Distractor [B]: Charmian, the handmaiden of Cleopatra (len: 37)
+All Options:
+  A: Calpurnia, the widow of Julius Caesar (len: 37)
+  B: Charmian, the handmaiden of Cleopatra (len: 37) [TARGET]
+  C: Octavia, the virtuous sister of Octavius Caesar (len: 47) [CORRECT]
+  D: Cornelia, daughter of Pompey (len: 28)
+
+ID: Q_SS3_LIT_014
+Question: In Act II, Scene 2, Enobarbus famously describes Cleopatra's barge on the River Cydnus, stating:
+Correct [C]: 'The barge she sat in, like a burnish'd throne, / Burn'd on the water...' (len: 73)
+Target Distractor [B]: 'A ruined hull tossed by the raging storms of the sea...' (len: 57)
+All Options:
+  A: 'A fortress built of cold Roman marble and bronze...' (len: 53)
+  B: 'A ruined hull tossed by the raging storms of the sea...' (len: 57) [TARGET]
+  C: 'The barge she sat in, like a burnish'd throne, / Burn'd on the water...' (len: 73) [CORRECT]
+  D: 'An empty shadow drifting through the underworld...' (len: 52)
+
+ID: Q_SS3_LIT_015
+Question: When the messenger arrives in Alexandria in Act II, Scene 5 with news of Antony's marriage to Octavia, how does Cleopatra react?
+Correct [D]: She flies into a violent rage, striking the messenger and threatening his life (len: 78)
+Target Distractor [C]: She instantly renounces the Egyptian throne and departs into exile (len: 66)
+All Options:
+  A: She orders Enobarbus to be executed for treason (len: 47)
+  B: She calmly blesses the union and sends expensive wedding gifts (len: 62)
+  C: She instantly renounces the Egyptian throne and departs into exile (len: 66) [TARGET]
+  D: She flies into a violent rage, striking the messenger and threatening his life (len: 78) [CORRECT]
+
+ID: Q_SS3_LIT_016
+Question: During the feast aboard Pompey's galley in Act II, Scene 7, Menas secretly proposes to Pompey to:
+Correct [B]: Cut the ship's cable and slit the throats of the three triumvirs to make Pompey sole lord of the world (len: 102)
+Target Distractor [A]: Surrender all naval forces unconditionally to Octavius Caesar (len: 61)
+All Options:
+  A: Surrender all naval forces unconditionally to Octavius Caesar (len: 61) [TARGET]
+  B: Cut the ship's cable and slit the throats of the three triumvirs to make Pompey sole lord of the world (len: 102) [CORRECT]
+  C: Poison Antony's cup with Egyptian snake venom (len: 45)
+  D: Set fire to the harbor of Alexandria (len: 36)
+
+==================== Christian Religious Studies (12) ====================
+
+ID: Q_SS3_CRS_001
+Question: According to the Apostle Paul in Romans 13:1-7, Christians are commanded to obey civil authorities because:
+Correct [D]: All governing authorities are instituted by God to maintain public order (len: 72)
+Target Distractor [A]: Obedience to secular rulers replaces the need for personal prayer (len: 65)
+All Options:
+  A: Obedience to secular rulers replaces the need for personal prayer (len: 65) [TARGET]
+  B: Rulers possess divine immunity from all earthly mistakes (len: 56)
+  C: Civil governments provide free monetary grants to church members (len: 64)
+  D: All governing authorities are instituted by God to maintain public order (len: 72) [CORRECT]
+
+ID: Q_SS3_CRS_002
+Question: When the Pharisees questioned Jesus about paying taxes to the Roman Emperor, Jesus replied:
+Correct [D]: 'Render therefore to Caesar the things that are Caesar’s, and to God the things that are God’s' (len: 95)
+Target Distractor [B]: 'Refuse all taxation because all gold belongs exclusively to the temple' (len: 72)
+All Options:
+  A: 'Only pay half of the tax demanded by tax collectors' (len: 53)
+  B: 'Refuse all taxation because all gold belongs exclusively to the temple' (len: 72) [TARGET]
+  C: 'Taxes should only be paid by foreigners and aliens' (len: 52)
+  D: 'Render therefore to Caesar the things that are Caesar’s, and to God the things that are God’s' (len: 95) [CORRECT]
+
+ID: Q_SS3_CRS_003
+Question: Which of the following represents an essential civic responsibility of a Christian in national development?
+Correct [A]: Voting conscientiously in democratic elections and paying legitimate taxes (len: 74)
+Target Distractor [B]: Inciting violent protests against political leaders (len: 51)
+All Options:
+  A: Voting conscientiously in democratic elections and paying legitimate taxes (len: 74) [CORRECT]
+  B: Inciting violent protests against political leaders (len: 51) [TARGET]
+  C: Evading customs duties on imported personal goods (len: 49)
+  D: Refusing to recite the national anthem or pledge (len: 48)
+
+ID: Q_SS3_CRS_005
+Question: The human immunodeficiency virus (HIV) attacks and progressively destroys which vital system in the human body?
+Correct [B]: Immune system (specifically CD4 T-lymphocytes) (len: 46)
+Target Distractor [D]: Outer epidermal layer of skin (len: 29)
+All Options:
+  A: Skeletal framework (len: 18)
+  B: Immune system (specifically CD4 T-lymphocytes) (len: 46) [CORRECT]
+  C: Digestive stomach lining (len: 24)
+  D: Outer epidermal layer of skin (len: 29) [TARGET]
+
+ID: Q_SS3_CRS_007
+Question: Which of the following is a medically proven mode of HIV transmission?
+Correct [B]: Unscreened blood transfusions and sharing contaminated sharp instruments (len: 72)
+Target Distractor [D]: Sitting next to an infected person in a church service (len: 54)
+All Options:
+  A: Shaking hands and hugging in public fellowship (len: 46)
+  B: Unscreened blood transfusions and sharing contaminated sharp instruments (len: 72) [CORRECT]
+  C: Sharing drinking cups or eating from the same plate (len: 51)
+  D: Sitting next to an infected person in a church service (len: 54) [TARGET]
+
+ID: Q_SS3_CRS_008
+Question: From a biblical standpoint, complete sexual abstinence before marriage and mutual marital fidelity serve as:
+Correct [A]: Godly moral standards that also completely prevent the sexual transmission of HIV (len: 81)
+Target Distractor [B]: Outdated traditions with no relevance to modern health (len: 54)
+All Options:
+  A: Godly moral standards that also completely prevent the sexual transmission of HIV (len: 81) [CORRECT]
+  B: Outdated traditions with no relevance to modern health (len: 54) [TARGET]
+  C: Practices meant only for ordained priests and monks (len: 51)
+  D: Barriers to personal social fulfillment (len: 39)
+
+ID: Q_SS3_CRS_009
+Question: What is the Christian attitude toward persons living with HIV/AIDS (PLWHA)?
+Correct [D]: Showing love, compassion, medical support, and pastoral care without stigmatization (len: 83)
+Target Distractor [B]: Excommunicating and banishing them from the community (len: 53)
+All Options:
+  A: Refusing to touch or speak with them (len: 36)
+  B: Excommunicating and banishing them from the community (len: 53) [TARGET]
+  C: Publicly condemning and humiliating them as sinners (len: 51)
+  D: Showing love, compassion, medical support, and pastoral care without stigmatization (len: 83) [CORRECT]
+
+ID: Q_SS3_CRS_010
+Question: Which parable of Jesus illustrates practical, sacrificial love and healthcare assistance to an injured outcast?
+Correct [B]: The Parable of the Good Samaritan (Luke 10:25-37) (len: 49)
+Target Distractor [A]: The Parable of the Prodigal Son (len: 31)
+All Options:
+  A: The Parable of the Prodigal Son (len: 31) [TARGET]
+  B: The Parable of the Good Samaritan (Luke 10:25-37) (len: 49) [CORRECT]
+  C: The Parable of the Sower (len: 24)
+  D: The Parable of the Ten Virgins (len: 30)
+
+ID: Q_SS3_CRS_011
+Question: Why is social stigmatization and discrimination against HIV-positive individuals harmful to public health?
+Correct [B]: It drives people underground, preventing voluntary testing and life-saving antiretroviral treatment (len: 99)
+Target Distractor [D]: It accelerates the scientific development of viral vaccines (len: 59)
+All Options:
+  A: It immediately cures the viral infection without medication (len: 59)
+  B: It drives people underground, preventing voluntary testing and life-saving antiretroviral treatment (len: 99) [CORRECT]
+  C: It eliminates all opportunistic infections in society (len: 53)
+  D: It accelerates the scientific development of viral vaccines (len: 59) [TARGET]
+
+ID: Q_SS3_CRS_012
+Question: In Jesus' ministry, how did He treat social outcasts suffering from leprosy, which was then considered highly contagious?
+Correct [C]: He reached out, touched them with compassion, and healed them (len: 61)
+Target Distractor [D]: He demanded heavy financial tithes before speaking with them (len: 60)
+All Options:
+  A: He fled from them to avoid contracting ceremonial defilement (len: 60)
+  B: He commanded the crowd to stone them out of the city (len: 52)
+  C: He reached out, touched them with compassion, and healed them (len: 61) [CORRECT]
+  D: He demanded heavy financial tithes before speaking with them (len: 60) [TARGET]
+
+ID: Q_SS3_CRS_013
+Question: In the Parable of the Talents (Matthew 25:14-30), the master commended the servants who:
+Correct [B]: Diligently traded with their talents and doubled their investments (len: 66)
+Target Distractor [D]: Complained that the master was a harsh and demanding man (len: 56)
+All Options:
+  A: Buried their talents securely in the earth to avoid risk (len: 56)
+  B: Diligently traded with their talents and doubled their investments (len: 66) [CORRECT]
+  C: Gave away their master's money to rival merchants (len: 49)
+  D: Complained that the master was a harsh and demanding man (len: 56) [TARGET]
+
+ID: Q_SS3_CRS_015
+Question: How did Joseph demonstrate personal responsibility and self-actualization while serving in Potiphar's house and in prison?
+Correct [A]: Through integrity, diligence, and excellent administrative leadership under God's guidance (len: 90)
+Target Distractor [C]: By stealing grain from Egyptian storehouses to enrich himself (len: 61)
+All Options:
+  A: Through integrity, diligence, and excellent administrative leadership under God's guidance (len: 90) [CORRECT]
+  B: By organizing an armed rebellion against Pharaoh's court (len: 56)
+  C: By stealing grain from Egyptian storehouses to enrich himself (len: 61) [TARGET]
+  D: By pretending to be mute and uneducated (len: 39)
+
+==================== Citizenship and Heritage Studies (12) ====================
+
+ID: Q_SS3_CHS_003
+Question: Which of the following is a fundamental civic obligation required of every responsible adult citizen in Nigeria?
+Correct [D]: Prompt and honest payment of legitimate taxes and rates (len: 55)
+Target Distractor [C]: Serving in the national armed forces during peacetime (len: 53)
+All Options:
+  A: Holding public political office in local government (len: 51)
+  B: Belonging compulsorily to the ruling political party (len: 52)
+  C: Serving in the national armed forces during peacetime (len: 53) [TARGET]
+  D: Prompt and honest payment of legitimate taxes and rates (len: 55) [CORRECT]
+
+ID: Q_SS3_CHS_004
+Question: The doctrine of the Rule of Law asserts that:
+Correct [A]: All citizens, including government officials, are subject and accountable to the law (len: 84)
+Target Distractor [B]: The executive arm of government possesses power above the constitution (len: 70)
+All Options:
+  A: All citizens, including government officials, are subject and accountable to the law (len: 84) [CORRECT]
+  B: The executive arm of government possesses power above the constitution (len: 70) [TARGET]
+  C: Only wealthy landowners enjoy full legal immunity in courts (len: 59)
+  D: Military decrees automatically override constitutional provisions (len: 65)
+
+ID: Q_SS3_CHS_006
+Question: The motto inscribed on Nigeria's national Coat of Arms is:
+Correct [A]: Unity and Faith, Peace and Progress (len: 35)
+Target Distractor [C]: Peace, Justice and Prosperity (len: 29)
+All Options:
+  A: Unity and Faith, Peace and Progress (len: 35) [CORRECT]
+  B: Forward Ever, Backward Never (len: 28)
+  C: Peace, Justice and Prosperity (len: 29) [TARGET]
+  D: One Nation, One Destiny (len: 23)
+
+ID: Q_SS3_CHS_008
+Question: National symbols such as the national anthem, pledge, and currency foster national unity primarily by:
+Correct [D]: Instilling a shared collective identity that transcends ethnic and religious differences (len: 88)
+Target Distractor [B]: Abolishing local languages and indigenous cultural dresses (len: 58)
+All Options:
+  A: Exempting citizens from paying judicial court fees (len: 50)
+  B: Abolishing local languages and indigenous cultural dresses (len: 58) [TARGET]
+  C: Preventing international travel across national borders (len: 55)
+  D: Instilling a shared collective identity that transcends ethnic and religious differences (len: 88) [CORRECT]
+
+ID: Q_SS3_CHS_011
+Question: Global citizenship involves recognizing that individuals have moral and ethical responsibilities that extend beyond national borders to encompass:
+Correct [B]: Universal human rights, environmental sustainability, and international solidarity (len: 82)
+Target Distractor [C]: Replacing national judicial courts with private multi-national arbiters (len: 71)
+All Options:
+  A: Promoting military dominance of developing nations by world superpowers (len: 71)
+  B: Universal human rights, environmental sustainability, and international solidarity (len: 82) [CORRECT]
+  C: Replacing national judicial courts with private multi-national arbiters (len: 71) [TARGET]
+  D: Imposing uniform religious traditions across all continents (len: 59)
+
+ID: Q_SS3_CHS_012
+Question: Which diplomatic mechanism involves settling an international dispute through a binding decision made by an impartial legal tribunal such as the International Court of Justice (ICJ)?
+Correct [A]: Judicial settlement (adjudication) (len: 34)
+Target Distractor [D]: Diplomatic boycott (len: 18)
+All Options:
+  A: Judicial settlement (adjudication) (len: 34) [CORRECT]
+  B: Economic blockade (len: 17)
+  C: Gunboat diplomacy (len: 17)
+  D: Diplomatic boycott (len: 18) [TARGET]
+
+ID: Q_SS3_CHS_013
+Question: The principle of natural justice expressed in the Latin maxim 'Audi alteram partem' means:
+Correct [D]: Hear the other party (no person should be condemned unheard) (len: 60)
+Target Distractor [A]: Ignorance of the law is no excuse (len: 33)
+All Options:
+  A: Ignorance of the law is no excuse (len: 33) [TARGET]
+  B: Let the buyer beware (len: 20)
+  C: No one can judge their own case (len: 31)
+  D: Hear the other party (no person should be condemned unheard) (len: 60) [CORRECT]
+
+ID: Q_SS3_CHS_014
+Question: The statutory commission established by the Federal Government to investigate administrative injustices and unfair treatment of citizens by public agencies is the:
+Correct [A]: Public Complaints Commission (Ombudsman) (len: 40)
+Target Distractor [D]: National Inland Waterways Authority (len: 35)
+All Options:
+  A: Public Complaints Commission (Ombudsman) (len: 40) [CORRECT]
+  B: National Population Commission (len: 30)
+  C: Federal Road Safety Corps (len: 25)
+  D: National Inland Waterways Authority (len: 35) [TARGET]
+
+ID: Q_SS3_CHS_015
+Question: Social justice in a democratic society is best promoted when the state ensures that:
+Correct [D]: National resources, educational opportunities, and basic healthcare are equitably distributed (len: 93)
+Target Distractor [B]: Only children of high-ranking military officers receive university scholarships (len: 79)
+All Options:
+  A: Commercial banks are exempted from paying government regulatory fees (len: 68)
+  B: Only children of high-ranking military officers receive university scholarships (len: 79) [TARGET]
+  C: Citizens who express critical political opinions are imprisoned without trial (len: 77)
+  D: National resources, educational opportunities, and basic healthcare are equitably distributed (len: 93) [CORRECT]
+
+ID: Q_SS3_CHS_016
+Question: Why is judicial independence essential for safeguarding fundamental human rights and ensuring justice in Nigeria?
+Correct [C]: It enables judges to deliver impartial verdicts without fear or interference from the executive arm (len: 99)
+Target Distractor [A]: It exempts judicial officers from obeying national criminal laws (len: 64)
+All Options:
+  A: It exempts judicial officers from obeying national criminal laws (len: 64) [TARGET]
+  B: It allows judges to amend national tax laws unilaterally (len: 56)
+  C: It enables judges to deliver impartial verdicts without fear or interference from the executive arm (len: 99) [CORRECT]
+  D: It empowers the judiciary to conduct national census counts (len: 59)
+
+ID: Q_SS3_CHS_019
+Question: How do traditional institutions (such as Emirs, Obas, and Obis) contribute positively to modern democratic governance in Nigeria?
+Correct [C]: By mediating local community conflicts and promoting cultural preservation and community mobilization (len: 101)
+Target Distractor [D]: By passing federal statutory legislation in the National Assembly (len: 65)
+All Options:
+  A: By collecting foreign import tariffs on international flights (len: 61)
+  B: By commanding private armies to suppress democratic elections (len: 61)
+  C: By mediating local community conflicts and promoting cultural preservation and community mobilization (len: 101) [CORRECT]
+  D: By passing federal statutory legislation in the National Assembly (len: 65) [TARGET]
+
+ID: Q_SS3_CHS_021
+Question: Civic entrepreneurship refers to the practice of:
+Correct [A]: Applying entrepreneurial innovation and community leadership to solve pressing public social problems (len: 101)
+Target Distractor [B]: Running illegal black market businesses to evade municipal taxes (len: 64)
+All Options:
+  A: Applying entrepreneurial innovation and community leadership to solve pressing public social problems (len: 101) [CORRECT]
+  B: Running illegal black market businesses to evade municipal taxes (len: 64) [TARGET]
+  C: Lobbying politicians to win monopolistic government contracts (len: 61)
+  D: Smuggling contrabands through national sea borders (len: 50)
+
+==================== Government (15) ====================
+
+ID: Q_SS3_GOV_001
+Question: Who became Nigeria's first military Head of State following the collapse of the First Republic in January 1966?
+Correct [B]: Major General J.T.U. Aguiyi-Ironsi (len: 34)
+Target Distractor [D]: Major General Muhammadu Buhari (len: 30)
+All Options:
+  A: General Yakubu Gowon (len: 20)
+  B: Major General J.T.U. Aguiyi-Ironsi (len: 34) [CORRECT]
+  C: General Murtala Ramat Muhammed (len: 30)
+  D: Major General Muhammadu Buhari (len: 30) [TARGET]
+
+ID: Q_SS3_GOV_004
+Question: Which of the following was a major criticism of military governance in Nigeria?
+Correct [B]: Suspension of constitutional democratic rights and centralization of federal power (len: 82)
+Target Distractor [C]: Weak enforcement of national environmental sanitation directives (len: 64)
+All Options:
+  A: Excessive frequency of competitive democratic elections (len: 55)
+  B: Suspension of constitutional democratic rights and centralization of federal power (len: 82) [CORRECT]
+  C: Weak enforcement of national environmental sanitation directives (len: 64) [TARGET]
+  D: Refusal to create new states or local government councils (len: 57)
+
+ID: Q_SS3_GOV_007
+Question: A major underlying cause of recurring inter-ethnic and boundary conflicts in multi-ethnic developing nations is:
+Correct [D]: Perceived marginalization, unequal revenue allocation, and competition over scarce land resources (len: 97)
+Target Distractor [C]: Adoption of solar energy streetlights in rural villages (len: 55)
+All Options:
+  A: Uniform enforcement of federal statutory traffic rules (len: 54)
+  B: Excessive abundance of free secondary school textbooks (len: 54)
+  C: Adoption of solar energy streetlights in rural villages (len: 55) [TARGET]
+  D: Perceived marginalization, unequal revenue allocation, and competition over scarce land resources (len: 97) [CORRECT]
+
+ID: Q_SS3_GOV_008
+Question: Why is political negotiation considered superior to military suppression in resolving domestic civil conflicts?
+Correct [D]: It addresses root structural grievances and creates sustainable long-term peace without bloodshed (len: 97)
+Target Distractor [C]: It forces one side to surrender all private properties permanently (len: 66)
+All Options:
+  A: It dissolves the state judiciary completely (len: 43)
+  B: It immediately triples the national defence budget (len: 50)
+  C: It forces one side to surrender all private properties permanently (len: 66) [TARGET]
+  D: It addresses root structural grievances and creates sustainable long-term peace without bloodshed (len: 97) [CORRECT]
+
+ID: Q_SS3_GOV_010
+Question: The primary objective of peace education in secondary school curricula is to:
+Correct [C]: Equip young citizens with values of tolerance, non-violence, and peaceful conflict resolution (len: 93)
+Target Distractor [A]: Encourage students to belong to aggressive vigilante gangs (len: 58)
+All Options:
+  A: Encourage students to belong to aggressive vigilante gangs (len: 58) [TARGET]
+  B: Train students in military infantry combat tactics (len: 50)
+  C: Equip young citizens with values of tolerance, non-violence, and peaceful conflict resolution (len: 93) [CORRECT]
+  D: Teach students how to manufacture weapons (len: 41)
+
+ID: Q_SS3_GOV_011
+Question: 'Positive Peace' exists in a society when there is:
+Correct [C]: Genuine social justice, equity, respect for human rights, and absence of structural violence (len: 92)
+Target Distractor [B]: Heavy military occupation that forces citizens into silence (len: 59)
+All Options:
+  A: Imposition of an indefinite dusk-to-dawn curfew (len: 47)
+  B: Heavy military occupation that forces citizens into silence (len: 59) [TARGET]
+  C: Genuine social justice, equity, respect for human rights, and absence of structural violence (len: 92) [CORRECT]
+  D: Outlawing of all political associations and newspapers (len: 54)
+
+ID: Q_SS3_GOV_012
+Question: Which international day is observed globally on September 21 each year to promote world peace and non-violence?
+Correct [C]: International Day of Peace (len: 26)
+Target Distractor [D]: Human Rights Day (len: 16)
+All Options:
+  A: Earth Day (len: 9)
+  B: World Health Day (len: 16)
+  C: International Day of Peace (len: 26) [CORRECT]
+  D: Human Rights Day (len: 16) [TARGET]
+
+ID: Q_SS3_GOV_013
+Question: The increasing worldwide integration of national economies, cultures, and communication networks is known as:
+Correct [A]: Globalization (len: 13)
+Target Distractor [D]: Isolationism (len: 12)
+All Options:
+  A: Globalization (len: 13) [CORRECT]
+  B: Feudalism (len: 9)
+  C: Autarky (len: 7)
+  D: Isolationism (len: 12) [TARGET]
+
+ID: Q_SS3_GOV_015
+Question: A major economic advantage that developing nations like Nigeria derive from global interdependence is:
+Correct [D]: Access to foreign direct investment (FDI), advanced technologies, and wider export markets (len: 90)
+Target Distractor [C]: Automatic conversion of local currency into foreign gold reserves (len: 65)
+All Options:
+  A: Total elimination of global commodity price fluctuations (len: 56)
+  B: Immediate cancellation of all internal domestic public debt (len: 59)
+  C: Automatic conversion of local currency into foreign gold reserves (len: 65) [TARGET]
+  D: Access to foreign direct investment (FDI), advanced technologies, and wider export markets (len: 90) [CORRECT]
+
+ID: Q_SS3_GOV_016
+Question: A significant challenge posed by economic globalization to infant industries in developing African nations is:
+Correct [A]: Intense competition from cheaper, subsidized manufactured imports that can stifle local industrialization (len: 105)
+Target Distractor [C]: Prohibition of merchant ships from docking in local seaports (len: 60)
+All Options:
+  A: Intense competition from cheaper, subsidized manufactured imports that can stifle local industrialization (len: 105) [CORRECT]
+  B: Complete absence of international internet connectivity (len: 55)
+  C: Prohibition of merchant ships from docking in local seaports (len: 60) [TARGET]
+  D: Forced adoption of archaic manual agricultural implements (len: 57)
+
+ID: Q_SS3_GOV_017
+Question: Foreign policy is best defined as:
+Correct [D]: A state's defined goals, strategies, and actions in conducting interactions with other sovereign nations (len: 104)
+Target Distractor [B]: The rules governing the recruitment of domestic civil servants (len: 62)
+All Options:
+  A: The constitutional procedure for electing the Senate President (len: 62)
+  B: The rules governing the recruitment of domestic civil servants (len: 62) [TARGET]
+  C: The annual budgetary estimate of local government councils (len: 58)
+  D: A state's defined goals, strategies, and actions in conducting interactions with other sovereign nations (len: 104) [CORRECT]
+
+ID: Q_SS3_GOV_018
+Question: During the Cold War era following independence in 1960, Nigeria officially declared a foreign policy stance of:
+Correct [D]: Non-alignment (neutrality between Western and Eastern power blocs) (len: 66)
+Target Distractor [A]: Aggressive territorial conquest of West African neighbors (len: 57)
+All Options:
+  A: Aggressive territorial conquest of West African neighbors (len: 57) [TARGET]
+  B: Total military alliance with the Warsaw Pact (len: 44)
+  C: Subservience to the Soviet Union (len: 32)
+  D: Non-alignment (neutrality between Western and Eastern power blocs) (len: 66) [CORRECT]
+
+ID: Q_SS3_GOV_019
+Question: Which of the following domestic factors exerts a major influence on the formulation of Nigeria's foreign policy?
+Correct [C]: Size of population, natural resource endowment (crude oil), and national economic strength (len: 90)
+Target Distractor [A]: The number of private motor vehicles registered annually (len: 56)
+All Options:
+  A: The number of private motor vehicles registered annually (len: 56) [TARGET]
+  B: The architectural design of the presidential villa (len: 50)
+  C: Size of population, natural resource endowment (crude oil), and national economic strength (len: 90) [CORRECT]
+  D: The speed limit enforced on municipal state highways (len: 52)
+
+ID: Q_SS3_GOV_020
+Question: The principle of 'non-interference in the internal affairs of other sovereign states' in Nigeria's foreign policy means that Nigeria:
+Correct [A]: Respects the sovereignty and territorial integrity of other nations without intervening in their domestic governance (len: 116)
+Target Distractor [D]: Prohibits Nigerian citizens from visiting foreign countries (len: 59)
+All Options:
+  A: Respects the sovereignty and territorial integrity of other nations without intervening in their domestic governance (len: 116) [CORRECT]
+  B: Refuses to sign any international trade agreements (len: 50)
+  C: Will never accept foreign ambassadors in Abuja (len: 46)
+  D: Prohibits Nigerian citizens from visiting foreign countries (len: 59) [TARGET]
+
+ID: Q_SS3_GOV_021
+Question: The defining permanent philosophy of Nigeria's foreign policy, articulated since independence, is:
+Correct [A]: Africa as the centrepiece of Nigeria's foreign policy (len: 53)
+Target Distractor [D]: South American commercial solidarity (len: 36)
+All Options:
+  A: Africa as the centrepiece of Nigeria's foreign policy (len: 53) [CORRECT]
+  B: Asia-first economic expansion (len: 29)
+  C: European imperial integration (len: 29)
+  D: South American commercial solidarity (len: 36) [TARGET]
+
+==================== Geography (11) ====================
+
+ID: Q_SS3_GEO_001
+Question: Denudation is the comprehensive geographical term that encompasses:
+Correct [B]: The weathering, erosion, transportation, and wearing away of the Earth's surface (len: 80)
+Target Distractor [D]: The seismic measurement of deep continental earthquakes (len: 55)
+All Options:
+  A: The volcanic eruption of basaltic lava from the mantle (len: 54)
+  B: The weathering, erosion, transportation, and wearing away of the Earth's surface (len: 80) [CORRECT]
+  C: The folding of tectonic plates to create fold mountains (len: 55)
+  D: The seismic measurement of deep continental earthquakes (len: 55) [TARGET]
+
+ID: Q_SS3_GEO_002
+Question: Which of the following is the most active and widespread agent of denudation in humid tropical regions like southern Nigeria?
+Correct [D]: Running water (rivers and surface runoff) (len: 41)
+Target Distractor [C]: Desert sand dunes and wind (len: 26)
+All Options:
+  A: Permafrost frost-heave (len: 22)
+  B: Glacial ice sheets (len: 18)
+  C: Desert sand dunes and wind (len: 26) [TARGET]
+  D: Running water (rivers and surface runoff) (len: 41) [CORRECT]
+
+ID: Q_SS3_GEO_006
+Question: In arid desert environments with extreme diurnal temperature variations, peeling off of outer rock layers in sheets is called:
+Correct [A]: Exfoliation (onion-skin weathering) (len: 35)
+Target Distractor [B]: Carbonation (len: 11)
+All Options:
+  A: Exfoliation (onion-skin weathering) (len: 35) [CORRECT]
+  B: Carbonation (len: 11) [TARGET]
+  C: Hydration (len: 9)
+  D: Oxidation (len: 9)
+
+ID: Q_SS3_GEO_008
+Question: Biological weathering is demonstrated when:
+Correct [A]: Growing plant tree roots penetrate rock joints, exerting mechanical pressure that splits the rock (len: 97)
+Target Distractor [D]: Rainwater evaporates instantaneously upon contacting igneous granite (len: 68)
+All Options:
+  A: Growing plant tree roots penetrate rock joints, exerting mechanical pressure that splits the rock (len: 97) [CORRECT]
+  B: Solar heat directly decomposes quartz crystals into feldspar (len: 60)
+  C: Atmospheric nitrogen dissolves rock minerals into gaseous vapours (len: 65)
+  D: Rainwater evaporates instantaneously upon contacting igneous granite (len: 68) [TARGET]
+
+ID: Q_SS3_GEO_009
+Question: The downslope movement of weathered soil, regolith, and rock debris under the direct influence of gravity is termed:
+Correct [D]: Mass movement (mass wasting) (len: 28)
+Target Distractor [B]: Hydraulic lifting (len: 17)
+All Options:
+  A: Isostatic rebound (len: 17)
+  B: Hydraulic lifting (len: 17) [TARGET]
+  C: Tectonic drift (len: 14)
+  D: Mass movement (mass wasting) (len: 28) [CORRECT]
+
+ID: Q_SS3_GEO_012
+Question: Which human activity substantially increases the frequency and severity of destructive landslides in mountainous terrains?
+Correct [A]: Deforestation and excavation of slope toes for road and residential construction (len: 80)
+Target Distractor [D]: Building stone retaining walls at the base of slopes (len: 52)
+All Options:
+  A: Deforestation and excavation of slope toes for road and residential construction (len: 80) [CORRECT]
+  B: Planting deep-rooted terraced contour vegetation (len: 48)
+  C: Installing underground perforated drainage channels (len: 51)
+  D: Building stone retaining walls at the base of slopes (len: 52) [TARGET]
+
+ID: Q_SS3_GEO_013
+Question: The primary greenhouse gas emitted into the atmosphere by human combustion of fossil fuels (coal, petroleum, gas) is:
+Correct [C]: Carbon dioxide (CO2) (len: 20)
+Target Distractor [D]: Hydrogen (H2) (len: 13)
+All Options:
+  A: Oxygen (O2) (len: 11)
+  B: Argon (Ar) (len: 10)
+  C: Carbon dioxide (CO2) (len: 20) [CORRECT]
+  D: Hydrogen (H2) (len: 13) [TARGET]
+
+ID: Q_SS3_GEO_014
+Question: How does the enhanced greenhouse effect lead to a rise in global sea levels?
+Correct [B]: Melting of polar ice sheets and thermal expansion of seawater as temperatures rise (len: 82)
+Target Distractor [D]: Accumulation of volcanic dust particles on ocean floors (len: 55)
+All Options:
+  A: Decreasing oceanic evaporation rates across the equator (len: 55)
+  B: Melting of polar ice sheets and thermal expansion of seawater as temperatures rise (len: 82) [CORRECT]
+  C: Subduction of underwater tectonic mid-ocean ridges (len: 50)
+  D: Accumulation of volcanic dust particles on ocean floors (len: 55) [TARGET]
+
+ID: Q_SS3_GEO_015
+Question: A severe ecological consequence of climate change observed in the semi-arid Sahel region of Northern Nigeria is:
+Correct [B]: Accelerated desertification, severe droughts, and the shrinking of Lake Chad (len: 76)
+Target Distractor [C]: Year-round formation of mountain glaciers on the Jos Plateau (len: 60)
+All Options:
+  A: Permanent expansion of dense tropical mangrove swamps (len: 53)
+  B: Accelerated desertification, severe droughts, and the shrinking of Lake Chad (len: 76) [CORRECT]
+  C: Year-round formation of mountain glaciers on the Jos Plateau (len: 60) [TARGET]
+  D: Doubling of winter snowfall in Kano and Katsina (len: 47)
+
+ID: Q_SS3_GEO_019
+Question: A fundamental achievement of ECOWAS in promoting economic integration among member states is the:
+Correct [D]: Protocol on the Free Movement of Persons, Goods, and the Right of Residence and Establishment (len: 93)
+Target Distractor [A]: Creation of an exclusive single mega-airline for the region (len: 59)
+All Options:
+  A: Creation of an exclusive single mega-airline for the region (len: 59) [TARGET]
+  B: Complete unification of all national languages into French (len: 58)
+  C: Abolition of all national constitutions across West Africa (len: 58)
+  D: Protocol on the Free Movement of Persons, Goods, and the Right of Residence and Establishment (len: 93) [CORRECT]
+
+ID: Q_SS3_GEO_020
+Question: Which of the following remains a major obstacle hampering intra-regional trade within the ECOWAS sub-region?
+Correct [C]: Multiplicity of national currencies, poor road links, and non-tariff border barriers (len: 84)
+Target Distractor [A]: Severe global shortage of agricultural cocoa and groundnuts (len: 59)
+All Options:
+  A: Severe global shortage of agricultural cocoa and groundnuts (len: 59) [TARGET]
+  B: Complete absence of seaports along the Atlantic coastline (len: 57)
+  C: Multiplicity of national currencies, poor road links, and non-tariff border barriers (len: 84) [CORRECT]
+  D: Excessive uniform industrial production across all states (len: 57)
+
+==================== Economics (12) ====================
+
+ID: Q_SS3_ECO_001
+Question: The group of economies collectively known as the 'Asian Tigers' that achieved phenomenal industrial growth between 1960 and 1990 comprises:
+Correct [A]: Hong Kong, Singapore, South Korea, and Taiwan (len: 45)
+Target Distractor [B]: India, Pakistan, Bangladesh, and Sri Lanka (len: 42)
+All Options:
+  A: Hong Kong, Singapore, South Korea, and Taiwan (len: 45) [CORRECT]
+  B: India, Pakistan, Bangladesh, and Sri Lanka (len: 42) [TARGET]
+  C: Russia, China, Mongolia, and North Korea (len: 40)
+  D: Iran, Iraq, Saudi Arabia, and Kuwait (len: 36)
+
+ID: Q_SS3_ECO_003
+Question: How did post-World War II Japan achieve economic superpower status despite having almost no domestic petroleum or mineral resources?
+Correct [B]: By investing heavily in human capital, technological innovation, and advanced manufacturing efficiency (len: 102)
+Target Distractor [A]: By borrowing foreign loans to fund consumer food imports (len: 56)
+All Options:
+  A: By borrowing foreign loans to fund consumer food imports (len: 56) [TARGET]
+  B: By investing heavily in human capital, technological innovation, and advanced manufacturing efficiency (len: 102) [CORRECT]
+  C: By annexing oilfields in South America (len: 38)
+  D: By abolishing universal primary and secondary education (len: 55)
+
+ID: Q_SS3_ECO_004
+Question: High domestic savings rates in the Asian Tigers contributed to rapid economic development by:
+Correct [C]: Providing cheap, domestic non-inflationary investment capital for factories, ports, and power plants (len: 100)
+Target Distractor [B]: Forcing commercial banks to store physical gold bullion in overseas vaults (len: 74)
+All Options:
+  A: Eliminating the need for tax revenue in government annual budgets (len: 65)
+  B: Forcing commercial banks to store physical gold bullion in overseas vaults (len: 74) [TARGET]
+  C: Providing cheap, domestic non-inflationary investment capital for factories, ports, and power plants (len: 100) [CORRECT]
+  D: Encouraging citizens to import luxury foreign automobiles (len: 57)
+
+ID: Q_SS3_ECO_005
+Question: What critical lesson can the Nigerian economy learn from the industrial development of Singapore?
+Correct [B]: Incorruptible public governance, ease of doing business, and world-class logistics infrastructure drive rapid economic growth (len: 125)
+Target Distractor [C]: Large territorial landmass is a compulsory requirement for industrialization (len: 76)
+All Options:
+  A: A nation must discover abundant crude oil before it can develop (len: 63)
+  B: Incorruptible public governance, ease of doing business, and world-class logistics infrastructure drive rapid economic growth (len: 125) [CORRECT]
+  C: Large territorial landmass is a compulsory requirement for industrialization (len: 76) [TARGET]
+  D: Foreign direct investment should be banned to protect local monopolies (len: 70)
+
+ID: Q_SS3_ECO_006
+Question: Economic development models in Western Europe and America demonstrate that sustained economic growth requires:
+Correct [A]: Strong institutional frameworks, security of property rights, and an independent rule of law (len: 92)
+Target Distractor [D]: Nationalizing all private foreign investments without compensation (len: 66)
+All Options:
+  A: Strong institutional frameworks, security of property rights, and an independent rule of law (len: 92) [CORRECT]
+  B: Frequent military takeovers of civilian governments (len: 51)
+  C: Subsidizing uncompetitive state-owned monopolies indefinitely (len: 61)
+  D: Nationalizing all private foreign investments without compensation (len: 66) [TARGET]
+
+ID: Q_SS3_ECO_007
+Question: Unlike Nigeria's historical reliance on primary raw crude oil exports, the Asian Tigers emphasized:
+Correct [D]: Value addition through high-technology secondary and tertiary manufacturing (len: 75)
+Target Distractor [C]: Relying on foreign humanitarian aid grants for capital budget funding (len: 69)
+All Options:
+  A: Banning the study of science and engineering in national universities (len: 69)
+  B: Exporting unprocessed minerals and agricultural raw materials only (len: 66)
+  C: Relying on foreign humanitarian aid grants for capital budget funding (len: 69) [TARGET]
+  D: Value addition through high-technology secondary and tertiary manufacturing (len: 75) [CORRECT]
+
+ID: Q_SS3_ECO_008
+Question: What role did government policy play in the rapid industrial rise of South Korea (e.g., through Chaebol conglomerates)?
+Correct [B]: The state provided targeted credit, tax incentives, and infrastructure to competitive export-oriented firms (len: 107)
+Target Distractor [C]: The government nationalized all family-owned manufacturing shops (len: 64)
+All Options:
+  A: The state strictly prohibited private business ownership (len: 56)
+  B: The state provided targeted credit, tax incentives, and infrastructure to competitive export-oriented firms (len: 107) [CORRECT]
+  C: The government nationalized all family-owned manufacturing shops (len: 64) [TARGET]
+  D: The military closed down all seaport export terminals (len: 53)
+
+ID: Q_SS3_ECO_009
+Question: Human capital development in economics refers to:
+Correct [A]: Investment in education, technical skills training, and healthcare to enhance workers' productive capacity (len: 106)
+Target Distractor [C]: Printing more paper currency to increase the physical money supply (len: 66)
+All Options:
+  A: Investment in education, technical skills training, and healthcare to enhance workers' productive capacity (len: 106) [CORRECT]
+  B: Purchasing heavy industrial machinery from overseas manufacturers (len: 65)
+  C: Printing more paper currency to increase the physical money supply (len: 66) [TARGET]
+  D: Constructing commercial office skyscrapers in city centres (len: 58)
+
+ID: Q_SS3_ECO_011
+Question: Why is public expenditure on primary and preventive healthcare considered an investment in human capital rather than mere consumption?
+Correct [A]: A healthy workforce reduces absenteeism, increases worker stamina, and enhances overall labor productivity (len: 106)
+Target Distractor [B]: Hospitals generate direct export royalty revenues for the central bank (len: 70)
+All Options:
+  A: A healthy workforce reduces absenteeism, increases worker stamina, and enhances overall labor productivity (len: 106) [CORRECT]
+  B: Hospitals generate direct export royalty revenues for the central bank (len: 70) [TARGET]
+  C: It eliminates the need for pharmaceutical manufacturing companies (len: 65)
+  D: It guarantees that all citizens live to be over one hundred years old (len: 69)
+
+ID: Q_SS3_ECO_012
+Question: In distinguishing between physical capital and human capital:
+Correct [D]: Physical capital consists of tangible tools and buildings, while human capital is embodied in human knowledge and health (len: 120)
+Target Distractor [B]: Physical capital appreciates with age while human capital never depreciates (len: 75)
+All Options:
+  A: Physical capital requires no maintenance or replacement (len: 55)
+  B: Physical capital appreciates with age while human capital never depreciates (len: 75) [TARGET]
+  C: Human capital can be mortgaged directly as bank collateral (len: 58)
+  D: Physical capital consists of tangible tools and buildings, while human capital is embodied in human knowledge and health (len: 120) [CORRECT]
+
+ID: Q_SS3_ECO_013
+Question: Crude petroleum was first discovered in commercial quantities in Nigeria in 1956 at:
+Correct [D]: Oloibiri (in present-day Bayelsa State) (len: 39)
+Target Distractor [A]: Eket (in Akwa Ibom State) (len: 25)
+All Options:
+  A: Eket (in Akwa Ibom State) (len: 25) [TARGET]
+  B: Warri (in Delta State) (len: 22)
+  C: Bonny (in Rivers State) (len: 23)
+  D: Oloibiri (in present-day Bayelsa State) (len: 39) [CORRECT]
+
+ID: Q_SS3_ECO_015
+Question: In the petroleum industry, the 'upstream sector' refers specifically to:
+Correct [C]: Exploration, drilling, and crude oil extraction activities (len: 58)
+Target Distractor [B]: Retail sale of petrol (PMS) at municipal filling stations (len: 57)
+All Options:
+  A: Petrochemical plastic packaging manufacturing (len: 45)
+  B: Retail sale of petrol (PMS) at municipal filling stations (len: 57) [TARGET]
+  C: Exploration, drilling, and crude oil extraction activities (len: 58) [CORRECT]
+  D: Haulage of kerosene in road tanker trucks (len: 41)
+
+==================== Financial Accounting (13) ====================
+
+ID: Q_SS3_ACC_002
+Question: The document sent by a consignor to the consignee stating the quantity, description, and estimated price of goods forwarded is a:
+Correct [A]: Pro-forma invoice (len: 17)
+Target Distractor [B]: Account Sales (len: 13)
+All Options:
+  A: Pro-forma invoice (len: 17) [CORRECT]
+  B: Account Sales (len: 13) [TARGET]
+  C: Credit note (len: 11)
+  D: Debit note (len: 10)
+
+ID: Q_SS3_ACC_003
+Question: An extra commission paid by a consignor to a consignee who guarantees to bear the risk of bad debts on credit sales is called:
+Correct [A]: Del credere commission (len: 22)
+Target Distractor [C]: Overriding commission (len: 21)
+All Options:
+  A: Del credere commission (len: 22) [CORRECT]
+  B: Brokerage allowance (len: 19)
+  C: Overriding commission (len: 21) [TARGET]
+  D: Cash discount (len: 13)
+
+ID: Q_SS3_ACC_005
+Question: A fundamental difference between a consignment transaction and an outright sale of goods is that in a consignment:
+Correct [D]: Ownership (title) of the goods remains with the consignor until the goods are sold to third parties (len: 99)
+Target Distractor [C]: The consignee is personally liable to pay for all goods immediately upon receipt (len: 80)
+All Options:
+  A: The consignor cannot demand unsold goods back (len: 45)
+  B: Ownership transfers immediately upon dispatch of the goods from the warehouse (len: 77)
+  C: The consignee is personally liable to pay for all goods immediately upon receipt (len: 80) [TARGET]
+  D: Ownership (title) of the goods remains with the consignor until the goods are sold to third parties (len: 99) [CORRECT]
+
+ID: Q_SS3_ACC_008
+Question: How is the value of unsold consignment stock calculated at the close of an accounting period?
+Correct [C]: Cost of unsold goods plus proportionate share of non-recurring consignor and consignee expenses (len: 95)
+Target Distractor [A]: Selling price of unsold goods plus all selling advertising expenses (len: 67)
+All Options:
+  A: Selling price of unsold goods plus all selling advertising expenses (len: 67) [TARGET]
+  B: Total original invoice price minus total cash received from sales (len: 65)
+  C: Cost of unsold goods plus proportionate share of non-recurring consignor and consignee expenses (len: 95) [CORRECT]
+  D: Cost of goods minus del credere commission deducted (len: 51)
+
+ID: Q_SS3_ACC_009
+Question: If a Consignment Account in the consignor's ledger shows total credit entries of N1,500,000 and total debit entries of N1,150,000, the difference of N350,000 represents:
+Correct [A]: Net profit on consignment transferred to Profit and Loss Account (len: 64)
+Target Distractor [B]: Net loss on consignment debited to Consignee Account (len: 52)
+All Options:
+  A: Net profit on consignment transferred to Profit and Loss Account (len: 64) [CORRECT]
+  B: Net loss on consignment debited to Consignee Account (len: 52) [TARGET]
+  C: Trade discount allowed to credit buyers (len: 39)
+  D: Balance of cash in transit (len: 26)
+
+ID: Q_SS3_ACC_010
+Question: At the end of the trading period, the balance on the 'Goods Sent on Consignment Account' in the consignor's ledger is transferred to the:
+Correct [A]: Trading Account (reducing cost of purchases) (len: 44)
+Target Distractor [B]: Balance Sheet under current liabilities (len: 39)
+All Options:
+  A: Trading Account (reducing cost of purchases) (len: 44) [CORRECT]
+  B: Balance Sheet under current liabilities (len: 39) [TARGET]
+  C: Consignee Personal Account (len: 26)
+  D: General Reserve Account (len: 23)
+
+ID: Q_SS3_ACC_011
+Question: A joint venture in financial accounting is best described as a:
+Correct [D]: Temporary partnership formed between two or more parties for a specific commercial project (len: 90)
+Target Distractor [B]: Permanent public limited liability company registered with CAC (len: 62)
+All Options:
+  A: Sole proprietorship operating through retail agents (len: 51)
+  B: Permanent public limited liability company registered with CAC (len: 62) [TARGET]
+  C: Statutory corporation established by an act of parliament (len: 57)
+  D: Temporary partnership formed between two or more parties for a specific commercial project (len: 90) [CORRECT]
+
+ID: Q_SS3_ACC_012
+Question: A major difference between a joint venture and a standard partnership is that a joint venture:
+Correct [B]: Automatically dissolves upon the completion of the specific venture without formal winding up (len: 93)
+Target Distractor [A]: Must register a permanent corporate business name with the Corporate Affairs Commission (len: 87)
+All Options:
+  A: Must register a permanent corporate business name with the Corporate Affairs Commission (len: 87) [TARGET]
+  B: Automatically dissolves upon the completion of the specific venture without formal winding up (len: 93) [CORRECT]
+  C: Never shares profits or losses among the participating venturers (len: 64)
+  D: Is prohibited by law from engaging in international import trade (len: 64)
+
+ID: Q_SS3_ACC_013
+Question: When venturers do not maintain a separate set of ledger books, a combined working account prepared to ascertain the overall venture profit or loss is the:
+Correct [A]: Memorandum Joint Venture Account (len: 32)
+Target Distractor [C]: Appropriation Account (len: 21)
+All Options:
+  A: Memorandum Joint Venture Account (len: 32) [CORRECT]
+  B: Realization Account (len: 19)
+  C: Appropriation Account (len: 21) [TARGET]
+  D: Revaluation Account (len: 19)
+
+ID: Q_SS3_ACC_014
+Question: In the books of co-venturer Audu, what is the entry to record goods supplied by Audu from his own business stock into the joint venture?
+Correct [A]: Debit Joint Venture with Bello Account and Credit Purchases Account (len: 67)
+Target Distractor [D]: Debit Bello Personal Account and Credit Inventory Account (len: 57)
+All Options:
+  A: Debit Joint Venture with Bello Account and Credit Purchases Account (len: 67) [CORRECT]
+  B: Debit Purchases Account and Credit Sales Account (len: 48)
+  C: Debit Bank Account and Credit Joint Venture Account (len: 51)
+  D: Debit Bello Personal Account and Credit Inventory Account (len: 57) [TARGET]
+
+ID: Q_SS3_ACC_017
+Question: The document issued by an architect or supervising civil engineer verifying the monetary value of contract work completed to date is the:
+Correct [C]: Architect's Certificate (or Work Certified) (len: 43)
+Target Distractor [B]: Bill of Quantities (len: 18)
+All Options:
+  A: Tender quotation (len: 16)
+  B: Bill of Quantities (len: 18) [TARGET]
+  C: Architect's Certificate (or Work Certified) (len: 43) [CORRECT]
+  D: Waybill receipt (len: 15)
+
+ID: Q_SS3_ACC_020
+Question: Why do contract accounting rules recognize only a prudent fraction of notional profit into the Profit and Loss Account for uncompleted long-term contracts?
+Correct [C]: To adhere to the prudence concept and guard against future cost overruns or unforeseen contract losses (len: 102)
+Target Distractor [A]: To ensure that contract workers receive lower monthly salaries (len: 62)
+All Options:
+  A: To ensure that contract workers receive lower monthly salaries (len: 62) [TARGET]
+  B: To minimize local municipal water utility tariffs (len: 49)
+  C: To adhere to the prudence concept and guard against future cost overruns or unforeseen contract losses (len: 102) [CORRECT]
+  D: To avoid declaring business ownership to the tax authorities (len: 60)
+
+ID: Q_SS3_ACC_021
+Question: The primary objective of preparing Departmental Accounts in a large retail business is to:
+Correct [D]: Ascertain the individual trading results and profitability of each department (len: 77)
+Target Distractor [B]: Calculate the personal income tax of all departmental store cashiers (len: 68)
+All Options:
+  A: Combine all business revenue directly with the national treasury (len: 64)
+  B: Calculate the personal income tax of all departmental store cashiers (len: 68) [TARGET]
+  C: Eliminate the need for end-of-year physical stocktaking (len: 55)
+  D: Ascertain the individual trading results and profitability of each department (len: 77) [CORRECT]
+
+==================== Commerce (14) ====================
+
+ID: Q_SS3_COM_003
+Question: How did the Nigerian Enterprises Promotion Acts (Indigenization Decrees) of 1972 and 1977 accelerate the growth of the Nigerian capital market?
+Correct [A]: By compelling foreign-owned companies to offer equity shares to the Nigerian public on the stock exchange (len: 105)
+Target Distractor [C]: By prohibiting private corporations from selling shares to the public (len: 69)
+All Options:
+  A: By compelling foreign-owned companies to offer equity shares to the Nigerian public on the stock exchange (len: 105) [CORRECT]
+  B: By closing down all foreign embassies and banks in Lagos (len: 56)
+  C: By prohibiting private corporations from selling shares to the public (len: 69) [TARGET]
+  D: By abolishing all corporate dividend payouts (len: 44)
+
+ID: Q_SS3_COM_004
+Question: The apex government regulatory body established by law to oversee, regulate, and protect investors in the Nigerian capital market is the:
+Correct [B]: Securities and Exchange Commission (SEC) (len: 40)
+Target Distractor [C]: Corporate Affairs Commission (CAC) (len: 34)
+All Options:
+  A: Central Bank of Nigeria (CBN) (len: 29)
+  B: Securities and Exchange Commission (SEC) (len: 40) [CORRECT]
+  C: Corporate Affairs Commission (CAC) (len: 34) [TARGET]
+  D: Nigeria Customs Service (NCS) (len: 29)
+
+ID: Q_SS3_COM_007
+Question: In stock market terminology, a 'Stag' is a speculator who:
+Correct [B]: Applies for new shares in an Initial Public Offering (IPO) intending to sell immediately at a premium when trading begins (len: 121)
+Target Distractor [A]: Sells borrowed shares hoping to buy them back after a severe market crash (len: 73)
+All Options:
+  A: Sells borrowed shares hoping to buy them back after a severe market crash (len: 73) [TARGET]
+  B: Applies for new shares in an Initial Public Offering (IPO) intending to sell immediately at a premium when trading begins (len: 121) [CORRECT]
+  C: Acts exclusively as a licensed stockbroker for government bonds (len: 63)
+  D: Underwrites bank loans for failing industrial firms (len: 51)
+
+ID: Q_SS3_COM_009
+Question: The Second Tier Securities Market (SSM) was established by the Nigerian Stock Exchange in 1985 to assist:
+Correct [D]: Small and medium-scale indigenous enterprises (SMEs) to raise long-term capital (len: 79)
+Target Distractor [C]: Foreign commercial banks to open overseas offshore branches (len: 59)
+All Options:
+  A: State governments to borrow money from the IMF (len: 46)
+  B: Multinational oil companies to avoid corporate taxes (len: 52)
+  C: Foreign commercial banks to open overseas offshore branches (len: 59) [TARGET]
+  D: Small and medium-scale indigenous enterprises (SMEs) to raise long-term capital (len: 79) [CORRECT]
+
+ID: Q_SS3_COM_010
+Question: A key relaxation of listing rules granted to companies seeking admission into the Second Tier Securities Market is that:
+Correct [C]: They require a shorter trading track record (3 years instead of 5 years) and lower paid-up capital (len: 98)
+Target Distractor [D]: They can refuse to pay dividends to their shareholders permanently (len: 66)
+All Options:
+  A: They are allowed to issue shares without registering with the SEC (len: 65)
+  B: They are completely exempt from publishing annual audited accounts (len: 66)
+  C: They require a shorter trading track record (3 years instead of 5 years) and lower paid-up capital (len: 98) [CORRECT]
+  D: They can refuse to pay dividends to their shareholders permanently (len: 66) [TARGET]
+
+ID: Q_SS3_COM_012
+Question: Which of the following is a major benefit that an indigenous Nigerian company derives from listing on the SSM?
+Correct [B]: Enhanced corporate prestige, increased access to public equity capital, and improved liquidity for shares (len: 105)
+Target Distractor [A]: Automatic legal immunity from all commercial lawsuits (len: 53)
+All Options:
+  A: Automatic legal immunity from all commercial lawsuits (len: 53) [TARGET]
+  B: Enhanced corporate prestige, increased access to public equity capital, and improved liquidity for shares (len: 105) [CORRECT]
+  C: Exemption from paying import tariffs at seaports (len: 48)
+  D: Free supply of electricity from the national grid (len: 49)
+
+ID: Q_SS3_COM_013
+Question: What happens to a successful company listed on the Second Tier Securities Market that expands and meets all Main Board requirements?
+Correct [C]: It can be elevated (graduated) to the First Tier (Main Board) of the stock exchange (len: 83)
+Target Distractor [A]: It is taken over compulsorily by the Federal Ministry of Commerce (len: 65)
+All Options:
+  A: It is taken over compulsorily by the Federal Ministry of Commerce (len: 65) [TARGET]
+  B: It is immediately liquidated and its assets auctioned (len: 53)
+  C: It can be elevated (graduated) to the First Tier (Main Board) of the stock exchange (len: 83) [CORRECT]
+  D: It loses its legal corporate status (len: 35)
+
+ID: Q_SS3_COM_014
+Question: Trading in shares of companies listed on the SSM is conducted by:
+Correct [B]: Licensed dealing member stockbrokers on the trading floor/engine of the exchange (len: 80)
+Target Distractor [A]: Municipal tax revenue collectors at street markets (len: 50)
+All Options:
+  A: Municipal tax revenue collectors at street markets (len: 50) [TARGET]
+  B: Licensed dealing member stockbrokers on the trading floor/engine of the exchange (len: 80) [CORRECT]
+  C: Traditional palace messengers (len: 29)
+  D: Commercial commercial bus drivers at motor parks (len: 48)
+
+ID: Q_SS3_COM_015
+Question: A major challenge that historically limited the number of indigenous Nigerian businesses listing on the SSM was the:
+Correct [D]: Reluctance of sole and family business founders to dilute ownership control and disclose financial records (len: 106)
+Target Distractor [B]: Complete absence of commercial investors willing to buy shares (len: 62)
+All Options:
+  A: Requirement that all shares must be traded in British Pounds (len: 60)
+  B: Complete absence of commercial investors willing to buy shares (len: 62) [TARGET]
+  C: Statutory prohibition of private enterprise in Nigeria (len: 54)
+  D: Reluctance of sole and family business founders to dilute ownership control and disclose financial records (len: 106) [CORRECT]
+
+ID: Q_SS3_COM_016
+Question: In contrasting the First Tier (Main Board) with the Second Tier Securities Market (SSM), the Main Board requires:
+Correct [C]: Higher minimum share capital, 5 years audited accounts, and at least 20% public float (len: 85)
+Target Distractor [D]: Trading exclusively in foreign international currencies (len: 55)
+All Options:
+  A: A maximum of only five individual shareholders (len: 46)
+  B: Lower financial standards and no audited records (len: 48)
+  C: Higher minimum share capital, 5 years audited accounts, and at least 20% public float (len: 85) [CORRECT]
+  D: Trading exclusively in foreign international currencies (len: 55) [TARGET]
+
+ID: Q_SS3_COM_017
+Question: Which regional trade agreement established in 1975 seeks to eliminate trade barriers and promote economic union in West Africa?
+Correct [A]: ECOWAS (Economic Community of West African States) (len: 50)
+Target Distractor [D]: ASEAN (len: 5)
+All Options:
+  A: ECOWAS (Economic Community of West African States) (len: 50) [CORRECT]
+  B: OPEC (len: 4)
+  C: NAFTA (len: 5)
+  D: ASEAN (len: 5) [TARGET]
+
+ID: Q_SS3_COM_019
+Question: The ECOWAS Trade Liberalization Scheme (ETLS) was introduced primarily to:
+Correct [B]: Allow originating goods and industrial products to move duty-free and quota-free across West Africa (len: 99)
+Target Distractor [C]: Ban commercial passenger road transport between Nigeria and Benin Republic (len: 74)
+All Options:
+  A: Impose prohibitive tariffs on agricultural trade between member states (len: 70)
+  B: Allow originating goods and industrial products to move duty-free and quota-free across West Africa (len: 99) [CORRECT]
+  C: Ban commercial passenger road transport between Nigeria and Benin Republic (len: 74) [TARGET]
+  D: Nationalize all foreign maritime shipping ports (len: 47)
+
+ID: Q_SS3_COM_020
+Question: A major economic hurdle confronting full monetary union and the launch of the proposed single West African currency (Eco) is:
+Correct [C]: Divergent national macroeconomic inflation rates, fiscal deficit levels, and external reserve variations (len: 104)
+Target Distractor [B]: Complete refusal of member citizens to engage in regional trade (len: 63)
+All Options:
+  A: Total lack of electronic banking technology in West Africa (len: 58)
+  B: Complete refusal of member citizens to engage in regional trade (len: 63) [TARGET]
+  C: Divergent national macroeconomic inflation rates, fiscal deficit levels, and external reserve variations (len: 104) [CORRECT]
+  D: Prohibition of currency exchange by the World Bank (len: 50)
+
+ID: Q_SS3_COM_021
+Question: A contract in commercial law is defined as:
+Correct [D]: An agreement between two or more competent parties that creates legally binding obligations enforceable by law (len: 110)
+Target Distractor [A]: An administrative order issued by a commercial trade union (len: 58)
+All Options:
+  A: An administrative order issued by a commercial trade union (len: 58) [TARGET]
+  B: A casual social promise made among family members at home (len: 57)
+  C: An informal friendly chat between trading competitors (len: 53)
+  D: An agreement between two or more competent parties that creates legally binding obligations enforceable by law (len: 110) [CORRECT]
+
+==================== Marketing (14) ====================
+
+ID: Q_SS3_MKT_001
+Question: International marketing involves:
+Correct [D]: Designing, pricing, promoting, and directing the flow of goods and services to consumers across national borders (len: 112)
+Target Distractor [B]: Selling agricultural produce exclusively at rural village weekly markets (len: 72)
+All Options:
+  A: Prohibiting foreign consumers from purchasing locally manufactured items (len: 72)
+  B: Selling agricultural produce exclusively at rural village weekly markets (len: 72) [TARGET]
+  C: Limiting product distribution strictly to state capitals within Nigeria (len: 71)
+  D: Designing, pricing, promoting, and directing the flow of goods and services to consumers across national borders (len: 112) [CORRECT]
+
+ID: Q_SS3_MKT_002
+Question: A primary driving reason why manufacturing businesses expand into international markets is to:
+Correct [A]: Overcome domestic market saturation and achieve larger global sales turnover (len: 76)
+Target Distractor [C]: Ensure that local domestic buyers cannot access their products (len: 62)
+All Options:
+  A: Overcome domestic market saturation and achieve larger global sales turnover (len: 76) [CORRECT]
+  B: Pay multiple foreign fines to international regulatory bodies (len: 61)
+  C: Ensure that local domestic buyers cannot access their products (len: 62) [TARGET]
+  D: Increase shipping loss overheads indefinitely (len: 45)
+
+ID: Q_SS3_MKT_004
+Question: Which environmental factor must international marketers analyze that does not typically exist in purely domestic marketing?
+Correct [A]: Foreign exchange currency volatility, international trade tariffs, and diverse cultural values (len: 94)
+Target Distractor [B]: Internal retail shelf arrangements in grocery shops (len: 51)
+All Options:
+  A: Foreign exchange currency volatility, international trade tariffs, and diverse cultural values (len: 94) [CORRECT]
+  B: Internal retail shelf arrangements in grocery shops (len: 51) [TARGET]
+  C: Delivery van engine horsepower ratings (len: 38)
+  D: Warehouse cleaning schedules (len: 28)
+
+ID: Q_SS3_MKT_005
+Question: How does engaging in international marketing directly benefit the national economy of Nigeria?
+Correct [C]: It generates valuable foreign exchange reserves and diversifies national export revenues (len: 88)
+Target Distractor [B]: It eliminates the need for domestic banks to maintain cash balances (len: 67)
+All Options:
+  A: It closes down domestic ports and road networks (len: 47)
+  B: It eliminates the need for domestic banks to maintain cash balances (len: 67) [TARGET]
+  C: It generates valuable foreign exchange reserves and diversifies national export revenues (len: 88) [CORRECT]
+  D: It encourages local citizens to stop producing staple food crops (len: 64)
+
+ID: Q_SS3_MKT_006
+Question: At the firm level, international marketing enables manufacturing companies to achieve economies of scale by:
+Correct [C]: Expanding production volumes to serve global demand, thereby lowering average cost per unit (len: 91)
+Target Distractor [B]: Hiring fewer factory workers while doubling administrative overheads (len: 68)
+All Options:
+  A: Discarding surplus finished products into the ocean (len: 51)
+  B: Hiring fewer factory workers while doubling administrative overheads (len: 68) [TARGET]
+  C: Expanding production volumes to serve global demand, thereby lowering average cost per unit (len: 91) [CORRECT]
+  D: Renting expensive foreign offices in every world city (len: 53)
+
+ID: Q_SS3_MKT_007
+Question: How can entering the international market help extend the life cycle of a product facing maturity or decline in its home market?
+Correct [B]: By introducing the product to developing overseas markets where demand is in its early growth stage (len: 99)
+Target Distractor [A]: By changing the chemical formulation to make it unsafe for consumers (len: 68)
+All Options:
+  A: By changing the chemical formulation to make it unsafe for consumers (len: 68) [TARGET]
+  B: By introducing the product to developing overseas markets where demand is in its early growth stage (len: 99) [CORRECT]
+  C: By doubling domestic retail prices to force buyers away (len: 55)
+  D: By halting all factory manufacturing immediately (len: 48)
+
+ID: Q_SS3_MKT_008
+Question: A domestic market differs fundamentally from an international market in that domestic marketing:
+Correct [C]: Operates within a single legal, political, monetary, and cultural environment (len: 77)
+Target Distractor [B]: Requires documentation through international consular letters of credit (len: 71)
+All Options:
+  A: Is subject to maritime high-seas pirate insurance laws (len: 54)
+  B: Requires documentation through international consular letters of credit (len: 71) [TARGET]
+  C: Operates within a single legal, political, monetary, and cultural environment (len: 77) [CORRECT]
+  D: Can only accept payment in gold bullion bars (len: 44)
+
+ID: Q_SS3_MKT_010
+Question: A financial commitment issued by a buyer's bank guaranteeing that payment will be made to an overseas exporter upon presentation of specified shipping documents is a:
+Correct [A]: Letter of Credit (L/C) (len: 22)
+Target Distractor [C]: Credit Card Voucher (len: 19)
+All Options:
+  A: Letter of Credit (L/C) (len: 22) [CORRECT]
+  B: Promissory Bond (len: 15)
+  C: Credit Card Voucher (len: 19) [TARGET]
+  D: Blank Cheque (len: 12)
+
+ID: Q_SS3_MKT_011
+Question: Which specialized federal agency in Nigeria is charged with promoting and facilitating the export of non-oil commodities?
+Correct [C]: NEPC (Nigerian Export Promotion Council) (len: 40)
+Target Distractor [D]: NUPRC (len: 5)
+All Options:
+  A: NDLEA (len: 5)
+  B: NEMA (len: 4)
+  C: NEPC (Nigerian Export Promotion Council) (len: 40) [CORRECT]
+  D: NUPRC (len: 5) [TARGET]
+
+ID: Q_SS3_MKT_012
+Question: In international trade logistics, the price quotation term 'CIF' (Cost, Insurance, and Freight) means that:
+Correct [D]: The seller pays the cost of the goods, marine transit insurance, and freight shipping charges to the destination port (len: 117)
+Target Distractor [B]: The buyer assumes all transportation and insurance costs starting from the seller's factory gate (len: 96)
+All Options:
+  A: The cargo must be paid for in cash on delivery at the seller's warehouse (len: 72)
+  B: The buyer assumes all transportation and insurance costs starting from the seller's factory gate (len: 96) [TARGET]
+  C: The goods are shipped without transit insurance coverage (len: 56)
+  D: The seller pays the cost of the goods, marine transit insurance, and freight shipping charges to the destination port (len: 117) [CORRECT]
+
+ID: Q_SS3_MKT_015
+Question: Spreading sales operations across several international country markets helps a commercial company mitigate risk by:
+Correct [D]: Ensuring that an economic recession in one country is balanced by profitable sales in another (len: 93)
+Target Distractor [C]: Allowing the firm to evade international trademark copyright laws (len: 65)
+All Options:
+  A: Ensuring that the company pays zero taxes worldwide (len: 51)
+  B: Eliminating all marketing and advertising budgets (len: 49)
+  C: Allowing the firm to evade international trademark copyright laws (len: 65) [TARGET]
+  D: Ensuring that an economic recession in one country is balanced by profitable sales in another (len: 93) [CORRECT]
+
+ID: Q_SS3_MKT_016
+Question: Before deciding to enter a wider foreign market, a marketing management team must perform PESTLE analysis, which examines:
+Correct [C]: Political, Economic, Social, Technological, Legal, and Environmental factors (len: 76)
+Target Distractor [A]: Personnel, Equipment, Salinity, Transport, Location, and Electricity (len: 68)
+All Options:
+  A: Personnel, Equipment, Salinity, Transport, Location, and Electricity (len: 68) [TARGET]
+  B: Packaging, Exporting, Shipping, Taxation, Labeling, and Enterprise (len: 66)
+  C: Political, Economic, Social, Technological, Legal, and Environmental factors (len: 76) [CORRECT]
+  D: Pricing, Estimation, Sales, Tracking, Loyalty, and Earnings (len: 59)
+
+ID: Q_SS3_MKT_017
+Question: A prominent monetary feature of international marketing that distinguishes it from domestic marketing is:
+Correct [D]: Transactions involve multiple foreign currencies with fluctuating exchange rates (len: 80)
+Target Distractor [C]: The use of cowrie shells as the sole acceptable legal tender (len: 60)
+All Options:
+  A: All goods must be given out for free without payment (len: 52)
+  B: Complete absence of commercial retail banks (len: 43)
+  C: The use of cowrie shells as the sole acceptable legal tender (len: 60) [TARGET]
+  D: Transactions involve multiple foreign currencies with fluctuating exchange rates (len: 80) [CORRECT]
+
+ID: Q_SS3_MKT_019
+Question: Non-tariff barriers that impede international trade include:
+Correct [B]: Import quotas, complex customs clearance documentation, and strict technical product standards (len: 94)
+Target Distractor [D]: Installation of submarine fibre-optic broadband cables (len: 54)
+All Options:
+  A: Universal adoption of the English language worldwide (len: 52)
+  B: Import quotas, complex customs clearance documentation, and strict technical product standards (len: 94) [CORRECT]
+  C: Construction of modern container seaport terminals (len: 50)
+  D: Installation of submarine fibre-optic broadband cables (len: 54) [TARGET]
+
+==================== Digital Technologies (8) ====================
+
+ID: Q_SS3_DGT_005
+Question: In computer programming, a self-contained block of reusable code designed to perform a specific task and optionally return a value is a:
+Correct [D]: Function (or subroutine) (len: 24)
+Target Distractor [A]: Source indentation (len: 18)
+All Options:
+  A: Source indentation (len: 18) [TARGET]
+  B: Global comment (len: 14)
+  C: Compilation error (len: 17)
+  D: Function (or subroutine) (len: 24) [CORRECT]
+
+ID: Q_SS3_DGT_007
+Question: In modular programming, the difference between 'passing by value' and 'passing by reference' when invoking a function is that:
+Correct [D]: Passing by value sends a copy of the variable, while passing by reference passes the memory address allowing changes to the original variable (len: 141)
+Target Distractor [C]: Passing by reference causes an immediate system memory crash (len: 60)
+All Options:
+  A: Passing by value requires internet connection to execute (len: 56)
+  B: Passing by value converts the variable into a string (len: 52)
+  C: Passing by reference causes an immediate system memory crash (len: 60) [TARGET]
+  D: Passing by value sends a copy of the variable, while passing by reference passes the memory address allowing changes to the original variable (len: 141) [CORRECT]
+
+ID: Q_SS3_DGT_010
+Question: The OOP mechanism that bundles data and methods together inside a class while restricting direct outside access to internal object state is:
+Correct [A]: Encapsulation (len: 13)
+Target Distractor [C]: Compilation (len: 11)
+All Options:
+  A: Encapsulation (len: 13) [CORRECT]
+  B: Inheritance (len: 11)
+  C: Compilation (len: 11) [TARGET]
+  D: Iteration (len: 9)
+
+ID: Q_SS3_DGT_012
+Question: Polymorphism in Object-Oriented Programming allows:
+Correct [A]: Different classes to implement methods with the same name, responding appropriately according to their specific object type (len: 123)
+Target Distractor [D]: Hardware RAM to retain data permanently after power outage (len: 58)
+All Options:
+  A: Different classes to implement methods with the same name, responding appropriately according to their specific object type (len: 123) [CORRECT]
+  B: A computer to run without installing an operating system (len: 56)
+  C: All software programs to compile without syntax checking (len: 56)
+  D: Hardware RAM to retain data permanently after power outage (len: 58) [TARGET]
+
+ID: Q_SS3_DGT_013
+Question: The very first phase in the classical Software Development Life Cycle (SDLC) is:
+Correct [B]: Requirement gathering and analysis (len: 34)
+Target Distractor [A]: Source code writing (coding) (len: 28)
+All Options:
+  A: Source code writing (coding) (len: 28) [TARGET]
+  B: Requirement gathering and analysis (len: 34) [CORRECT]
+  C: User acceptance testing (len: 23)
+  D: Software retirement (len: 19)
+
+ID: Q_SS3_DGT_015
+Question: In modern software engineering, the Agile methodology is favored over the Waterfall model primarily because Agile:
+Correct [D]: Delivers software in short iterative sprints, adapting rapidly to changing user requirements (len: 92)
+Target Distractor [A]: Guarantees that no errors or bugs will ever exist in the program (len: 64)
+All Options:
+  A: Guarantees that no errors or bugs will ever exist in the program (len: 64) [TARGET]
+  B: Eliminates all software testing and debugging stages (len: 52)
+  C: Does not require human software programmers to write code (len: 57)
+  D: Delivers software in short iterative sprints, adapting rapidly to changing user requirements (len: 92) [CORRECT]
+
+ID: Q_SS3_DGT_018
+Question: Which network protocol automatically assigns dynamic IP addresses and network configuration settings to devices connected to a network?
+Correct [C]: DHCP (Dynamic Host Configuration Protocol) (len: 42)
+Target Distractor [D]: SMTP (len: 4)
+All Options:
+  A: FTP (len: 3)
+  B: DNS (len: 3)
+  C: DHCP (Dynamic Host Configuration Protocol) (len: 42) [CORRECT]
+  D: SMTP (len: 4) [TARGET]
+
+ID: Q_SS3_DGT_019
+Question: The primary advantage of IPv6 (128-bit address space) over IPv4 (32-bit address space) is that IPv6:
+Correct [A]: Provides an astronomically larger pool of unique IP addresses to accommodate billions of connected devices (len: 106)
+Target Distractor [B]: Eliminates the need for physical network cabling entirely (len: 57)
+All Options:
+  A: Provides an astronomically larger pool of unique IP addresses to accommodate billions of connected devices (len: 106) [CORRECT]
+  B: Eliminates the need for physical network cabling entirely (len: 57) [TARGET]
+  C: Increases computer CPU clock speeds automatically (len: 49)
+  D: Makes all internet passwords unnecessary (len: 40)

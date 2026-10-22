@@ -1,0 +1,1074 @@
+{
+  "Physics": [
+    {
+      "id": "Q_SS1_PHY_001",
+      "question_text": "Which of the following is a fundamental SI physical quantity?",
+      "correct_option": "A",
+      "correct_text": "Thermodynamic temperature",
+      "target_dist_key": "B",
+      "target_dist_text": "Velocity",
+      "all_options": {
+        "A": "Thermodynamic temperature",
+        "B": "Velocity",
+        "C": "Force",
+        "D": "Work"
+      }
+    },
+    {
+      "id": "Q_SS1_PHY_005",
+      "question_text": "Which measuring instrument is most suitable for accurately measuring the external diameter of a thin copper wire?",
+      "correct_option": "A",
+      "correct_text": "Micrometer screw gauge",
+      "target_dist_key": "B",
+      "target_dist_text": "Vernier calipers",
+      "all_options": {
+        "A": "Micrometer screw gauge",
+        "B": "Vernier calipers",
+        "C": "Metre rule",
+        "D": "Surveyor's tape"
+      }
+    }
+  ],
+  "Literature in English": [
+    {
+      "id": "Q_SS1_LIT_001",
+      "question_text": "Literature in English is fundamentally defined as:",
+      "correct_option": "C",
+      "correct_text": "A creative and artistic expression of human experiences through language",
+      "target_dist_key": "A",
+      "target_dist_text": "A collection of chemical and physical laboratory experiments",
+      "all_options": {
+        "A": "A collection of chemical and physical laboratory experiments",
+        "B": "A statistical compilation of national demographic indices",
+        "C": "A creative and artistic expression of human experiences through language",
+        "D": "A legal record of commercial property ownership contracts"
+      }
+    },
+    {
+      "id": "Q_SS1_LIT_003",
+      "question_text": "Which of the following is an educative and moral function of literature?",
+      "correct_option": "A",
+      "correct_text": "Instilling moral values and societal lessons in readers",
+      "target_dist_key": "D",
+      "target_dist_text": "Diagnosing clinical illnesses in hospital wards",
+      "all_options": {
+        "A": "Instilling moral values and societal lessons in readers",
+        "B": "Promoting financial stock trading techniques",
+        "C": "Regulating the monetary policy of central banks",
+        "D": "Diagnosing clinical illnesses in hospital wards"
+      }
+    }
+  ],
+  "Christian Religious Studies": [
+    {
+      "id": "Q_SS1_CRS_001",
+      "question_text": "Who hailed Jesus with the words: 'Behold the Lamb of God who takes away the sin of the world!' (John 1:29)?",
+      "correct_option": "A",
+      "correct_text": "John the Baptist",
+      "target_dist_key": "D",
+      "target_dist_text": "Pontius Pilate",
+      "all_options": {
+        "A": "John the Baptist",
+        "B": "Peter",
+        "C": "Nicodemus",
+        "D": "Pontius Pilate"
+      }
+    },
+    {
+      "id": "Q_SS1_CRS_002",
+      "question_text": "The title 'Lamb of God' portrays Jesus primarily as a:",
+      "correct_option": "A",
+      "correct_text": "Sacrificial offering for the redemption of humanity",
+      "target_dist_key": "D",
+      "target_dist_text": "Temple priest offering bulls and goats",
+      "all_options": {
+        "A": "Sacrificial offering for the redemption of humanity",
+        "B": "Political warrior against Rome",
+        "C": "Secular tax collector in Capernaum",
+        "D": "Temple priest offering bulls and goats"
+      }
+    },
+    {
+      "id": "Q_SS1_CRS_004",
+      "question_text": "How did Jesus describe the true Shepherd's entrance into the sheepfold in John 10?",
+      "correct_option": "D",
+      "correct_text": "He enters openly by the door and calls his sheep by name",
+      "target_dist_key": "C",
+      "target_dist_text": "He pays a ransom fee to the hireling guard",
+      "all_options": {
+        "A": "He climbs over the stone wall at midnight",
+        "B": "He drives the flock violently with whips",
+        "C": "He pays a ransom fee to the hireling guard",
+        "D": "He enters openly by the door and calls his sheep by name"
+      }
+    },
+    {
+      "id": "Q_SS1_CRS_007",
+      "question_text": "What does Jesus signify when He says: 'I have other sheep that are not of this fold; I must bring them also' (John 10:16)?",
+      "correct_option": "A",
+      "correct_text": "The inclusion of Gentiles into God's kingdom alongside Jewish believers",
+      "target_dist_key": "C",
+      "target_dist_text": "The breeding of new livestock varieties in Judea",
+      "all_options": {
+        "A": "The inclusion of Gentiles into God's kingdom alongside Jewish believers",
+        "B": "The migration of Galilean fishermen to Antioch",
+        "C": "The breeding of new livestock varieties in Judea",
+        "D": "The restoration of the ancient Davidic monarchy"
+      }
+    },
+    {
+      "id": "Q_SS1_CRS_008",
+      "question_text": "Why does Jesus say the Father loves Him regarding His life (John 10:17-18)?",
+      "correct_option": "C",
+      "correct_text": "Because He lays down His life willingly and has the power to take it up again",
+      "target_dist_key": "A",
+      "target_dist_text": "Because He builds magnificent stone synagogues in Jerusalem",
+      "all_options": {
+        "A": "Because He builds magnificent stone synagogues in Jerusalem",
+        "B": "Because He refuses to confront the religious authorities",
+        "C": "Because He lays down His life willingly and has the power to take it up again",
+        "D": "Because He avoids death by escaping to Phoenicia"
+      }
+    },
+    {
+      "id": "Q_SS1_CRS_009",
+      "question_text": "Jesus proclaimed: 'I am the light of the world. Whoever follows me will ______' (John 8:12):",
+      "correct_option": "B",
+      "correct_text": "Never walk in darkness, but will have the light of life",
+      "target_dist_key": "A",
+      "target_dist_text": "Become rich in material gold and silver",
+      "all_options": {
+        "A": "Become rich in material gold and silver",
+        "B": "Never walk in darkness, but will have the light of life",
+        "C": "Rule over the Roman Empire",
+        "D": "Be immune to physical fatigue"
+      }
+    },
+    {
+      "id": "Q_SS1_CRS_010",
+      "question_text": "In which Jewish festival was the illumination ceremony held that formed the background to Jesus' declaration as 'Light of the World'?",
+      "correct_option": "C",
+      "correct_text": "Feast of Tabernacles (Booths)",
+      "target_dist_key": "D",
+      "target_dist_text": "Feast of Purim",
+      "all_options": {
+        "A": "Pentecost",
+        "B": "Passover",
+        "C": "Feast of Tabernacles (Booths)",
+        "D": "Feast of Purim"
+      }
+    },
+    {
+      "id": "Q_SS1_CRS_011",
+      "question_text": "To demonstrate that He is the light of the world in John 9, what miraculous sign did Jesus perform?",
+      "correct_option": "A",
+      "correct_text": "He healed a man who had been blind from birth",
+      "target_dist_key": "C",
+      "target_dist_text": "He fed five thousand men with five loaves",
+      "all_options": {
+        "A": "He healed a man who had been blind from birth",
+        "B": "He calmed the tempest on Lake Galilee",
+        "C": "He fed five thousand men with five loaves",
+        "D": "He cursed the barren fig tree"
+      }
+    }
+  ],
+  "Citizenship and Heritage Studies": [
+    {
+      "id": "Q_SS1_CHS_001",
+      "question_text": "Citizenship is legally defined as:",
+      "correct_option": "B",
+      "correct_text": "The legal status and membership of an individual in a state, conferring rights and responsibilities",
+      "target_dist_key": "C",
+      "target_dist_text": "The ownership of industrial manufacturing companies within a nation",
+      "all_options": {
+        "A": "Temporary residency granted to tourists in a foreign country",
+        "B": "The legal status and membership of an individual in a state, conferring rights and responsibilities",
+        "C": "The ownership of industrial manufacturing companies within a nation",
+        "D": "Employment in the civil service of the federal government"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_002",
+      "question_text": "What is meant by a nation's 'heritage'?",
+      "correct_option": "A",
+      "correct_text": "The cultural, historical, natural, and artistic legacies inherited from past generations",
+      "target_dist_key": "D",
+      "target_dist_text": "Foreign bilateral loans obtained from global banks",
+      "all_options": {
+        "A": "The cultural, historical, natural, and artistic legacies inherited from past generations",
+        "B": "Imported consumer electronics sold in open markets",
+        "C": "The annual financial budget passed by parliament",
+        "D": "Foreign bilateral loans obtained from global banks"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_003",
+      "question_text": "A primary objective of studying Citizenship and Heritage Studies in Nigerian schools is to:",
+      "correct_option": "A",
+      "correct_text": "Foster patriotism, national unity, and civic responsibility",
+      "target_dist_key": "D",
+      "target_dist_text": "Discourage participation in democratic elections",
+      "all_options": {
+        "A": "Foster patriotism, national unity, and civic responsibility",
+        "B": "Promote sectionalism and tribal rivalry",
+        "C": "Encourage tax evasion among citizens",
+        "D": "Discourage participation in democratic elections"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_005",
+      "question_text": "In historical political philosophy, the formal concept of citizenship originated in:",
+      "correct_option": "D",
+      "correct_text": "The ancient Greek city-states (poleis) such as Athens",
+      "target_dist_key": "A",
+      "target_dist_text": "The industrial mills of 19th-century Manchester",
+      "all_options": {
+        "A": "The industrial mills of 19th-century Manchester",
+        "B": "The medieval kingdoms of Scandinavia",
+        "C": "The feudal courts of the Ming Dynasty",
+        "D": "The ancient Greek city-states (poleis) such as Athens"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_008",
+      "question_text": "The legal acquisition of citizenship by a foreign national who has lived in a country for an extended statutory period is known as:",
+      "correct_option": "D",
+      "correct_text": "Naturalization",
+      "target_dist_key": "B",
+      "target_dist_text": "Colonization",
+      "all_options": {
+        "A": "Extradition",
+        "B": "Colonization",
+        "C": "Subjugation",
+        "D": "Naturalization"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_009",
+      "question_text": "Fundamental Human Rights are inalienable because they:",
+      "correct_option": "A",
+      "correct_text": "Inhere in every human being naturally and cannot be arbitrarily stripped away",
+      "target_dist_key": "C",
+      "target_dist_text": "Can only be exercised by university graduates",
+      "all_options": {
+        "A": "Inhere in every human being naturally and cannot be arbitrarily stripped away",
+        "B": "Are purchased through the stock exchange",
+        "C": "Can only be exercised by university graduates",
+        "D": "Expire at the age of sixty-five"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_010",
+      "question_text": "Which of the following is categorized as a civil and political right of a Nigerian citizen?",
+      "correct_option": "D",
+      "correct_text": "Right to vote and be voted for in democratic elections",
+      "target_dist_key": "C",
+      "target_dist_text": "Right to evade customs duties at seaports",
+      "all_options": {
+        "A": "Right to print private bank notes",
+        "B": "Right to free luxury housing in any city",
+        "C": "Right to evade customs duties at seaports",
+        "D": "Right to vote and be voted for in democratic elections"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_011",
+      "question_text": "A citizen's constitutional right to personal liberty may be legitimately restricted during:",
+      "correct_option": "C",
+      "correct_text": "A lawfully declared national state of emergency",
+      "target_dist_key": "D",
+      "target_dist_text": "The inauguration of an open village market",
+      "all_options": {
+        "A": "A change of seasonal harmattan weather",
+        "B": "A football match between national clubs",
+        "C": "A lawfully declared national state of emergency",
+        "D": "The inauguration of an open village market"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_012",
+      "question_text": "The right of every citizen to worship according to their religious beliefs without persecution is guaranteed under the:",
+      "correct_option": "C",
+      "correct_text": "Right to freedom of thought, conscience and religion",
+      "target_dist_key": "D",
+      "target_dist_text": "Right to commercial copyright protection",
+      "all_options": {
+        "A": "Right to peaceful medical strikes",
+        "B": "Right to acquire real estate property",
+        "C": "Right to freedom of thought, conscience and religion",
+        "D": "Right to commercial copyright protection"
+      }
+    },
+    {
+      "id": "Q_SS1_CHS_015",
+      "question_text": "Why is defending the country against internal subversion and external aggression considered an indispensable duty of citizens?",
+      "correct_option": "A",
+      "correct_text": "To safeguard national territorial integrity and sovereignty",
+      "target_dist_key": "B",
+      "target_dist_text": "To ensure that all students obtain foreign visas",
+      "all_options": {
+        "A": "To safeguard national territorial integrity and sovereignty",
+        "B": "To ensure that all students obtain foreign visas",
+        "C": "To stimulate the sales of import vehicles",
+        "D": "To expand the nation's gold mines"
+      }
+    }
+  ],
+  "Government": [
+    {
+      "id": "Q_SS1_GOV_001",
+      "question_text": "As an institution of the state, government is defined as:",
+      "correct_option": "A",
+      "correct_text": "The agency through which the will of the state is formulated, expressed, and realized",
+      "target_dist_key": "C",
+      "target_dist_text": "An international committee overseeing regional sporting contests",
+      "all_options": {
+        "A": "The agency through which the will of the state is formulated, expressed, and realized",
+        "B": "A voluntary club of wealthy business entrepreneurs",
+        "C": "An international committee overseeing regional sporting contests",
+        "D": "A religious assembly dedicated to theological training"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_003",
+      "question_text": "Which of the following represents the primary function of government?",
+      "correct_option": "B",
+      "correct_text": "Maintenance of law and order and maintenance of peace and security",
+      "target_dist_key": "C",
+      "target_dist_text": "Selecting personal fashions for individual citizens",
+      "all_options": {
+        "A": "Running private shopping malls for profit",
+        "B": "Maintenance of law and order and maintenance of peace and security",
+        "C": "Selecting personal fashions for individual citizens",
+        "D": "Organizing foreign holiday trips for all families"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_008",
+      "question_text": "Popular acceptance of the right of a government to rule and exercise political authority is known as:",
+      "correct_option": "D",
+      "correct_text": "Legitimacy",
+      "target_dist_key": "B",
+      "target_dist_text": "Despotism",
+      "all_options": {
+        "A": "Feudalism",
+        "B": "Despotism",
+        "C": "Coercion",
+        "D": "Legitimacy"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_013",
+      "question_text": "In a unitary system of government, political authority is:",
+      "correct_option": "A",
+      "correct_text": "Concentrated in a single central government with subordinate local units",
+      "target_dist_key": "B",
+      "target_dist_text": "Equally divided among autonomous confederate republics",
+      "all_options": {
+        "A": "Concentrated in a single central government with subordinate local units",
+        "B": "Equally divided among autonomous confederate republics",
+        "C": "Exercised solely by traditional tribal chiefs",
+        "D": "Distributed to private multinational corporations"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_014",
+      "question_text": "A fundamental characteristic of a federal system of government (such as Nigeria) is that powers are:",
+      "correct_option": "C",
+      "correct_text": "Constitutionally divided between the central government and component federating units",
+      "target_dist_key": "D",
+      "target_dist_text": "Exercised without a written constitution",
+      "all_options": {
+        "A": "Vested exclusively in the chief justice",
+        "B": "Held entirely by the armed forces",
+        "C": "Constitutionally divided between the central government and component federating units",
+        "D": "Exercised without a written constitution"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_015",
+      "question_text": "A confederation is distinguished from a federation because in a confederation:",
+      "correct_option": "B",
+      "correct_text": "The component states retain their full sovereignty and right to secede from the weak center",
+      "target_dist_key": "A",
+      "target_dist_text": "The central government has absolute control over regional police",
+      "all_options": {
+        "A": "The central government has absolute control over regional police",
+        "B": "The component states retain their full sovereignty and right to secede from the weak center",
+        "C": "There is only one single political party allowed by law",
+        "D": "There is no written agreement among members"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_016",
+      "question_text": "Which of the following is an advantage of a federal system of government in a diverse country like Nigeria?",
+      "correct_option": "D",
+      "correct_text": "It accommodates ethnic, linguistic, and cultural diversity while maintaining national unity",
+      "target_dist_key": "B",
+      "target_dist_text": "It completely eliminates government administrative expenses",
+      "all_options": {
+        "A": "It ensures that only one ethnic group governs",
+        "B": "It completely eliminates government administrative expenses",
+        "C": "It removes the need for legislative elections",
+        "D": "It accommodates ethnic, linguistic, and cultural diversity while maintaining national unity"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_019",
+      "question_text": "The constitutional principle of 'collective responsibility' in a cabinet/parliamentary system implies that:",
+      "correct_option": "C",
+      "correct_text": "All ministers must publicly support cabinet decisions or resign from government",
+      "target_dist_key": "A",
+      "target_dist_text": "The opposition party shares executive authority with the ruling party",
+      "all_options": {
+        "A": "The opposition party shares executive authority with the ruling party",
+        "B": "Ministers are individually accountable to the police for civil debts",
+        "C": "All ministers must publicly support cabinet decisions or resign from government",
+        "D": "Citizens are collectively responsible for writing bills"
+      }
+    },
+    {
+      "id": "Q_SS1_GOV_020",
+      "question_text": "In a presidential system, the President's term of office is typically:",
+      "correct_option": "C",
+      "correct_text": "Fixed for a constitutionally specified duration",
+      "target_dist_key": "B",
+      "target_dist_text": "Indefinite until dismissed by parliament",
+      "all_options": {
+        "A": "Subject to weekly renewal by governors",
+        "B": "Indefinite until dismissed by parliament",
+        "C": "Fixed for a constitutionally specified duration",
+        "D": "Determined by traditional rulers"
+      }
+    }
+  ],
+  "Geography": [
+    {
+      "id": "Q_SS1_GEO_003",
+      "question_text": "Human Geography investigates:",
+      "correct_option": "A",
+      "correct_text": "Human settlements, population, culture, and economic activities across the globe",
+      "target_dist_key": "D",
+      "target_dist_text": "The internal fossil structure of ancient dinosaurs",
+      "all_options": {
+        "A": "Human settlements, population, culture, and economic activities across the globe",
+        "B": "The atomic weight of rare earth metals",
+        "C": "The trajectory of distant astronomical comets",
+        "D": "The internal fossil structure of ancient dinosaurs"
+      }
+    },
+    {
+      "id": "Q_SS1_GEO_004",
+      "question_text": "The Greek scholar widely celebrated as the 'Father of Geography' for first coining the word and calculating the Earth's circumference was:",
+      "correct_option": "B",
+      "correct_text": "Eratosthenes",
+      "target_dist_key": "D",
+      "target_dist_text": "Aristotle",
+      "all_options": {
+        "A": "Ptolemy",
+        "B": "Eratosthenes",
+        "C": "Herodotus",
+        "D": "Aristotle"
+      }
+    },
+    {
+      "id": "Q_SS1_GEO_008",
+      "question_text": "Which of the following serves as proof that the Earth is spherical?",
+      "correct_option": "D",
+      "correct_text": "The circular shadow cast by the Earth on the Moon during a lunar eclipse",
+      "target_dist_key": "A",
+      "target_dist_text": "The simultaneous occurrence of noon everywhere on the globe",
+      "all_options": {
+        "A": "The simultaneous occurrence of noon everywhere on the globe",
+        "B": "The uniform depth of all oceans worldwide",
+        "C": "The constant speed of wind currents at high altitudes",
+        "D": "The circular shadow cast by the Earth on the Moon during a lunar eclipse"
+      }
+    },
+    {
+      "id": "Q_SS1_GEO_011",
+      "question_text": "How long does it take the Earth to complete one full revolution around the Sun along its elliptical orbit?",
+      "correct_option": "C",
+      "correct_text": "365\u00bc days (1 year)",
+      "target_dist_key": "D",
+      "target_dist_text": "12 hours",
+      "all_options": {
+        "A": "30 days",
+        "B": "24 hours",
+        "C": "365\u00bc days (1 year)",
+        "D": "12 hours"
+      }
+    },
+    {
+      "id": "Q_SS1_GEO_012",
+      "question_text": "On which two dates does the equinox occur, when day and night are of equal duration all over the world?",
+      "correct_option": "B",
+      "correct_text": "March 21st and September 23rd",
+      "target_dist_key": "A",
+      "target_dist_text": "June 21st and December 22nd",
+      "all_options": {
+        "A": "June 21st and December 22nd",
+        "B": "March 21st and September 23rd",
+        "C": "January 1st and July 4th",
+        "D": "May 1st and November 11th"
+      }
+    },
+    {
+      "id": "Q_SS1_GEO_014",
+      "question_text": "The reference line of 0\u00b0 longitude passing through the Royal Observatory in London is known as the:",
+      "correct_option": "D",
+      "correct_text": "Greenwich Meridian (Prime Meridian)",
+      "target_dist_key": "B",
+      "target_dist_text": "International Date Line",
+      "all_options": {
+        "A": "Antarctic Parallel",
+        "B": "International Date Line",
+        "C": "Tropic of Capricorn",
+        "D": "Greenwich Meridian (Prime Meridian)"
+      }
+    },
+    {
+      "id": "Q_SS1_GEO_017",
+      "question_text": "What is the outermost solid, rocky shell of the Earth called?",
+      "correct_option": "C",
+      "correct_text": "Crust (Lithosphere)",
+      "target_dist_key": "D",
+      "target_dist_text": "Mesosphere",
+      "all_options": {
+        "A": "Outer Core",
+        "B": "Mantle",
+        "C": "Crust (Lithosphere)",
+        "D": "Mesosphere"
+      }
+    }
+  ],
+  "Economics": [
+    {
+      "id": "Q_SS1_ECO_001",
+      "question_text": "Who defined Economics as: 'the science which studies human behaviour as a relationship between ends and scarce means which have alternative uses'?",
+      "correct_option": "A",
+      "correct_text": "Professor Lord Lionel Robbins",
+      "target_dist_key": "C",
+      "target_dist_text": "Alfred Marshall",
+      "all_options": {
+        "A": "Professor Lord Lionel Robbins",
+        "B": "Adam Smith",
+        "C": "Alfred Marshall",
+        "D": "David Ricardo"
+      }
+    },
+    {
+      "id": "Q_SS1_ECO_002",
+      "question_text": "The fundamental economic problem confronting all human societies arises because:",
+      "correct_option": "C",
+      "correct_text": "Human wants are unlimited while available productive resources are scarce",
+      "target_dist_key": "B",
+      "target_dist_text": "Governments refuse to print enough paper currency",
+      "all_options": {
+        "A": "Global commercial shipping is unreliable",
+        "B": "Governments refuse to print enough paper currency",
+        "C": "Human wants are unlimited while available productive resources are scarce",
+        "D": "Commercial banks charge no interest on loans"
+      }
+    },
+    {
+      "id": "Q_SS1_ECO_004",
+      "question_text": "A list of unsatisfied human wants arranged in order of their relative importance or urgency is called a:",
+      "correct_option": "C",
+      "correct_text": "Scale of preference",
+      "target_dist_key": "D",
+      "target_dist_text": "Budgetary ledger",
+      "all_options": {
+        "A": "Balance sheet",
+        "B": "Demand schedule",
+        "C": "Scale of preference",
+        "D": "Budgetary ledger"
+      }
+    },
+    {
+      "id": "Q_SS1_ECO_009",
+      "question_text": "The first Law of Demand states that, other things being equal (ceteris paribus):",
+      "correct_option": "C",
+      "correct_text": "As price rises, quantity demanded falls, and as price falls, quantity demanded rises",
+      "target_dist_key": "A",
+      "target_dist_text": "Price changes have zero impact on quantity demanded",
+      "all_options": {
+        "A": "Price changes have zero impact on quantity demanded",
+        "B": "As price rises, quantity demanded also rises",
+        "C": "As price rises, quantity demanded falls, and as price falls, quantity demanded rises",
+        "D": "Producers supply less when prices are high"
+      }
+    },
+    {
+      "id": "Q_SS1_ECO_010",
+      "question_text": "In economics, 'effective demand' is defined as a consumer's desire for a good:",
+      "correct_option": "D",
+      "correct_text": "Backed by both the willingness and ability to pay for it",
+      "target_dist_key": "A",
+      "target_dist_text": "Recorded on a national television broadcast",
+      "all_options": {
+        "A": "Recorded on a national television broadcast",
+        "B": "Approved by a federal ministry inspector",
+        "C": "Expressed without any monetary funds",
+        "D": "Backed by both the willingness and ability to pay for it"
+      }
+    }
+  ],
+  "Financial Accounting": [
+    {
+      "id": "Q_SS1_ACC_001",
+      "question_text": "Book-keeping is primarily defined as the art of:",
+      "correct_option": "C",
+      "correct_text": "Recording financial transactions systematically in appropriate books of accounts",
+      "target_dist_key": "A",
+      "target_dist_text": "Auditing macroeconomic budgets for the federal government",
+      "all_options": {
+        "A": "Auditing macroeconomic budgets for the federal government",
+        "B": "Printing legal monetary paper notes for the central bank",
+        "C": "Recording financial transactions systematically in appropriate books of accounts",
+        "D": "Filing tax returns for foreign embassies"
+      }
+    },
+    {
+      "id": "Q_SS1_ACC_004",
+      "question_text": "Which external user of financial accounting information reviews financial statements to assess the tax liability of a firm?",
+      "correct_option": "A",
+      "correct_text": "Government tax authorities (e.g. FIRS)",
+      "target_dist_key": "C",
+      "target_dist_text": "Factory machinery maintenance crews",
+      "all_options": {
+        "A": "Government tax authorities (e.g. FIRS)",
+        "B": "Trade union representatives",
+        "C": "Factory machinery maintenance crews",
+        "D": "General warehouse storekeepers"
+      }
+    },
+    {
+      "id": "Q_SS1_ACC_006",
+      "question_text": "Under the principle of confidentiality, an accountant must NOT:",
+      "correct_option": "B",
+      "correct_text": "Disclose client financial data to unauthorized third parties without specific legal duty or consent",
+      "target_dist_key": "A",
+      "target_dist_text": "Calculate double-entry ledger balances at month end",
+      "all_options": {
+        "A": "Calculate double-entry ledger balances at month end",
+        "B": "Disclose client financial data to unauthorized third parties without specific legal duty or consent",
+        "C": "Reconcile the firm's bank statements",
+        "D": "Prepare monthly payroll sheets"
+      }
+    },
+    {
+      "id": "Q_SS1_ACC_007",
+      "question_text": "Which professional accounting body is the premier pioneer organization regulating chartered accountants in Nigeria?",
+      "correct_option": "C",
+      "correct_text": "Institute of Chartered Accountants of Nigeria (ICAN)",
+      "target_dist_key": "A",
+      "target_dist_text": "Chartered Institute of Bankers of Nigeria (CIBN)",
+      "all_options": {
+        "A": "Chartered Institute of Bankers of Nigeria (CIBN)",
+        "B": "Nigerian Bar Association (NBA)",
+        "C": "Institute of Chartered Accountants of Nigeria (ICAN)",
+        "D": "Standard Organisation of Nigeria (SON)"
+      }
+    },
+    {
+      "id": "Q_SS1_ACC_008",
+      "question_text": "The principle of objectivity in accounting requires that professional judgment should NOT be compromised by:",
+      "correct_option": "A",
+      "correct_text": "Bias, conflict of interest, or undue influence of others",
+      "target_dist_key": "B",
+      "target_dist_text": "Standard verified documentary receipts",
+      "all_options": {
+        "A": "Bias, conflict of interest, or undue influence of others",
+        "B": "Standard verified documentary receipts",
+        "C": "Mathematically checked ledger columns",
+        "D": "Statutory auditing guidelines"
+      }
+    },
+    {
+      "id": "Q_SS1_ACC_009",
+      "question_text": "The fundamental rule of the double-entry bookkeeping system states that:",
+      "correct_option": "C",
+      "correct_text": "For every debit entry, there must be a corresponding credit entry of equal monetary value",
+      "target_dist_key": "B",
+      "target_dist_text": "Every business transaction must be entered in two separate companies' books",
+      "all_options": {
+        "A": "Transactions are only recorded when cash is received",
+        "B": "Every business transaction must be entered in two separate companies' books",
+        "C": "For every debit entry, there must be a corresponding credit entry of equal monetary value",
+        "D": "Debits must always be double the credits"
+      }
+    }
+  ],
+  "Commerce": [
+    {
+      "id": "Q_SS1_COM_001",
+      "question_text": "Commerce is fundamentally defined as:",
+      "correct_option": "A",
+      "correct_text": "The distribution and exchange of goods and services, including all aids to trade",
+      "target_dist_key": "B",
+      "target_dist_text": "The extraction of raw ores from geological mines",
+      "all_options": {
+        "A": "The distribution and exchange of goods and services, including all aids to trade",
+        "B": "The extraction of raw ores from geological mines",
+        "C": "The surgical repair of medical injuries",
+        "D": "The cultivation of agricultural farm crops"
+      }
+    },
+    {
+      "id": "Q_SS1_COM_003",
+      "question_text": "Which of the following is an Aid to Trade that bridges the geographical gap between producers and consumers?",
+      "correct_option": "C",
+      "correct_text": "Transportation",
+      "target_dist_key": "B",
+      "target_dist_text": "Advertising",
+      "all_options": {
+        "A": "Banking",
+        "B": "Advertising",
+        "C": "Transportation",
+        "D": "Insurance"
+      }
+    },
+    {
+      "id": "Q_SS1_COM_005",
+      "question_text": "Before the introduction of standardized money, commercial trade was conducted by:",
+      "correct_option": "B",
+      "correct_text": "The barter system (direct exchange of goods for goods)",
+      "target_dist_key": "A",
+      "target_dist_text": "Electronic credit card terminals",
+      "all_options": {
+        "A": "Electronic credit card terminals",
+        "B": "The barter system (direct exchange of goods for goods)",
+        "C": "Digital cryptocurrency wallets",
+        "D": "Government treasury bonds"
+      }
+    },
+    {
+      "id": "Q_SS1_COM_006",
+      "question_text": "A major difficulty inherent in the trade by barter system was:",
+      "correct_option": "A",
+      "correct_text": "The problem of double coincidence of wants",
+      "target_dist_key": "B",
+      "target_dist_text": "The abundance of metallic silver coins",
+      "all_options": {
+        "A": "The problem of double coincidence of wants",
+        "B": "The abundance of metallic silver coins",
+        "C": "Too many commercial internet networks",
+        "D": "High statutory company income taxes"
+      }
+    },
+    {
+      "id": "Q_SS1_COM_009",
+      "question_text": "In commercial studies, an 'occupation' refers to:",
+      "correct_option": "D",
+      "correct_text": "Any legitimate activity in which an individual regularly engages to earn a living",
+      "target_dist_key": "C",
+      "target_dist_text": "A recreational football match played on weekends",
+      "all_options": {
+        "A": "A temporary vacation trip to a tourist beach",
+        "B": "A military invasion of a foreign territory",
+        "C": "A recreational football match played on weekends",
+        "D": "Any legitimate activity in which an individual regularly engages to earn a living"
+      }
+    },
+    {
+      "id": "Q_SS1_COM_011",
+      "question_text": "Occupations concerned with transforming raw materials into finished usable products (e.g. textile spinning and automobile assembly) are:",
+      "correct_option": "B",
+      "correct_text": "Manufacturing and construction occupations",
+      "target_dist_key": "A",
+      "target_dist_text": "Extractive agricultural occupations",
+      "all_options": {
+        "A": "Extractive agricultural occupations",
+        "B": "Manufacturing and construction occupations",
+        "C": "Direct personal services",
+        "D": "Diplomatic civil assignments"
+      }
+    },
+    {
+      "id": "Q_SS1_COM_013",
+      "question_text": "In commercial production, goods are not considered completely produced until they:",
+      "correct_option": "D",
+      "correct_text": "Reach the final consumer who uses them to satisfy wants",
+      "target_dist_key": "C",
+      "target_dist_text": "Are stored inside a regional warehouse",
+      "all_options": {
+        "A": "Are advertised on billboards",
+        "B": "Leave the factory assembly floor",
+        "C": "Are stored inside a regional warehouse",
+        "D": "Reach the final consumer who uses them to satisfy wants"
+      }
+    }
+  ],
+  "Marketing": [
+    {
+      "id": "Q_SS1_MKT_001",
+      "question_text": "According to the Chartered Institute of Marketing (CIM), marketing is defined as:",
+      "correct_option": "C",
+      "correct_text": "The management process responsible for identifying, anticipating, and satisfying customer requirements profitably",
+      "target_dist_key": "B",
+      "target_dist_text": "Only the aggressive door-to-door selling of manufactured products",
+      "all_options": {
+        "A": "The mechanical operation of transport logistics",
+        "B": "Only the aggressive door-to-door selling of manufactured products",
+        "C": "The management process responsible for identifying, anticipating, and satisfying customer requirements profitably",
+        "D": "The recording of financial transactions in journals"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_002",
+      "question_text": "How does marketing fundamentally differ from mere 'selling'?",
+      "correct_option": "A",
+      "correct_text": "Marketing begins before production by discovering consumer needs, whereas selling focuses on pushing existing products",
+      "target_dist_key": "B",
+      "target_dist_text": "Selling includes product design while marketing does not",
+      "all_options": {
+        "A": "Marketing begins before production by discovering consumer needs, whereas selling focuses on pushing existing products",
+        "B": "Selling includes product design while marketing does not",
+        "C": "Marketing is only practiced by non-profit charities",
+        "D": "There is no difference between marketing and selling"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_005",
+      "question_text": "Which of the following is a key importance of marketing to society?",
+      "correct_option": "C",
+      "correct_text": "It generates employment opportunities and enhances the standard of living",
+      "target_dist_key": "A",
+      "target_dist_text": "It encourages product hoarding in times of scarcity",
+      "all_options": {
+        "A": "It encourages product hoarding in times of scarcity",
+        "B": "It eliminates the need for commercial competition",
+        "C": "It generates employment opportunities and enhances the standard of living",
+        "D": "It forces consumers to buy unwanted commodities"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_006",
+      "question_text": "For a business enterprise, effective marketing is essential because it:",
+      "correct_option": "A",
+      "correct_text": "Builds sustainable customer relationships and generates sales revenue for profitability",
+      "target_dist_key": "D",
+      "target_dist_text": "Prevents competitors from registering trade names",
+      "all_options": {
+        "A": "Builds sustainable customer relationships and generates sales revenue for profitability",
+        "B": "Replaces the requirement for factory machines",
+        "C": "Removes the obligation to pay government taxes",
+        "D": "Prevents competitors from registering trade names"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_011",
+      "question_text": "The Selling Concept is based on the premise that:",
+      "correct_option": "D",
+      "correct_text": "Consumers will not buy enough products unless the enterprise undertakes substantial selling and promotion effort",
+      "target_dist_key": "B",
+      "target_dist_text": "Consumers always seek products that protect the natural environment",
+      "all_options": {
+        "A": "Production should only begin when an order is placed",
+        "B": "Consumers always seek products that protect the natural environment",
+        "C": "Goods sell themselves without any commercial promotion",
+        "D": "Consumers will not buy enough products unless the enterprise undertakes substantial selling and promotion effort"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_012",
+      "question_text": "Which modern marketing concept emphasizes balancing company profits, consumer satisfaction, and long-term public welfare (e.g. environmental protection)?",
+      "correct_option": "A",
+      "correct_text": "Societal Marketing Concept",
+      "target_dist_key": "D",
+      "target_dist_text": "Direct Barter Concept",
+      "all_options": {
+        "A": "Societal Marketing Concept",
+        "B": "Selling Concept",
+        "C": "Production Concept",
+        "D": "Direct Barter Concept"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_015",
+      "question_text": "Inexpensive consumer items bought frequently, immediately, and with minimal comparison and shopping effort (such as matches, salt, and soap) are:",
+      "correct_option": "D",
+      "correct_text": "Convenience goods",
+      "target_dist_key": "C",
+      "target_dist_text": "Specialty goods",
+      "all_options": {
+        "A": "Unsought goods",
+        "B": "Shopping goods",
+        "C": "Specialty goods",
+        "D": "Convenience goods"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_021",
+      "question_text": "Who originally formulated the classical '4Ps' model of the marketing mix?",
+      "correct_option": "B",
+      "correct_text": "E. Jerome McCarthy",
+      "target_dist_key": "D",
+      "target_dist_text": "Peter Drucker",
+      "all_options": {
+        "A": "Philip Kotler",
+        "B": "E. Jerome McCarthy",
+        "C": "Henry Ford",
+        "D": "Peter Drucker"
+      }
+    },
+    {
+      "id": "Q_SS1_MKT_023",
+      "question_text": "In the marketing mix, 'Price' is distinct because it is the only element that:",
+      "correct_option": "C",
+      "correct_text": "Generates revenue (the other three represent costs)",
+      "target_dist_key": "A",
+      "target_dist_text": "Remains identical across all competing brands",
+      "all_options": {
+        "A": "Remains identical across all competing brands",
+        "B": "Does not require managerial attention",
+        "C": "Generates revenue (the other three represent costs)",
+        "D": "Cannot be altered once determined"
+      }
+    }
+  ],
+  "Digital Technologies": [
+    {
+      "id": "Q_SS1_DIG_001",
+      "question_text": "A computer is best defined as an electronic device that:",
+      "correct_option": "C",
+      "correct_text": "Accepts raw data as input, processes it, and produces meaningful information as output",
+      "target_dist_key": "A",
+      "target_dist_text": "Transmits analog radio signals across short wavebands",
+      "all_options": {
+        "A": "Transmits analog radio signals across short wavebands",
+        "B": "Operates purely through mechanical gears and wheels",
+        "C": "Accepts raw data as input, processes it, and produces meaningful information as output",
+        "D": "Manufactures electronic printed circuit boards"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_003",
+      "question_text": "Which of the following is a key characteristic of modern digital computing systems?",
+      "correct_option": "D",
+      "correct_text": "High speed, immense storage capacity, and tireless accuracy",
+      "target_dist_key": "A",
+      "target_dist_text": "Need to replace internal parts after every calculation",
+      "all_options": {
+        "A": "Need to replace internal parts after every calculation",
+        "B": "Inability to perform repetitive calculations",
+        "C": "Reliance on biological human emotional intuition",
+        "D": "High speed, immense storage capacity, and tireless accuracy"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_006",
+      "question_text": "What electronic switching technology was used as the primary internal component of First-Generation computers (1940s-1950s)?",
+      "correct_option": "C",
+      "correct_text": "Vacuum tubes (thermionic valves)",
+      "target_dist_key": "A",
+      "target_dist_text": "Integrated circuits (ICs)",
+      "all_options": {
+        "A": "Integrated circuits (ICs)",
+        "B": "Discrete transistors",
+        "C": "Vacuum tubes (thermionic valves)",
+        "D": "Microprocessors"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_013",
+      "question_text": "Computer hardware is defined as:",
+      "correct_option": "C",
+      "correct_text": "The physical, tangible, and touchable electronic components of a computer system",
+      "target_dist_key": "D",
+      "target_dist_text": "The electricity circulating through copper cables",
+      "all_options": {
+        "A": "The text documents printed on stationery",
+        "B": "The set of coded instructions installed on a disk",
+        "C": "The physical, tangible, and touchable electronic components of a computer system",
+        "D": "The electricity circulating through copper cables"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_014",
+      "question_text": "Which component is widely known as the 'brain' of the computer, executing program instructions and controlling data flow?",
+      "correct_option": "A",
+      "correct_text": "Central Processing Unit (CPU)",
+      "target_dist_key": "C",
+      "target_dist_text": "Power Supply Unit (PSU)",
+      "all_options": {
+        "A": "Central Processing Unit (CPU)",
+        "B": "Hard Disk Drive (HDD)",
+        "C": "Power Supply Unit (PSU)",
+        "D": "Optical Disc Drive"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_016",
+      "question_text": "The main circuit board inside a personal computer to which the CPU, RAM, and expansion cards connect is the:",
+      "correct_option": "D",
+      "correct_text": "Motherboard",
+      "target_dist_key": "B",
+      "target_dist_text": "Sound card",
+      "all_options": {
+        "A": "Inverter",
+        "B": "Sound card",
+        "C": "Heat sink",
+        "D": "Motherboard"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_017",
+      "question_text": "Computer software is technically defined as:",
+      "correct_option": "B",
+      "correct_text": "The collection of programs, procedures, and routines that instruct the hardware what to do",
+      "target_dist_key": "A",
+      "target_dist_text": "The plastic outer casing of the desktop computer",
+      "all_options": {
+        "A": "The plastic outer casing of the desktop computer",
+        "B": "The collection of programs, procedures, and routines that instruct the hardware what to do",
+        "C": "The copper wiring inside a mouse cable",
+        "D": "The packaging box containing the monitor"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_018",
+      "question_text": "What are the two major classifications of computer software?",
+      "correct_option": "B",
+      "correct_text": "System software and Application software",
+      "target_dist_key": "D",
+      "target_dist_text": "Analog software and Digital software",
+      "all_options": {
+        "A": "Hardware software and Humanware",
+        "B": "System software and Application software",
+        "C": "Input software and Output software",
+        "D": "Analog software and Digital software"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_020",
+      "question_text": "System utility programs (such as disk defragmenters and antivirus software) are designed to:",
+      "correct_option": "C",
+      "correct_text": "Maintain, configure, optimize, and protect the computer system",
+      "target_dist_key": "B",
+      "target_dist_text": "Calculate financial balance sheets automatically",
+      "all_options": {
+        "A": "Design animated video games",
+        "B": "Calculate financial balance sheets automatically",
+        "C": "Maintain, configure, optimize, and protect the computer system",
+        "D": "Replace the computer power supply unit"
+      }
+    },
+    {
+      "id": "Q_SS1_DIG_021",
+      "question_text": "An Operating System (OS) is best described as:",
+      "correct_option": "B",
+      "correct_text": "System software that manages computer hardware and software resources and provides common services for programs",
+      "target_dist_key": "A",
+      "target_dist_text": "An application used exclusively to browse websites",
+      "all_options": {
+        "A": "An application used exclusively to browse websites",
+        "B": "System software that manages computer hardware and software resources and provides common services for programs",
+        "C": "A physical chip mounted on the motherboard",
+        "D": "A specialized game controller"
+      }
+    }
+  ]
+}

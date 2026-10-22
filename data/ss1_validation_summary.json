@@ -1,0 +1,534 @@
+[
+  {
+    "subject": "Biology",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 20,
+      "moderate": 10,
+      "challenging": 2
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.9",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "98%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "2.87",
+      "2": "2.89",
+      "3": "2.90",
+      "4": "2.47",
+      "6": "2.51",
+      "8": "2.20",
+      "9": "2.17",
+      "10": "1.99"
+    }
+  },
+  {
+    "subject": "Chemistry",
+    "status": "PASS",
+    "totalQuestions": 35,
+    "optionBalance": {
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 22,
+      "moderate": 11,
+      "challenging": 2
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "8.6",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "94%",
+    "w11PresencePct": "72%",
+    "avgWeekly": {
+      "1": "2.79",
+      "2": "2.70",
+      "3": "2.50",
+      "4": "2.54",
+      "6": "2.27",
+      "8": "2.29",
+      "9": "2.10",
+      "10": "1.73",
+      "11": "1.08"
+    }
+  },
+  {
+    "subject": "Physics",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 20,
+      "moderate": 10,
+      "challenging": 2
+    },
+    "minWeeksCovered": 6,
+    "avgWeeksCovered": "7.8",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "94%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "2.89",
+      "2": "2.89",
+      "3": "2.80",
+      "4": "2.85",
+      "6": "2.42",
+      "8": "2.13",
+      "9": "2.10",
+      "10": "1.92"
+    }
+  },
+  {
+    "subject": "Agricultural Science",
+    "status": "PASS",
+    "totalQuestions": 35,
+    "optionBalance": {
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 25,
+      "moderate": 10,
+      "challenging": 0
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "8.6",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "92%",
+    "w11PresencePct": "84%",
+    "avgWeekly": {
+      "1": "2.71",
+      "2": "2.63",
+      "3": "2.61",
+      "4": "2.44",
+      "6": "2.26",
+      "8": "2.29",
+      "9": "2.08",
+      "10": "1.74",
+      "11": "1.24"
+    }
+  },
+  {
+    "subject": "General Mathematics",
+    "status": "PASS",
+    "totalQuestions": 35,
+    "optionBalance": {
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 21,
+      "moderate": 12,
+      "challenging": 2
+    },
+    "minWeeksCovered": 8,
+    "avgWeeksCovered": "9.5",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "95%",
+    "w11PresencePct": "86%",
+    "avgWeekly": {
+      "1": "2.75",
+      "2": "2.06",
+      "3": "2.68",
+      "4": "1.94",
+      "6": "1.68",
+      "8": "2.22",
+      "9": "2.08",
+      "10": "1.83",
+      "11": "1.47",
+      "12": "1.29"
+    }
+  },
+  {
+    "subject": "Further Mathematics",
+    "status": "PASS",
+    "totalQuestions": 35,
+    "optionBalance": {
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 22,
+      "moderate": 10,
+      "challenging": 3
+    },
+    "minWeeksCovered": 6,
+    "avgWeeksCovered": "6.9",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "96%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "3": "3.35",
+      "4": "3.11",
+      "6": "2.89",
+      "8": "2.62",
+      "9": "2.43",
+      "10": "2.23",
+      "1-2": "3.37"
+    }
+  },
+  {
+    "subject": "English Language",
+    "status": "PASS",
+    "totalQuestions": 35,
+    "optionBalance": {
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 22,
+      "moderate": 11,
+      "challenging": 2
+    },
+    "minWeeksCovered": 8,
+    "avgWeeksCovered": "9.4",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "94%",
+    "w11PresencePct": "98%",
+    "avgWeekly": {
+      "1": "2.84",
+      "2": "2.13",
+      "3": "1.91",
+      "4": "1.91",
+      "6": "1.80",
+      "8": "1.55",
+      "9": "2.14",
+      "10": "2.05",
+      "11": "2.02",
+      "12": "1.65"
+    }
+  },
+  {
+    "subject": "Literature in English",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 20,
+      "moderate": 10,
+      "challenging": 2
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.9",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "95%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "2.95",
+      "2": "3.01",
+      "3": "2.72",
+      "4": "2.56",
+      "6": "2.37",
+      "8": "2.33",
+      "9": "2.17",
+      "10": "1.89"
+    }
+  },
+  {
+    "subject": "Christian Religious Studies",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 21,
+      "moderate": 10,
+      "challenging": 1
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.8",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "94%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "3.11",
+      "2": "2.88",
+      "3": "2.45",
+      "4": "2.72",
+      "6": "2.53",
+      "8": "2.28",
+      "9": "2.12",
+      "10": "1.91"
+    }
+  },
+  {
+    "subject": "Citizenship and Heritage Studies",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 21,
+      "moderate": 10,
+      "challenging": 1
+    },
+    "minWeeksCovered": 6,
+    "avgWeeksCovered": "7.8",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "94%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "2.96",
+      "2": "2.81",
+      "3": "2.89",
+      "4": "2.67",
+      "6": "2.38",
+      "8": "2.20",
+      "9": "2.17",
+      "10": "1.92"
+    }
+  },
+  {
+    "subject": "Government",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 21,
+      "moderate": 10,
+      "challenging": 1
+    },
+    "minWeeksCovered": 6,
+    "avgWeeksCovered": "7.8",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "92%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "3.00",
+      "2": "3.02",
+      "3": "2.70",
+      "4": "2.58",
+      "6": "2.47",
+      "8": "2.23",
+      "9": "2.11",
+      "10": "1.89"
+    }
+  },
+  {
+    "subject": "Geography",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 21,
+      "moderate": 10,
+      "challenging": 1
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.9",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "97%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "3.06",
+      "2": "2.84",
+      "3": "2.50",
+      "4": "2.80",
+      "6": "2.47",
+      "8": "2.21",
+      "9": "2.03",
+      "10": "2.09"
+    }
+  },
+  {
+    "subject": "Economics",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 22,
+      "moderate": 9,
+      "challenging": 1
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.9",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "95%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "3.06",
+      "2": "2.92",
+      "3": "2.67",
+      "4": "2.48",
+      "6": "2.52",
+      "8": "2.38",
+      "9": "2.08",
+      "10": "1.89"
+    }
+  },
+  {
+    "subject": "Financial Accounting",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 20,
+      "moderate": 11,
+      "challenging": 1
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.8",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "97%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "2.87",
+      "2": "2.93",
+      "3": "2.74",
+      "4": "2.63",
+      "6": "2.39",
+      "8": "2.37",
+      "9": "2.01",
+      "10": "2.06"
+    }
+  },
+  {
+    "subject": "Commerce",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 21,
+      "moderate": 10,
+      "challenging": 1
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.9",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "95%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "3.05",
+      "2": "2.85",
+      "3": "2.79",
+      "4": "2.50",
+      "6": "2.24",
+      "8": "2.34",
+      "9": "2.27",
+      "10": "1.96"
+    }
+  },
+  {
+    "subject": "Marketing",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 22,
+      "moderate": 9,
+      "challenging": 1
+    },
+    "minWeeksCovered": 7,
+    "avgWeeksCovered": "7.8",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "94%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "2.92",
+      "2": "2.97",
+      "3": "2.79",
+      "4": "2.62",
+      "6": "2.26",
+      "8": "2.37",
+      "9": "2.05",
+      "10": "2.02"
+    }
+  },
+  {
+    "subject": "Digital Technologies",
+    "status": "PASS",
+    "totalQuestions": 32,
+    "optionBalance": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8
+    },
+    "difficulty": {
+      "easy": 24,
+      "moderate": 7,
+      "challenging": 1
+    },
+    "minWeeksCovered": 6,
+    "avgWeeksCovered": "7.9",
+    "maxPerWeekOverall": 4,
+    "w10PresencePct": "97%",
+    "w11PresencePct": "N/A",
+    "avgWeekly": {
+      "1": "2.91",
+      "2": "2.92",
+      "3": "2.61",
+      "4": "2.72",
+      "6": "2.44",
+      "8": "2.31",
+      "9": "2.13",
+      "10": "1.96"
+    }
+  }
+]
