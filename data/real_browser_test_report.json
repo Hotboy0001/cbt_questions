@@ -1,7 +1,7 @@
 {
   "browser": "Microsoft Edge (Headless CDP)",
   "app_target": "offline_cbt.html",
-  "timestamp": "2026-10-22T21:17:14Z",
+  "timestamp": "2026-12-04T09:38:43Z",
   "overall_status": "ALL_TESTS_PASSED",
   "tests": [
     [
@@ -53,6 +53,11 @@
       "Test 10: Anti-Cheat Focus-Loss, PIN Authorization & Responsive Overlay",
       "PASS",
       "Focus-loss lock triggered, mobile 360/390 layout verified, bad PIN rejected, reload restored lock, submission modal bypass prevented, audit history preserved across reload/resume, sequential candidate started with zero violations, expired session auto-submitted with preserved security history, and truthful fullscreen re-entry verified"
+    ],
+    [
+      "Test 11: Supervisor Startup Portal Access Gate",
+      "PASS",
+      "Portal locked on load, registration and offline download hidden, bad PIN rejected, bypass blocked, re-locks on page refresh and after exam completion"
     ]
   ]
 }

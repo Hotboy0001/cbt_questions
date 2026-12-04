@@ -1239,8 +1239,8 @@
       "question_text": "The law of conservation of energy states that:",
       "options": {
         "A": "Heat energy can be completely converted into mechanical work with 100% efficiency",
-        "B": "The total energy of an isolated thermodynamic system is constant",
-        "C": "Thermal energy cannot spontaneously flow from a colder body to a hotter body without external work",
+        "B": "Thermal energy cannot spontaneously flow from a colder body to a hotter body without external work",
+        "C": "The total energy of an isolated thermodynamic system remains constant",
         "D": "Absolute zero temperature can be easily reached using basic water cooling"
       },
       "correct_option": "C",
@@ -5680,10 +5680,10 @@
       "difficulty": "easy",
       "question_text": "The principle of natural justice expressed in the Latin maxim 'Audi alteram partem' means:",
       "options": {
-        "A": "Citizens are only subject to customary laws in their local communities",
-        "B": "Every adult citizen is legally bound to know, obey, and defend constitutional provisions",
-        "C": "Public civil servants have legal immunity from observing civic obligations",
-        "D": "Citizens may freely choose which judicial laws to observe"
+        "A": "Judicial verdicts must follow unwritten local customs rather than statutes",
+        "B": "No person should be condemned unheard; both sides must get a fair hearing",
+        "C": "Senior civil servants enjoy automatic immunity from civil litigation claims",
+        "D": "Accused citizens may select which statutory laws apply to their own cases"
       },
       "correct_option": "B",
       "short_teacher_explanation": "'Audi alteram partem' guarantees a fair hearing by ensuring every accused party has an opportunity to present their defence."
@@ -5788,10 +5788,10 @@
       "difficulty": "moderate",
       "question_text": "How do traditional institutions (such as Emirs, Obas, and Obis) contribute positively to modern democratic governance in Nigeria?",
       "options": {
-        "A": "Staging violent street protests outside state government secretariats",
-        "B": "Filing public petitions and lobbying representatives through lawful advocacy",
-        "C": "Refusing to pay federal income taxes until legislation is passed",
-        "D": "Sponsoring private broadcast boycotts of state media stations"
+        "A": "Issuing executive decrees to dissolve elected state houses of assembly",
+        "B": "Mediation of local disputes, grassroots mobilization, and cultural preservation",
+        "C": "Imposing direct federal excise duties on agricultural commodities at markets",
+        "D": "Directing armed military garrisons during national general election campaigns"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Traditional rulers act as custodians of culture, grassroots peace-builders, and community mobilizers."
@@ -6150,10 +6150,10 @@
       "difficulty": "easy",
       "question_text": "A major underlying cause of recurring inter-ethnic and boundary conflicts in multi-ethnic developing nations is:",
       "options": {
-        "A": "Promote regional commercial integration through common customs tariffs",
-        "B": "Settle boundary disputes and maintain peaceful diplomatic relations",
-        "C": "Construct interstate railway lines across member countries",
-        "D": "Enforce democratic elections and good governance standards"
+        "A": "Transparent constitutional federalism guaranteeing equitable regional representation",
+        "B": "Regular diplomatic summits fostering cross-border trade and cultural exchange",
+        "C": "Competition over scarce resources, perceived marginalization, and boundary disputes",
+        "D": "Independent judicial tribunals resolving civic petitions peacefully and promptly"
       },
       "correct_option": "C",
       "short_teacher_explanation": "Resource competition, perceived political exclusion, and boundary disputes fuel inter-ethnic strife."
@@ -6168,10 +6168,10 @@
       "difficulty": "easy",
       "question_text": "Why is political negotiation considered superior to military suppression in resolving domestic civil conflicts?",
       "options": {
-        "A": "Eradication of infectious tropical diseases across member states",
-        "B": "Establishment of a unified commercial banking regulator for West Africa",
-        "C": "Placement of regional mineral resources under unitary central command",
-        "D": "Elimination of customs duties and trade barriers among member states"
+        "A": "Permanent abolition of domestic judicial courts in favour of martial tribunals",
+        "B": "Unilateral imposition of foreign economic sanctions by distant superpowers",
+        "C": "Deployment of heavy artillery to compel silence without public dialogue",
+        "D": "Addressing root grievances through mutual dialogue to secure lasting peace"
       },
       "correct_option": "D",
       "short_teacher_explanation": "Negotiation targets underlying causes, building mutual trust and enduring peace rather than temporary armed containment."
@@ -6222,10 +6222,10 @@
       "difficulty": "easy",
       "question_text": "'Positive Peace' exists in a society when there is:",
       "options": {
-        "A": "Total elimination of all crime and complete eradication of public poverty",
-        "B": "Strict restrictions on public protests and freedom of speech",
-        "C": "Unprecedented growth in industrial technology and manufacturing output",
-        "D": "Establishment of stable multi-party constitutional democracies"
+        "A": "Absolute absence of crime paired with mandatory curfews across all major towns",
+        "B": "Social justice, equitable opportunities, fair institutions, and human security",
+        "C": "Rapid expansion of military stockpiles to deter neighbouring regional states",
+        "D": "Strict censorship of public protests and independent broadcast news media"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Positive peace is characterized by fair institutions, equal rights, prosperity, and the elimination of injustice."
@@ -6294,10 +6294,10 @@
       "difficulty": "moderate",
       "question_text": "A major economic advantage that developing nations like Nigeria derive from global interdependence is:",
       "options": {
-        "A": "Encouraging domestic savings and controlling monetary money supply",
-        "B": "Pegging the domestic currency exchange rate strictly to crude oil prices",
-        "C": "Direct backing of domestic currency exclusively with foreign treasury bills",
-        "D": "Compulsory indexing of domestic wages to international inflation rates"
+        "A": "Expanding export markets, attracting foreign investment, and technology transfer",
+        "B": "Insulation of local commercial banks from all international clearing rules",
+        "C": "Automatic cancellation of all sovereign external and bilateral debt stocks",
+        "D": "Eliminating the need for domestic agricultural production across rural farms"
       },
       "correct_option": "A",
       "short_teacher_explanation": "Global interaction allows countries to trade goods, attract international investment, and import technological innovations."
@@ -6312,10 +6312,10 @@
       "difficulty": "moderate",
       "question_text": "A significant challenge posed by economic globalization to infant industries in developing African nations is:",
       "options": {
-        "A": "Imposing punitive import tariffs on finished industrial merchandise",
-        "B": "Promoting agricultural self-sufficiency and manufacturing growth",
-        "C": "Complete restriction on foreign commercial vessels in territorial waters",
-        "D": "Encouraging international tourism and cultural exchange programs"
+        "A": "Complete abolition of consumer retail markets across provincial urban towns",
+        "B": "Influx of cheaper imported substitutes outcompeting emerging local firms",
+        "C": "Mandatory closure of commercial maritime ports during harvest quarters",
+        "D": "Prohibition of all domestic vocational training and apprenticeship schemes"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Global competition can lead to dumping of cheap foreign goods, which hinders the growth of young domestic industries."
@@ -6348,10 +6348,10 @@
       "difficulty": "easy",
       "question_text": "During the Cold War era following independence in 1960, Nigeria officially declared a foreign policy stance of:",
       "options": {
-        "A": "Establishment of military bases across foreign territories",
-        "B": "Promotion of African unity, regional peace, and sovereign independence",
-        "C": "Signing mutual military defense treaties with nuclear superpowers",
-        "D": "Restricting foreign educational exchange programs for students"
+        "A": "Permanent stationing of foreign nuclear missile bases along the coast",
+        "B": "Non-Alignment, avoiding formal military pacts with Western or Soviet blocs",
+        "C": "Exclusive bilateral military confederation with Western colonial powers",
+        "D": "Severing all diplomatic and trade relations with non-African sovereign states"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Prime Minister Tafawa Balewa adopted Non-Alignment, avoiding formal military alliances with either the USA or USSR."
@@ -6384,10 +6384,10 @@
       "difficulty": "moderate",
       "question_text": "The principle of 'non-interference in the internal affairs of other sovereign states' in Nigeria's foreign policy means that Nigeria:",
       "options": {
-        "A": "Requires the President to obtain Senate approval for high commissioner postings",
-        "B": "Affirms that Africa remains the centerpiece of foreign diplomatic policy",
-        "C": "Restricts citizens from holding dual citizenship in foreign countries",
-        "D": "Mandates reciprocal visa-free entry for all visiting foreign diplomats"
+        "A": "Requiring foreign ambassadors to obtain state governors' security clearances",
+        "B": "Respecting sovereign equality by refraining from meddling in domestic politics",
+        "C": "Banning Nigerian citizens from pursuing higher education in overseas countries",
+        "D": "Abolishing reciprocal diplomatic embassies and bilateral consular missions"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Non-interference is a cornerstone of Nigerian diplomacy, honouring the sovereign equality and autonomy of all states."
@@ -6746,10 +6746,10 @@
       "difficulty": "easy",
       "question_text": "Biological weathering is demonstrated when:",
       "options": {
-        "A": "Deep percolation of surface water into porous limestone joints",
-        "B": "High rates of chemical oxidation in humid tropical climates",
-        "C": "Intense chemical carbonation creating underground sinkholes",
-        "D": "Rainwater runs off rapidly across steep, bare rock surfaces without soaking in"
+        "A": "Deep percolation of rainwater dissolving underground limestone caverns",
+        "B": "Chemical oxidation of iron-rich mineral veins in humid rainforest soils",
+        "C": "Thermal peeling of outer desert boulders due to extreme daily temperature swings",
+        "D": "Plant roots penetrating bedrock cracks and wedging the rock apart as they grow"
       },
       "correct_option": "D",
       "short_teacher_explanation": "Expanding tree roots wedge open joint cracks, physically fracturing rock masses."
@@ -6872,10 +6872,10 @@
       "difficulty": "moderate",
       "question_text": "A severe ecological consequence of climate change observed in the semi-arid Sahel region of Northern Nigeria is:",
       "options": {
-        "A": "Extremely high relative humidity exceeding 90% throughout the year",
-        "B": "Cooler average temperatures due to high altitude above sea level",
-        "C": "Heavy snowfall and freezing temperatures during the harmattan season",
-        "D": "Prolonged torrential rainfall throughout the dry harmattan months"
+        "A": "Permanent year-round relative humidity exceeding 95% across northern plains",
+        "B": "Accelerated desert encroachment, drought, and shrinkage of Lake Chad",
+        "C": "Frequent alpine glaciers and heavy blizzards throughout the harmattan months",
+        "D": "Year-round continuous monsoon flooding submerging the entire Sahel basin"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Rising temperatures and irregular rainfall accelerate desert encroachment, water scarcity, and Lake Chad's shrinkage."
@@ -6962,10 +6962,10 @@
       "difficulty": "moderate",
       "question_text": "Which of the following remains a major obstacle hampering intra-regional trade within the ECOWAS sub-region?",
       "options": {
-        "A": "Sharp decline in world commodity prices for agricultural exports",
-        "B": "The oil boom which diverted capital and labor toward petroleum exploration",
-        "C": "Total domestic failure of all cocoa and groundnut seed varieties",
-        "D": "Massive rural migration of foreign laborers leaving domestic plantations"
+        "A": "Excessive uniformity in manufacturing export currencies across member states",
+        "B": "Inconvertible national currencies, poor transport links, and border bottlenecks",
+        "C": "Total absence of seaports along the entire West African Atlantic coastline",
+        "D": "Complete lack of agricultural or mineral commodities within the sub-region"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Different currencies, transport bottlenecks, and informal border checkpoints impede trade integration."
@@ -7540,10 +7540,10 @@
       "difficulty": "moderate",
       "question_text": "The economic phenomenon known as the 'Dutch Disease', which affected Nigeria following the 1970s oil boom, refers to:",
       "options": {
-        "A": "Volatility of government budget revenues due to fluctuating global crude prices",
-        "B": "Rapid growth in domestic automotive manufacturing and export trade",
-        "C": "The depletion of proved petroleum reserves within five years",
-        "D": "Complete elimination of all public internal and external debt"
+        "A": "Resource booms inflating the exchange rate and crowding out agriculture and manufacturing",
+        "B": "Rapid expansion of diversified domestic automotive and textile exports abroad",
+        "C": "Planned conservation of underground hydrocarbon reserves for future generations",
+        "D": "Sustained deflation accompanied by zero external debt and stable farm output"
       },
       "correct_option": "A",
       "short_teacher_explanation": "'Dutch Disease' occurs when resource booms inflate the real exchange rate, crowding out manufacturing and agriculture."
@@ -7975,8 +7975,8 @@
       "question_text": "How is the value of unsold consignment stock calculated at the close of an accounting period?",
       "options": {
         "A": "Expected selling price of inventory plus showroom rent expenses",
-        "B": "Original purchase invoice cost plus delivery and handling charges",
-        "C": "Estimated sales value minus estimated costs of completion and disposal",
+        "B": "Estimated sales value minus estimated costs of completion and disposal",
+        "C": "Original cost price plus proportionate non-recurring transit charges",
         "D": "Current replacement cost quoted by wholesale manufacturers"
       },
       "correct_option": "C",
@@ -8046,10 +8046,10 @@
       "difficulty": "easy",
       "question_text": "A major difference between a joint venture and a standard partnership is that a joint venture:",
       "options": {
-        "A": "Must register the business name with the Corporate Affairs Commission",
-        "B": "Must prepare a formal Joint Venture Agreement or Memorandum of Understanding",
-        "C": "Must obtain an operating charter from the Central Bank of Nigeria",
-        "D": "Must issue ordinary shares to the general public on the stock exchange"
+        "A": "Must always register an unlimited perpetual charter with the Supreme Court",
+        "B": "Is a temporary venture that ends automatically once its specific project finishes",
+        "C": "Must obtain a specialized merchant banking licence from the Central Bank",
+        "D": "Is legally barred from sharing profits or losses among participating venturers"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Joint ventures are short-lived and terminate automatically once their specific objective is accomplished."
@@ -8208,10 +8208,10 @@
       "difficulty": "easy",
       "question_text": "The primary objective of preparing Departmental Accounts in a large retail business is to:",
       "options": {
-        "A": "Manage wholesale credit terms directly with foreign manufacturers",
-        "B": "Calculate and deduct personal income taxes for all branch personnel",
-        "C": "Maintain complete control over accounting books and branch inventory pricing",
-        "D": "Audit head office financial statements and sign directors reports"
+        "A": "Compute statutory personal income tax deductions for retail sales clerks",
+        "B": "Replace double-entry general ledgers with simplified single-entry cash slips",
+        "C": "Determine the individual profit or loss contribution of each trading section",
+        "D": "Eliminate annual physical stocktaking across all warehouse storage bays"
       },
       "correct_option": "C",
       "short_teacher_explanation": "Departmental accounting helps management identify which departments are profitable or operating at a loss."
@@ -8516,10 +8516,10 @@
       "difficulty": "easy",
       "question_text": "How did the Nigerian Enterprises Promotion Acts (Indigenization Decrees) of 1972 and 1977 accelerate the growth of the Nigerian capital market?",
       "options": {
-        "A": "By restricting the total number of shareholders to a statutory maximum",
-        "B": "By requiring directors to hold substantial personal equity holdings",
-        "C": "By prohibiting private companies from offering shares to the general public",
-        "D": "By filing audited financial statements with state tax boards"
+        "A": "By banning all indigenous citizens from owning equity shares in local banks",
+        "B": "By closing the Lagos Stock Exchange to all industrial manufacturing companies",
+        "C": "By requiring foreign enterprises to sell equity shares publicly to Nigerians",
+        "D": "By replacing ordinary corporate shares with short-term municipal treasury notes"
       },
       "correct_option": "C",
       "short_teacher_explanation": "The Indigenization policy required multinational firms to sell shares to Nigerians, sparking public stock trading."
@@ -8642,10 +8642,10 @@
       "difficulty": "easy",
       "question_text": "A key relaxation of listing rules granted to companies seeking admission into the Second Tier Securities Market is that:",
       "options": {
-        "A": "Right to vote on key resolutions at the annual general meeting",
-        "B": "Priority right to receive dividends before ordinary equity holders",
-        "C": "Direct entitlement to seize corporate assets upon debt default",
-        "D": "Exemption from paying annual dividends to ordinary shareholders"
+        "A": "Mandatory 25 years of profitable international stock exchange trading history",
+        "B": "Lower minimum capital base and only 3 years of audited trading accounts",
+        "C": "Direct entitlement for new firms to issue legal tender currency notes locally",
+        "D": "Permanent exemption from submitting annual financial reports to shareholders"
       },
       "correct_option": "B",
       "short_teacher_explanation": "SSM companies need only 3 years of audited trading records and lower capital thresholds than the Main Board."
@@ -8678,10 +8678,10 @@
       "difficulty": "moderate",
       "question_text": "Which of the following is a major benefit that an indigenous Nigerian company derives from listing on the SSM?",
       "options": {
-        "A": "Legal immunity protecting directors from personal debt lawsuits",
-        "B": "The right to issue currency notes on behalf of the central bank",
-        "C": "The power to sue and be sued in its own corporate name",
-        "D": "Exemption from paying corporate income tax on operating profits"
+        "A": "Complete legal immunity protecting corporate directors from fraud trials",
+        "B": "Exclusive statutory authority to print national banknotes and mint coins",
+        "C": "Enhanced public credibility and access to long-term interest-free equity funds",
+        "D": "Permanent exemption from paying company income tax and customs duties"
       },
       "correct_option": "C",
       "short_teacher_explanation": "Listing boosts public visibility, enhances brand credibility, and unlocks equity financing without bank interest burden."
@@ -8696,10 +8696,10 @@
       "difficulty": "easy",
       "question_text": "What happens to a successful company listed on the Second Tier Securities Market that expands and meets all Main Board requirements?",
       "options": {
-        "A": "Its shares are compulsorily transferred to government ministries",
-        "B": "The company continues in legal existence unaffected by member deaths",
-        "C": "All corporate bank accounts are immediately frozen and closed",
-        "D": "The firm automatically converts into a sole proprietorship"
+        "A": "Its public shares are compulsorily forfeited to federal ministries without pay",
+        "B": "It can graduate and migrate its listing up to the First Tier Main Board",
+        "C": "All corporate bank accounts are frozen pending fresh incorporation hearings",
+        "D": "The enterprise automatically dissolves into an unregistered sole proprietorship"
       },
       "correct_option": "B",
       "short_teacher_explanation": "When an SSM company grows its capital base and public float, it graduates to the First Tier Main Board."
@@ -8732,10 +8732,10 @@
       "difficulty": "moderate",
       "question_text": "A major challenge that historically limited the number of indigenous Nigerian businesses listing on the SSM was the:",
       "options": {
-        "A": "Total elimination of regional customs tariffs",
-        "B": "Complete absence of wholesale trade merchants",
-        "C": "Universal adoption of a single West African currency",
-        "D": "Inadequate transport and port infrastructure"
+        "A": "Total elimination of regional import tariffs across all West African ports",
+        "B": "Complete absence of wholesale merchants and domestic retail store owners",
+        "C": "Excessive abundance of low-interest long-term commercial bank overdrafts",
+        "D": "Fear of losing family ownership control and strict financial disclosure rules"
       },
       "correct_option": "D",
       "short_teacher_explanation": "Many family-owned Nigerian firms fear losing control and resist strict financial transparency requirements."
@@ -8840,10 +8840,10 @@
       "difficulty": "easy",
       "question_text": "A contract in commercial law is defined as:",
       "options": {
-        "A": "Formal international agreements setting rules for cross-border trade",
-        "B": "Informal agreements between local village market traders",
-        "C": "Domestic court injunctions restricting factory production",
-        "D": "State tax collection policies for municipal stalls"
+        "A": "A legally binding agreement between parties creating enforceable rights and duties",
+        "B": "A non-binding verbal courtesy pledge exchanged at social community events",
+        "C": "A unilateral administrative tax assessment issued by municipal revenue boards",
+        "D": "A purely moral promise lacking consideration or intention to create legal ties"
       },
       "correct_option": "A",
       "short_teacher_explanation": "A valid contract requires mutual assent, consideration, capacity, and intention to create legal relations."
@@ -9112,10 +9112,10 @@
       "difficulty": "easy",
       "question_text": "Which environmental factor must international marketers analyze that does not typically exist in purely domestic marketing?",
       "options": {
-        "A": "Setting wholesale delivery schedules for domestic retail shops",
-        "B": "Shelf arrangements and aisle displays inside neighborhood retail stores",
-        "C": "Recruitment of sales personnel for local municipal branch offices",
-        "D": "Strategic decisions regarding product design, pricing, promotion, and distribution in foreign markets"
+        "A": "Arranging domestic retail shelf aisles inside local neighbourhood groceries",
+        "B": "Scheduling daily bicycle deliveries within a single residential street",
+        "C": "Selecting wall paint colours for internal factory staff changing rooms",
+        "D": "Foreign exchange fluctuations, customs tariffs, and diverse cultural norms"
       },
       "correct_option": "D",
       "short_teacher_explanation": "Global marketing faces complex external factors: exchange rates, import restrictions, cultural nuances, and cross-border laws."
@@ -9130,10 +9130,10 @@
       "difficulty": "easy",
       "question_text": "How does engaging in international marketing directly benefit the national economy of Nigeria?",
       "options": {
-        "A": "Facilitates electronic funds transfer, online orders, and global customer reach",
-        "B": "It exempts commercial banks from maintaining statutory cash reserves",
-        "C": "Eliminates the need for transportation logistics and ocean shipping",
-        "D": "Guarantees that all online consumer inquiries result in immediate sales"
+        "A": "Earning foreign exchange, stabilizing reserves, and diversifying non-oil output",
+        "B": "Exempting domestic commercial banks from maintaining statutory liquidity ratios",
+        "C": "Eliminating the need for ocean shipping vessels and port clearance agents",
+        "D": "Guaranteeing every online store visitor completes an instant cash purchase"
       },
       "correct_option": "A",
       "short_teacher_explanation": "Exporting generates hard foreign currency, stabilizes national exchange rates, and stimulates economic diversification."
@@ -9310,10 +9310,10 @@
       "difficulty": "moderate",
       "question_text": "Spreading sales operations across several international country markets helps a commercial company mitigate risk by:",
       "options": {
-        "A": "The legal risk of product rejection and import seizures by customs authorities",
-        "B": "The loss of brand reputation and consumer trust in foreign target markets",
-        "C": "Allowing the enterprise to bypass international patent registration rules",
-        "D": "Exposing company executives to financial penalties and legal liability"
+        "A": "Concentrating 100% of corporate factories and sales inside one single town",
+        "B": "Borrowing short-term speculative funds in volatile foreign currencies only",
+        "C": "Offsetting downturns in one national market with strong sales in other countries",
+        "D": "Eliminating quality control inspections across export packaging warehouses"
       },
       "correct_option": "C",
       "short_teacher_explanation": "Geographical diversification reduces overall corporate risk: poor performance in one market is cushioned by strong sales elsewhere."
@@ -9346,9 +9346,9 @@
       "difficulty": "easy",
       "question_text": "A prominent monetary feature of international marketing that distinguishes it from domestic marketing is:",
       "options": {
-        "A": "Fluctuations in international foreign exchange currency rates",
+        "A": "The widespread use of commodity tokens as universal legal tender",
         "B": "Differences in business languages, consumer cultures, and customs",
-        "C": "The widespread use of commodity tokens as universal legal tender",
+        "C": "Fluctuations in international foreign exchange currency rates",
         "D": "High import tariffs, customs quotas, and protectionist regulations"
       },
       "correct_option": "C",
@@ -9834,10 +9834,10 @@
       "difficulty": "moderate",
       "question_text": "Polymorphism in Object-Oriented Programming allows:",
       "options": {
-        "A": "Flash memory thumb drives",
-        "B": "Solid State Drives (SSD)",
-        "C": "Read-Only Memory (ROM)",
-        "D": "Random Access Memory (RAM)"
+        "A": "Hardware transistors to store volatile boot firmware inside magnetic disks",
+        "B": "Web browsers to compile high-level SQL statements without database servers",
+        "C": "Network switches to encrypt Ethernet frames with symmetric keys automatically",
+        "D": "Objects of different subclasses to respond uniquely to the same method call"
       },
       "correct_option": "D",
       "short_teacher_explanation": "Polymorphism ('many forms') allows unified method calls to behave differently based on the underlying instantiated object."
@@ -9888,10 +9888,10 @@
       "difficulty": "moderate",
       "question_text": "In modern software engineering, the Agile methodology is favored over the Waterfall model primarily because Agile:",
       "options": {
-        "A": "Guarantees zero logical bugs or execution errors",
-        "B": "Executes faster because translation occurs beforehand",
-        "C": "Requires no computer memory to run",
-        "D": "Allows immediate line-by-line debugging at runtime"
+        "A": "Guarantees zero logical software defects without performing any code testing",
+        "B": "Supports iterative delivery, continuous user feedback, and rapid adaptation",
+        "C": "Requires zero computer memory allocation regardless of application workload",
+        "D": "Prohibits direct communication with clients until final system handover day"
       },
       "correct_option": "B",
       "short_teacher_explanation": "Agile embraces iterative development, continuous client feedback, and flexible adaptation throughout the project lifecycle."
@@ -9960,10 +9960,10 @@
       "difficulty": "moderate",
       "question_text": "The primary advantage of IPv6 (128-bit address space) over IPv4 (32-bit address space) is that IPv6:",
       "options": {
-        "A": "Facilitates secure remote access to school or organizational networks over the Internet",
-        "B": "Eliminates the need for physical cabling across local computer networks",
-        "C": "Prevents computer viruses from infecting workstation hard drives",
-        "D": "Increases broadband Internet download speeds automatically"
+        "A": "Provides a vastly larger 128-bit address space solving IPv4 exhaustion",
+        "B": "Eliminates the need for physical routing cables across local area networks",
+        "C": "Prevents malicious software viruses from executing inside workstation RAM",
+        "D": "Increases acoustic speaker volume automatically on multimedia laptops"
       },
       "correct_option": "A",
       "short_teacher_explanation": "IPv6 expands addressing to 128 bits, resolving IPv4 address exhaustion in the era of mobile and IoT devices."

@@ -122,7 +122,9 @@ def verify_all():
         "Q_SS3_MKT_026",
         "offline-download-section",
         "download-offline-btn",
-        "Need to use the CBT without internet?"
+        "Need to use the CBT without internet?",
+        "portal-gate-screen",
+        "portal-gate-pin-input"
     ]
     for sym in required_bundle_symbols:
         if sym not in bundle_content:
@@ -168,8 +170,8 @@ def verify_all():
     if browser_data.get("overall_status") != "ALL_TESTS_PASSED":
         errors.append(f"real_browser_test_report.json overall_status is {browser_data.get('overall_status')}")
     tests_list = browser_data.get("tests", [])
-    if len(tests_list) != 10:
-        errors.append(f"real_browser_test_report.json has {len(tests_list)} tests, expected 10")
+    if len(tests_list) != 11:
+        errors.append(f"real_browser_test_report.json has {len(tests_list)} tests, expected 11")
     for t in tests_list:
         if t[1] != "PASS":
             errors.append(f"Browser test failure in {t[0]}: {t[2]}")

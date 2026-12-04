@@ -136,6 +136,21 @@ async def run_tests():
         await client.send_cmd("Page.navigate", {"url": APP_URL})
         await asyncio.sleep(2)
 
+        async def unlock_portal_gate():
+            return await client.evaluate("""
+                (() => {
+                    const pins = window.CBT_ANTI_CHEAT.getValidPins();
+                    const input = document.getElementById('portal-gate-pin-input');
+                    const btn = document.getElementById('portal-gate-unlock-btn');
+                    if (!input || !btn) return { ok: false, error: 'Portal gate elements missing' };
+                    input.value = pins[0];
+                    btn.click();
+                    const gateHidden = document.getElementById('portal-gate-screen').classList.contains('hidden');
+                    const loginVisible = !document.getElementById('login-screen').classList.contains('hidden');
+                    return { ok: gateHidden && loginVisible, gateHidden, loginVisible };
+                })()
+            """)
+
         test_results = []
 
         # ----------------------------------------------------------------------
@@ -144,6 +159,44 @@ async def run_tests():
         print("[TEST 1] Testing Multi-Viewport Responsive Layout, Element Bounding Boxes & Zero Overflow...")
 
         layout_failures = []
+
+        PORTAL_GATE_BOX_ITEMS_JS = """[
+            { name: '.app-header', sel: '.app-header' },
+            { name: '.portal-gate-wrapper', sel: '.portal-gate-wrapper' },
+            { name: '.portal-gate-header', sel: '.portal-gate-header' },
+            { name: '#portal-gate-pin-input', sel: '#portal-gate-pin-input' },
+            { name: '#portal-gate-unlock-btn', sel: '#portal-gate-unlock-btn' }
+        ]"""
+
+        # Audit Portal Gate responsive boxes before unlocking (at 1440, 768, 390, 360)
+        for gname, gw, gh, gmob in [("Desktop", 1440, 1000, False), ("Tablet", 768, 1024, False), ("Mobile Large", 390, 844, True), ("Mobile Small", 360, 800, True)]:
+            await client.set_viewport(gw, gh, mobile=gmob)
+            await asyncio.sleep(0.25)
+            # Re-verify audit helper uses portal-gate card
+            gres = await client.evaluate(f"""
+                (() => {{
+                    const iw = window.innerWidth;
+                    const sw = document.documentElement.scrollWidth;
+                    const errs = [];
+                    for (const item of {PORTAL_GATE_BOX_ITEMS_JS}) {{
+                        const el = document.querySelector(item.sel);
+                        if (!el) {{ errs.push(item.name + ' missing'); continue; }}
+                        const r = el.getBoundingClientRect();
+                        if (r.left < -0.5) errs.push(item.name + ' left < 0');
+                        if (r.right > iw + 0.5) errs.push(item.name + ' right > innerWidth');
+                    }}
+                    if (sw > iw) errs.push('scrollWidth > innerWidth');
+                    return {{ sw, iw, errs }};
+                }})()
+            """)
+            if gres['errs']:
+                layout_failures.append(f"{gname} PortalGate: " + "; ".join(gres['errs']))
+
+        await client.set_viewport(1440, 1000, mobile=False)
+        await asyncio.sleep(0.2)
+        unlock_res = await unlock_portal_gate()
+        if not unlock_res.get("ok"):
+            layout_failures.append(f"Portal gate initial unlock failed: {unlock_res}")
 
         # Helper to audit bounding boxes
         async def audit_screen_boxes(screen_name, elements_js, viewport_w, viewport_h):
@@ -316,6 +369,7 @@ async def run_tests():
             await client.evaluate("localStorage.clear();")
             await client.send_cmd("Page.navigate", {"url": APP_URL})
             await asyncio.sleep(1.5)
+            await unlock_portal_gate()
             await client.set_viewport(w, h, mobile=True)
             await asyncio.sleep(0.4)
 
@@ -395,6 +449,7 @@ async def run_tests():
         await client.evaluate("localStorage.clear();")
         await client.send_cmd("Page.navigate", {"url": APP_URL})
         await asyncio.sleep(1.5)
+        await unlock_portal_gate()
         await client.set_viewport(1440, 1000, mobile=False)
 
         # ----------------------------------------------------------------------
@@ -586,6 +641,8 @@ async def run_tests():
         print("[TEST 6] Testing Single-Paper Retake Lock Enforcement...")
         await client.evaluate("document.getElementById('new-exam-btn').click();")
         await asyncio.sleep(0.3)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
 
         await client.evaluate("""
             (() => {
@@ -654,6 +711,8 @@ async def run_tests():
         # Return to start screen
         await client.evaluate("document.getElementById('new-exam-btn').click();")
         await asyncio.sleep(0.3)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
 
         # Select COMMERCIAL Department, Paper 4 for FATIMA BELLO
         await client.evaluate("""
@@ -717,6 +776,8 @@ async def run_tests():
         await client.evaluate("localStorage.clear();")
         await client.send_cmd("Page.navigate", {"url": APP_URL})
         await asyncio.sleep(1.5)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
 
         # Step 8.2: Register candidate KABIRU MUSA, SS3, Science, Paper 2 (English, Physics, Chemistry)
         await client.evaluate("""
@@ -968,6 +1029,8 @@ async def run_tests():
         # Step 8.10: Verify retake lock is now active for KABIRU MUSA
         await client.evaluate("document.getElementById('new-exam-btn').click();")
         await asyncio.sleep(0.3)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
         await client.evaluate("""
             (() => {
                 document.getElementById('reg-number').value = 'SHIS/SS3/099';
@@ -1034,6 +1097,7 @@ async def run_tests():
         await client.evaluate("localStorage.clear();")
         await client.send_cmd("Page.navigate", {"url": APP_URL})
         await asyncio.sleep(1.5)
+        await unlock_portal_gate()
         await client.set_viewport(1440, 1000, mobile=False)
 
         await client.evaluate("""
@@ -1281,6 +1345,8 @@ async def run_tests():
         print("    - Testing sequential attempt isolation (Candidate B)...")
         await client.evaluate("document.getElementById('new-exam-btn').click();")
         await asyncio.sleep(0.4)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
 
         await client.evaluate("""
             (() => {
@@ -1434,6 +1500,8 @@ async def run_tests():
         print("    - Testing fullscreen re-entry behavioral state transitions (Candidate D)...")
         await client.evaluate("document.getElementById('new-exam-btn').click();")
         await asyncio.sleep(0.4)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
         await client.evaluate("""
             (() => {
                 document.getElementById('student-name').value = 'FULLSCREEN AUDIT CANDIDATE';
@@ -1548,6 +1616,113 @@ async def run_tests():
         else:
             test_results.append(("Test 10: Anti-Cheat Focus-Loss, PIN Authorization & Responsive Overlay", "FAIL", f"Errors: ModalLock: {modal_bypass_lock_status}, Return: {return_to_exam_status}, Reload: {reload_resume_status}, CandA: {candA_result}, CandBInit: {candB_initial_state}, CandBRes: {candB_result}"))
             print("    -> FAIL: Anti-cheat validation failed.\n")
+
+        # ----------------------------------------------------------------------
+        # TEST 11: Supervisor Startup Portal Access Gate (Block Registration & Download Until PIN)
+        # ----------------------------------------------------------------------
+        print("[TEST 11] Testing Supervisor Startup Portal Access Gate...")
+        await client.evaluate("localStorage.clear();")
+        await client.send_cmd("Page.navigate", {"url": APP_URL})
+        await asyncio.sleep(1.5)
+
+        initial_gate_state = await client.evaluate("""
+            (() => {
+                const gate = document.getElementById('portal-gate-screen');
+                const login = document.getElementById('login-screen');
+                const dlBtn = document.getElementById('download-offline-btn');
+                return {
+                    gateVisible: gate && !gate.classList.contains('hidden'),
+                    loginHidden: login && login.classList.contains('hidden'),
+                    downloadHidden: !dlBtn || dlBtn.offsetParent === null
+                };
+            })()
+        """)
+        print(f"    - Initial Load -> Gate visible: {initial_gate_state['gateVisible']}, Login hidden: {initial_gate_state['loginHidden']}, Download hidden: {initial_gate_state['downloadHidden']}")
+
+        # Bad PIN rejected + bypass attempt blocked
+        bad_gate_state = await client.evaluate("""
+            (() => {
+                document.getElementById('portal-gate-pin-input').value = '9999';
+                document.getElementById('portal-gate-unlock-btn').click();
+                const errEl = document.getElementById('portal-gate-error');
+                const errVisible = errEl && !errEl.classList.contains('hidden');
+                const loginStillHidden = document.getElementById('login-screen').classList.contains('hidden');
+                // Attempt direct start button bypass while locked
+                document.getElementById('student-name').value = 'BYPASS TEST';
+                document.getElementById('reg-number').value = 'SHIS/BYP/001';
+                document.getElementById('start-btn').click();
+                const cbtHidden = document.getElementById('cbt-screen').classList.contains('hidden');
+                const sessionNull = localStorage.getItem('SHIS_CBT_ACTIVE_SESSION') === null;
+                return { errVisible, loginStillHidden, cbtHidden, sessionNull };
+            })()
+        """)
+        print(f"    - Bad PIN & Bypass -> Error visible: {bad_gate_state['errVisible']}, Login still hidden: {bad_gate_state['loginStillHidden']}, Bypass blocked: {bad_gate_state['cbtHidden'] and bad_gate_state['sessionNull']}")
+
+        # Valid PIN unlocks registration & offline download
+        valid_unlock = await unlock_portal_gate()
+        dl_visible_after_unlock = await client.evaluate("document.getElementById('download-offline-btn').offsetParent !== null")
+        print(f"    - Valid PIN Unlock -> Unlocked: {valid_unlock.get('ok')}, Download visible: {dl_visible_after_unlock}")
+
+        # Page reload while on login screen must re-lock the portal
+        await client.send_cmd("Page.reload")
+        await asyncio.sleep(1.5)
+        relock_on_refresh = await client.evaluate("""
+            (() => ({
+                gateVisible: !document.getElementById('portal-gate-screen').classList.contains('hidden'),
+                loginHidden: document.getElementById('login-screen').classList.contains('hidden')
+            }))()
+        """)
+        print(f"    - Refresh while on start screen -> Re-locked: {relock_on_refresh['gateVisible'] and relock_on_refresh['loginHidden']}")
+
+        # Unlock, complete an exam, click New Candidate Session -> must re-lock
+        await unlock_portal_gate()
+        await client.evaluate("""
+            (() => {
+                document.getElementById('student-name').value = 'GATE TEST STUDENT';
+                document.getElementById('reg-number').value = 'SHIS/GATE/001';
+                document.getElementById('start-btn').click();
+            })()
+        """)
+        await asyncio.sleep(0.5)
+        await client.evaluate("""
+            (() => {
+                document.getElementById('submit-exam-btn').click();
+                document.getElementById('modal-confirm-btn').click();
+            })()
+        """)
+        await asyncio.sleep(0.5)
+        await client.evaluate("document.getElementById('new-exam-btn').click();")
+        await asyncio.sleep(0.3)
+        relock_after_exam = await client.evaluate("""
+            (() => ({
+                gateVisible: !document.getElementById('portal-gate-screen').classList.contains('hidden'),
+                loginHidden: document.getElementById('login-screen').classList.contains('hidden')
+            }))()
+        """)
+        print(f"    - After finishing exam (New Session click) -> Re-locked: {relock_after_exam['gateVisible'] and relock_after_exam['loginHidden']}")
+
+        test11_pass = (
+            initial_gate_state['gateVisible'] and
+            initial_gate_state['loginHidden'] and
+            initial_gate_state['downloadHidden'] and
+            bad_gate_state['errVisible'] and
+            bad_gate_state['loginStillHidden'] and
+            bad_gate_state['cbtHidden'] and
+            bad_gate_state['sessionNull'] and
+            valid_unlock.get('ok') and
+            dl_visible_after_unlock and
+            relock_on_refresh['gateVisible'] and
+            relock_on_refresh['loginHidden'] and
+            relock_after_exam['gateVisible'] and
+            relock_after_exam['loginHidden']
+        )
+
+        if test11_pass:
+            test_results.append(("Test 11: Supervisor Startup Portal Access Gate", "PASS", "Portal locked on load, registration and offline download hidden, bad PIN rejected, bypass blocked, re-locks on page refresh and after exam completion"))
+            print("    -> PASS: Startup portal access gate enforced across initial load, refresh, and post-exam reset.\n")
+        else:
+            test_results.append(("Test 11: Supervisor Startup Portal Access Gate", "FAIL", f"States: init={initial_gate_state}, bad={bad_gate_state}, refresh={relock_on_refresh}, after={relock_after_exam}"))
+            print("    -> FAIL: Startup portal access gate failed.\n")
 
         # ----------------------------------------------------------------------
         # FINAL REPORT GENERATION & SCREENSHOT SYNC

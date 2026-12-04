@@ -678,6 +678,29 @@ assert(resPaperMismatch.savedAttempt.securitySummary.totalViolations === 0, 'Pap
 assert(global.localStorage.getItem('SHIS_CBT_SECURITY_LOCK') === null, 'Stale Paper 1 record safely purged');
 
 // ---------------------------------------------------------------------------
+// SECTION J: Startup Portal Gate Activation & Isolation Rules
+// ---------------------------------------------------------------------------
+console.log('\n--- J. Startup Portal Gate Activation & Isolation Rules ---');
+
+// Verify focus-loss does not falsely trigger in-exam security lock while portal gate is active
+antiCheat.resetSecurityForNewAttempt();
+antiCheat.init({
+  isExamActive: () => false, // Startup portal gate screen is displayed; #cbt-screen is hidden
+  getCandidateContext: () => ({})
+});
+const lockedDuringGate = antiCheat.triggerLock('blur');
+assert(lockedDuringGate === false, 'Blur during startup portal gate does not trigger in-exam security overlay');
+assert(antiCheat.isLocked() === false, 'Anti-cheat lock remains inactive on startup portal gate');
+
+// Verify portal gate authorization uses identical time-based invigilator PIN math & rejects arbitrary codes
+const gateTestTime = new Date(2026, 9, 25, 9, 5, 0); // 09:05 AM
+assert(antiCheat.verifyPin('0905', gateTestTime) === true, 'Portal gate accepts valid 0905 supervisor PIN');
+assert(antiCheat.verifyPin('0904', gateTestTime) === true, 'Portal gate accepts 1-minute rollover 0904 PIN');
+assert(antiCheat.verifyPin('0000', gateTestTime) === false, 'Portal gate rejects arbitrary PIN 0000');
+assert(antiCheat.verifyPin('1234', gateTestTime) === false, 'Portal gate rejects arbitrary PIN 1234');
+assert(antiCheat.verifyPin('905', gateTestTime) === false, 'Portal gate rejects 3-digit PIN');
+
+// ---------------------------------------------------------------------------
 // Final Summary
 // ---------------------------------------------------------------------------
 console.log('\n' + '='.repeat(80));

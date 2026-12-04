@@ -2,7 +2,7 @@
 ## Offline Computer-Based Testing System (`cbt_questions_v2`)
 
 > **Application Status:** PRODUCTION-READY, CURRICULUM-ALIGNED, FAIL-CLOSED & ANTI-CHEAT ENFORCED  
-> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.83 MB / 1,921,438 bytes)  
+> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.84 MB / 1,929,679 bytes)  
 > **Target Environment:** Microsoft Edge & Google Chrome (Offline, Zero-Dependency)  
 > **Target School:** Standard Height International School  
 > **Curriculum Standard:** NERDC Nigerian Senior Secondary Curriculum (First Term)  
@@ -56,15 +56,16 @@ This report provides the authoritative, current verification record for the `cbt
    - **Strict 5-Field Attempt Identity Verification:** Security records are bound to `attemptId`, registration number, class, department, and paper number (`matchesAttempt()`). Mismatched or stale records belonging to other candidates or papers are safely purged and cannot lock or transfer counts to subsequent candidates.
    - **Decoupled Fullscreen State & Behavioral Re-Entry:** Fully decouples sticky historical entry (`fullscreenWasEnteredForAttempt`), transient browser state (`fullscreenCurrentlyActive`), re-entry necessity (`fullscreenReentryRequired`), and truthful status (`fullscreenStatus`). Exiting fullscreen preserves the sticky flag and sets `fullscreenReentryRequired = true`. PIN authorization invokes `requestFullscreen()`; successful resolution restores active fullscreen, while rejected promises record `reentry_failed` without claiming active status and without triggering repeated lock loops, while blur/visibility protection remains active.
    - **Invigilator PIN Protection:** Strict 4-digit input restriction (`maxlength="4" pattern="\d{4}"`), with dynamic local time authorization (24h/12h `HHMM` with 1-minute rollover grace; leading zeroes preserved).
+   - **Startup Portal Access Gate:** Blocks candidate registration and the **Download Offline CBT** card behind `#portal-gate-screen` on every fresh page load, page refresh, and post-exam return (`New Session`), using strictly in-memory gate state unlocked only via valid invigilator PIN (while safely allowing uninterrupted recovery/auto-submit for active/expired candidate sessions).
    - **Absolute Deadline Continuity:** The exam timer counts down from the candidate's absolute epoch deadline while locked; auto-submits upon expiry even under active lock.
-   - Unit test suite ([`scripts/test_anti_cheat.js`](file:///C:/Users/joema/cbt_questions_v2/scripts/test_anti_cheat.js)): **125 / 125 Assertions Passed (100%)** across PIN math, state gating, modal bypass closure, storage sanitization, reload audit hydration, sequential resets, identity/paper mismatch isolation, behavioral fullscreen re-entry, and expired session auto-submission.
+   - Unit test suite ([`scripts/test_anti_cheat.js`](file:///C:/Users/joema/cbt_questions_v2/scripts/test_anti_cheat.js)): **132 / 132 Assertions Passed (100%)** across PIN math, state gating, modal bypass closure, storage sanitization, reload audit hydration, sequential resets, identity/paper mismatch isolation, behavioral fullscreen re-entry, expired session auto-submission, and Startup Portal Gate isolation.
 
 6. **Standalone Offline Bundle Compilation (`offline_cbt.html`):**
-   - Single zero-dependency executable file (1.83 MB / 1,921,438 bytes).
-   - Verified that `offline_cbt.html` inlines the complete fail-closed selector (`matchCurriculumRecord`, `isQuestionEligible`, `filterEligibleQuestions`, `CBT_CURRICULUM_MATCHER`), updated native anti-cheat engine (`CBT_ANTI_CHEAT`), updated master banks, all 7 rewritten questions, and the start page offline download section.
+   - Single zero-dependency executable file (1.84 MB / 1,929,679 bytes).
+   - Verified that `offline_cbt.html` inlines the complete fail-closed selector (`matchCurriculumRecord`, `isQuestionEligible`, `filterEligibleQuestions`, `CBT_CURRICULUM_MATCHER`), updated native anti-cheat engine (`CBT_ANTI_CHEAT`), Startup Portal Gate (`portal-gate-screen`), repaired master banks, and the start page offline download section.
 
 7. **Real Browser CDP Testing (Microsoft Edge):**
-   - Genuine headless Microsoft Edge test suite ([`scripts/real_browser_test.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/real_browser_test.py)): **All 10 Test Suites Passed**.
+   - Genuine headless Microsoft Edge test suite ([`scripts/real_browser_test.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/real_browser_test.py)): **All 11 Test Suites Passed**.
    - Bounding-box verification across 360px and 390px mobile viewports confirmed zero horizontal overflow and strict element containment across Login, Exam, Result, and Security Overlay screens.
 
 ---
@@ -302,6 +303,7 @@ Headless Microsoft Edge automation ([`scripts/real_browser_test.py`](file:///C:/
 | **Test 8: Absolute Deadline Expiry & Auto-Submit** | Auto-submit triggers immediately when deadline expires on page reload; master bank score fidelity verified | **PASS** |
 | **Test 9: Absence of Discard Button** | Confirmed zero candidate-facing discard attempt buttons in DOM | **PASS** |
 | **Test 10: Anti-Cheat Focus-Loss, PIN Authorization & Responsive Overlay** | Focus-loss lock triggered, mobile 360/390 layout verified without overflow, incorrect PIN rejected, reload restored lock directly, valid PIN unlocked, submission-modal bypass prevented, audit history preserved across reload/resume, sequential Candidate B attempt started with zero violations, Candidate C expired reload auto-submission with preserved violations and failed PINs without PIN prompt, Candidate D fullscreen exit, PIN unlock, and graceful rejection handling without lock loops, Statement of Result security audit verification, active lock cleared | **PASS** |
+| **Test 11: Supervisor Startup Portal Access Gate** | Portal locked on initial load concealing registration and offline download, bad PIN rejected, `start-btn` bypass blocked cleanly, valid PIN reveals controls, reloads/refreshes and post-exam resets re-lock automatically | **PASS** |
 
 ### Verified Mobile Screenshots (360px and 390px Viewports)
 ````carousel
@@ -328,7 +330,7 @@ Headless Microsoft Edge automation ([`scripts/real_browser_test.py`](file:///C:/
 
 Every validator and test runner in the codebase executes with zero failures:
 
-1. `node scripts/test_anti_cheat.js` -> **125 / 125 PASSED** (15 security areas: PIN math, rollover, submission-modal bypass closure, zero leaks, reload history hydration, sequential reset, identity/paper mismatch protection, decoupled fullscreen re-entry & rejection handling without lock loops, and expired-session auto-submission preservation)
+1. `node scripts/test_anti_cheat.js` -> **132 / 132 PASSED** (16 security areas including Section J Startup Portal Access Gate, PIN math, rollover, submission-modal bypass closure, zero leaks, reload history hydration, sequential reset, identity/paper mismatch protection, decoupled fullscreen re-entry & rejection handling without lock loops, and expired-session auto-submission preservation)
 2. `node scripts/test_curriculum_matcher.js` -> **18 / 18 PASSED** (Fail-closed matching & multi-week range support)
 3. `node scripts/validate_curriculum.js` -> **21 / 21 PASSED** (Curriculum structure & authoritative counts: 417 teachable, 220 excluded)
 4. `python scripts/validate_curriculum.py` -> **51 / 51 Schemes PASSED** (0 errors, 0 warnings across all subjects)
@@ -339,7 +341,7 @@ Every validator and test runner in the codebase executes with zero failures:
 9. `python scripts/audit_duplicates_and_distractors.py` -> **0 Duplicates (0 Exact, 0 Changed-Number, 0 Changed-Word)**
 10. `node scripts/verify_normalized_probability.js` -> **51 / 51 Subjects Monotonic (1,020,000 Questions Sampled, Exit Code 0)**
 11. `python scripts/verify_artifact_consistency.py` -> **ALL ARTIFACTS 100% SYNCHRONIZED & CONSISTENT**
-12. `python scripts/real_browser_test.py` -> **10 / 10 Browser Test Suites PASSED** (Genuine Edge CDP testing)
+12. `python scripts/real_browser_test.py` -> **11 / 11 Browser Test Suites PASSED** (Genuine Edge CDP testing)
 
 ---
 

@@ -1649,4 +1649,81 @@ body.exam-security-locked .main-content > section {
   overflow-wrap: anywhere;
 }
 
+/* Supervisor Startup Portal Access Gate */
+.portal-gate-wrapper {
+  max-width: 520px;
+  width: 100%;
+  margin: 36px auto;
+  box-shadow: var(--shadow-md);
+  border-top: 5px solid var(--primary-navy);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.portal-gate-header {
+  text-align: center;
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.portal-gate-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  font-size: 1.75rem;
+  margin-bottom: 12px;
+}
+
+.portal-gate-header h2 {
+  font-size: clamp(1.15rem, 4.5vw, 1.4rem);
+  color: var(--primary-navy);
+  font-weight: 700;
+  line-height: 1.3;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.portal-gate-header p {
+  color: var(--text-muted);
+  font-size: clamp(0.84rem, 3vw, 0.92rem);
+  margin-top: 8px;
+  line-height: 1.45;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.portal-gate-pin-input {
+  width: 100%;
+  text-align: center;
+  font-size: 1.5rem;
+  letter-spacing: 0.45em;
+  font-family: monospace;
+  padding: 12px 14px;
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  box-sizing: border-box;
+}
+
+.portal-gate-pin-input:focus {
+  border-color: var(--primary-navy);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(15, 39, 68, 0.15);
+}
+
+.portal-gate-note {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+  font-size: clamp(0.75rem, 2.8vw, 0.82rem);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
 

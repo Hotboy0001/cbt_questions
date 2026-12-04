@@ -23,6 +23,7 @@
   // Application State
   const state = {
     attemptId: null,
+    isPortalUnlocked: false,
     candidate: {
       fullName: '',
       regNumber: '',
@@ -61,6 +62,11 @@
 
   function initDOMElements() {
     el = {
+      portalGateScreen: document.getElementById('portal-gate-screen'),
+      portalGateForm: document.getElementById('portal-gate-form'),
+      portalGatePinInput: document.getElementById('portal-gate-pin-input'),
+      portalGateError: document.getElementById('portal-gate-error'),
+      portalGateUnlockBtn: document.getElementById('portal-gate-unlock-btn'),
       loginScreen: document.getElementById('login-screen'),
       cbtScreen: document.getElementById('cbt-screen'),
       resultScreen: document.getElementById('result-screen'),
@@ -283,8 +289,86 @@
     }
   }
 
+  function showPortalGate() {
+    state.isPortalUnlocked = false;
+    if (el.portalGateError) {
+      el.portalGateError.classList.add('hidden');
+      el.portalGateError.textContent = '';
+    }
+    if (el.portalGatePinInput) {
+      el.portalGatePinInput.value = '';
+    }
+    if (el.portalGateScreen) {
+      el.portalGateScreen.classList.remove('hidden');
+    }
+    if (el.loginScreen) {
+      el.loginScreen.classList.add('hidden');
+    }
+    if (el.cbtScreen) {
+      el.cbtScreen.classList.add('hidden');
+    }
+    if (el.resultScreen) {
+      el.resultScreen.classList.add('hidden');
+    }
+    if (el.portalGatePinInput) {
+      setTimeout(() => el.portalGatePinInput.focus(), 50);
+    }
+  }
+
+  function hidePortalGateAndShowLogin() {
+    if (el.portalGateError) {
+      el.portalGateError.classList.add('hidden');
+      el.portalGateError.textContent = '';
+    }
+    if (el.portalGatePinInput) {
+      el.portalGatePinInput.value = '';
+    }
+    if (el.portalGateScreen) {
+      el.portalGateScreen.classList.add('hidden');
+    }
+    if (el.loginScreen) {
+      el.loginScreen.classList.remove('hidden');
+    }
+    if (el.studentNameInput) {
+      setTimeout(() => el.studentNameInput.focus(), 50);
+    }
+  }
+
+  function handlePortalGateUnlock(e) {
+    if (e && typeof e.preventDefault === 'function') {
+      e.preventDefault();
+    }
+    const rawPin = el.portalGatePinInput ? el.portalGatePinInput.value : '';
+    const isValid = Boolean(
+      window.CBT_ANTI_CHEAT &&
+      typeof window.CBT_ANTI_CHEAT.verifyPin === 'function' &&
+      window.CBT_ANTI_CHEAT.verifyPin(rawPin)
+    );
+
+    if (!isValid) {
+      state.isPortalUnlocked = false;
+      if (el.portalGateError) {
+        el.portalGateError.textContent = 'Incorrect invigilator PIN. Please obtain the current authorization PIN from an exam supervisor.';
+        el.portalGateError.classList.remove('hidden');
+      }
+      if (el.portalGatePinInput) {
+        el.portalGatePinInput.value = '';
+        el.portalGatePinInput.focus();
+      }
+      return false;
+    }
+
+    state.isPortalUnlocked = true;
+    hidePortalGateAndShowLogin();
+    return true;
+  }
+
   // Start Examination Handler
   function handleStartExam() {
+    if (!state.isPortalUnlocked) {
+      showPortalGate();
+      return;
+    }
     const fullName = el.studentNameInput.value.trim();
     const regNumber = el.regNumberInput.value.trim().toUpperCase();
     const department = el.departmentSelect.value;
@@ -424,6 +508,9 @@
 
   // Launch Examination Interface
   function launchExamInterface() {
+    if (el.portalGateScreen) {
+      el.portalGateScreen.classList.add('hidden');
+    }
     el.loginScreen.classList.add('hidden');
     el.resultScreen.classList.add('hidden');
     el.cbtScreen.classList.remove('hidden');
@@ -597,6 +684,9 @@
         </p>
       `;
 
+      if (el.portalGateScreen) {
+        el.portalGateScreen.classList.add('hidden');
+      }
       el.resumeModalOverlay.classList.remove('hidden');
 
     } catch (e) {
@@ -1104,6 +1194,9 @@
     clearActiveSession();
 
     // Transition to Result Screen
+    if (el.portalGateScreen) {
+      el.portalGateScreen.classList.add('hidden');
+    }
     el.loginScreen.classList.add('hidden');
     el.cbtScreen.classList.add('hidden');
     el.resultScreen.classList.remove('hidden');
@@ -1178,14 +1271,13 @@
       document.body.classList.remove('exam-security-locked');
     }
 
-    el.resultScreen.classList.add('hidden');
-    el.cbtScreen.classList.add('hidden');
-    el.loginScreen.classList.remove('hidden');
-
     el.studentNameInput.value = '';
     el.regNumberInput.value = '';
     showLoginError(null);
     checkLockStatus();
+
+    // Re-lock portal access gate so next session requires supervisor PIN
+    showPortalGate();
 
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -1232,6 +1324,19 @@
   // Application Initialization
   function init() {
     initDOMElements();
+
+    // Bind Supervisor Startup Portal Gate
+    if (el.portalGateForm) {
+      el.portalGateForm.addEventListener('submit', handlePortalGateUnlock);
+    }
+    if (el.portalGateUnlockBtn) {
+      el.portalGateUnlockBtn.addEventListener('click', handlePortalGateUnlock);
+    }
+    if (el.portalGatePinInput) {
+      el.portalGatePinInput.addEventListener('input', () => {
+        el.portalGatePinInput.value = el.portalGatePinInput.value.replace(/\D/g, '').slice(0, 4);
+      });
+    }
 
     el.departmentSelect.addEventListener('change', updatePaperOptions);
     el.classSelect.addEventListener('change', updatePaperDescription);

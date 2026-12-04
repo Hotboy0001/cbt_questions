@@ -19,7 +19,7 @@ The CBT platform is designed for flexible delivery in both web-hosted and offlin
   offline_cbt.html
   ```
 - **100% Offline:** Requires **no internet connection**, **no web server**, and **no installation**.
-- All styles, question banks (1,688 verified questions), curriculum alignment tables, deterministic selection logic, anti-cheat suspension, absolute deadline timers, and local storage scoring logic are inlined into this single 1.83 MB file.
+- All styles, question banks (1,688 verified questions), curriculum alignment tables, deterministic selection logic, anti-cheat suspension, absolute deadline timers, and local storage scoring logic are inlined into this single 1.84 MB file.
 - Double-click `offline_cbt.html` on any workstation running Microsoft Edge, Chrome, Firefox, or Safari to begin.
 
 ### Option C: Modular Source Repository
@@ -57,11 +57,12 @@ Examinations are organized by academic department (Science, Commercial, Arts) in
 
 ## 3. Examination Features & Candidate Interface
 
-### Start Screen & Candidate Verification
+### Start Screen & Supervisor Access Gate
+- **Startup Portal Gate:** Requires dynamic invigilator authorization PIN (`HHMM` 24h/12h clock with 1-minute rollover) on initial page load, page refresh, and post-exam return before revealing candidate registration or the offline bundle download link. Gate unlock state stays strictly in memory (`isPortalUnlocked`) so reloads re-lock automatically.
 - Enter Candidate Full Name (SURNAME First Middle) and Registration Number (e.g., `SHIS/SS1/014`).
 - Select Class Level (`SS1`, `SS2`, or `SS3`), Academic Department, and Paper Combination.
 - The start screen dynamically displays the subject list, question quota, duration, and pass mark before the candidate begins.
-- Includes a prominent **Download Offline CBT** section at the bottom for offline use.
+- Includes a prominent **Download Offline CBT** section at the bottom (revealed after invigilator unlock) for offline use.
 
 ### Examination Console & Question Palette
 - **Sticky Status Bar:** Displays candidate particulars, total answered count, progress percentage, and a live countdown timer.
@@ -148,7 +149,7 @@ To ensure examination integrity, the system records completed and submitted pape
 - **Total Master Repository:** **1,688 verified questions** with zero template duplicates and balanced option distributions (~25% each of A, B, C, D).
 - **Curriculum Classification:** 637 total week records evaluated (417 teachable weeks, 220 non-instructional excluded weeks).
 - **Fail-Closed Selection Gatekeeper:** Strict `matchCurriculumRecord` ensures questions without verified teachable curriculum records are rejected.
-- **Option Length Balancing:** Combined overall 25.9% (437 / 1,688) uniquely longest correct options, eliminating test-taking option-length bias.
+- **Option Length Balancing:** Combined overall 26.9% (454 / 1,688) uniquely longest correct options, eliminating test-taking option-length bias.
 
 ---
 
@@ -161,7 +162,7 @@ Administrators can recompile the single-file bundle at any time after making cha
 python scripts/build_offline_bundle.py
 ```
 
-The resulting `offline_cbt.html` file (1.83 MB) is completely self-contained and ready for offline distribution.
+The resulting `offline_cbt.html` file (1.84 MB) is completely self-contained and ready for offline distribution.
 
 ---
 
@@ -170,7 +171,7 @@ The resulting `offline_cbt.html` file (1.83 MB) is completely self-contained and
 All test runners operate offline via Node.js or Python:
 
 ```bash
-# Anti-Cheat Security Unit Test Suite (125 assertions across 15 security areas)
+# Anti-Cheat Security & Portal Gate Unit Test Suite (132 assertions)
 node scripts/test_anti_cheat.js
 
 # Fail-Closed Curriculum Matcher & Selector Gatekeeper (18 tests)
