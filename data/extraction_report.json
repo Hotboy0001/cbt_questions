@@ -8,7 +8,7 @@
       "SS3"
     ],
     "term": "First Term",
-    "total_schemes_extracted": 51,
+    "total_schemes_extracted": 54,
     "generated_date": "2026-10-16"
   },
   "subjects": {
@@ -36,7 +36,7 @@
           },
           {
             "week": "Week 3",
-            "topic": "Spoken English: Selected Consonant\nSounds (\u03b8, \u00f0, \u0292, \u0283) Vocabulary\nDevelopment: Vocabulary\nAssociated with Agriculture Reading\nComprehension",
+            "topic": "Spoken English: Selected Consonant\nSounds (θ, ð, ʒ, ʃ) Vocabulary\nDevelopment: Vocabulary\nAssociated with Agriculture Reading\nComprehension",
             "subtopics_count": 1
           },
           {
@@ -230,7 +230,7 @@
           },
           {
             "week": "Week 13",
-            "topic": "Spoken English - Words\nwith Schwa /\u0259/",
+            "topic": "Spoken English - Words\nwith Schwa /ə/",
             "subtopics_count": 1
           }
         ],
@@ -551,7 +551,7 @@
             "reason": "Midterm Break / Holiday (No academic instruction)"
           },
           {
-            "week": "Weeks 11\u201313",
+            "week": "Weeks 11–13",
             "topic": "Revision & Exams",
             "reason": "General Revision week without new teachable topics"
           }
@@ -620,7 +620,7 @@
             "reason": "Midterm Break / Holiday (No academic instruction)"
           },
           {
-            "week": "Weeks 11\u201313",
+            "week": "Weeks 11–13",
             "topic": "Revision & Exams",
             "reason": "General Revision week without new teachable topics"
           }
@@ -684,7 +684,7 @@
             "reason": "Midterm Break / Holiday (No academic instruction)"
           },
           {
-            "week": "Weeks 11\u201313",
+            "week": "Weeks 11–13",
             "topic": "Revision & Exams",
             "reason": "General Revision week without new teachable topics"
           },
@@ -760,7 +760,7 @@
             "reason": "Midterm Break / Holiday (No academic instruction)"
           },
           {
-            "week": "Weeks 11\u201313",
+            "week": "Weeks 11–13",
             "topic": "Revision & Exams",
             "reason": "General Revision week without new teachable topics"
           }
@@ -824,7 +824,7 @@
             "reason": "Midterm Break / Holiday (No academic instruction)"
           },
           {
-            "week": "Weeks 11\u201313",
+            "week": "Weeks 11–13",
             "topic": "Revision & Exams",
             "reason": "General Revision week without new teachable topics"
           },
@@ -893,7 +893,7 @@
             "reason": "Midterm Break / Holiday (No academic instruction)"
           },
           {
-            "week": "Weeks 11\u201313",
+            "week": "Weeks 11–13",
             "topic": "Revision & Exams",
             "reason": "General Revision week without new teachable topics"
           },
@@ -1873,7 +1873,7 @@
         "excluded_weeks_count": 4,
         "teaching_weeks": [
           {
-            "week": "Weeks 1\u20132",
+            "week": "Weeks 1–2",
             "topic": "Sets",
             "subtopics_count": 9
           },
@@ -2026,7 +2026,7 @@
             "subtopics_count": 2
           },
           {
-            "week": "Weeks 2\u20133",
+            "week": "Weeks 2–3",
             "topic": "Matrices and\nDeterminants",
             "subtopics_count": 5
           },
@@ -2036,17 +2036,17 @@
             "subtopics_count": 2
           },
           {
-            "week": "Weeks 5\u20136",
+            "week": "Weeks 5–6",
             "topic": "Probability\nDistributions",
             "subtopics_count": 4
           },
           {
-            "week": "Weeks 7\u20138",
+            "week": "Weeks 7–8",
             "topic": "Variance",
             "subtopics_count": 1
           },
           {
-            "week": "Weeks 9\u201310",
+            "week": "Weeks 9–10",
             "topic": "Correlation",
             "subtopics_count": 4
           }
@@ -2088,7 +2088,7 @@
           },
           {
             "week": "Week 3",
-            "topic": "Earth\u2019s Rotation and\nRevolution",
+            "topic": "Earth’s Rotation and\nRevolution",
             "subtopics_count": 2
           },
           {
@@ -2098,7 +2098,7 @@
           },
           {
             "week": "Week 6",
-            "topic": "The Earth\u2019s Structure",
+            "topic": "The Earth’s Structure",
             "subtopics_count": 2
           },
           {
@@ -2172,7 +2172,7 @@
           },
           {
             "week": "Week 4",
-            "topic": "Earth\u2019s External Processes and\nLandform Development",
+            "topic": "Earth’s External Processes and\nLandform Development",
             "subtopics_count": 2
           },
           {
@@ -2475,7 +2475,7 @@
         "excluded_weeks_count": 3,
         "teaching_weeks": [
           {
-            "week": "Weeks 1\u20132",
+            "week": "Weeks 1–2",
             "topic": "Military Rule in Nigeria",
             "subtopics_count": 4
           },
@@ -2496,12 +2496,12 @@
           },
           {
             "week": "Week 6",
-            "topic": "Nigeria\u2019s Foreign Policy I",
+            "topic": "Nigeria’s Foreign Policy I",
             "subtopics_count": 4
           },
           {
             "week": "Week 8",
-            "topic": "Nigeria\u2019s Foreign Policy II",
+            "topic": "Nigeria’s Foreign Policy II",
             "subtopics_count": 6
           },
           {
@@ -2532,7 +2532,7 @@
             "reason": "General Revision week without new teachable topics"
           },
           {
-            "week": "Weeks 13\u201314",
+            "week": "Weeks 13–14",
             "topic": "Examination",
             "reason": "End of term Examination or Closing activities"
           }
@@ -2577,12 +2577,12 @@
           },
           {
             "week": "Week 8",
-            "topic": "God\u2019s Love for Man",
+            "topic": "God’s Love for Man",
             "subtopics_count": 1
           },
           {
             "week": "Week 9",
-            "topic": "God\u2019s Love for One Another",
+            "topic": "God’s Love for One Another",
             "subtopics_count": 1
           },
           {
@@ -2950,7 +2950,7 @@
           },
           {
             "week": "Week 2",
-            "topic": "Dramatic Personae of William\nShakespeare\u2019s Antony and Cleopatra",
+            "topic": "Dramatic Personae of William\nShakespeare’s Antony and Cleopatra",
             "subtopics_count": 2
           },
           {
@@ -2979,7 +2979,7 @@
             "subtopics_count": 3
           },
           {
-            "week": "Weeks 9\u201310",
+            "week": "Weeks 9–10",
             "topic": "Introduction to Unseen Poem",
             "subtopics_count": 3
           },
@@ -3949,11 +3949,142 @@
           }
         ]
       }
+    },
+    "Diction (Oral English)": {
+      "SS1": {
+        "class": "SS1",
+        "subject": "Diction (Oral English)",
+        "source_pages": [
+          1
+        ],
+        "total_weeks": 6,
+        "teaching_weeks_count": 6,
+        "excluded_weeks_count": 0,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Section A: Consonant Sounds (Articulation & Contrasts)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Section A & B: Silent Letters, /j/ Glides & Consonant Clusters",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Section D: Phonemic Transcription & Sound Recognition",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 5",
+            "topic": "Section E: Word Stress Placement",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Section E: Suffix Stress Rules, Emphatic Stress & Syllables",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": []
+      },
+      "SS2": {
+        "class": "SS2",
+        "subject": "Diction (Oral English)",
+        "source_pages": [
+          1
+        ],
+        "total_weeks": 6,
+        "teaching_weeks_count": 6,
+        "excluded_weeks_count": 0,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Section A: Consonant Sounds (Articulation & Contrasts)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Section A & B: Silent Letters, /j/ Glides & Consonant Clusters",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Section D: Phonemic Transcription & Sound Recognition",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 5",
+            "topic": "Section E: Word Stress Placement",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Section E: Suffix Stress Rules, Emphatic Stress & Syllables",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": []
+      },
+      "SS3": {
+        "class": "SS3",
+        "subject": "Diction (Oral English)",
+        "source_pages": [
+          1
+        ],
+        "total_weeks": 6,
+        "teaching_weeks_count": 6,
+        "excluded_weeks_count": 0,
+        "teaching_weeks": [
+          {
+            "week": "Week 1",
+            "topic": "Section A: Consonant Sounds (Articulation & Contrasts)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 2",
+            "topic": "Section A & B: Silent Letters, /j/ Glides & Consonant Clusters",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 3",
+            "topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 4",
+            "topic": "Section D: Phonemic Transcription & Sound Recognition",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 5",
+            "topic": "Section E: Word Stress Placement",
+            "subtopics_count": 3
+          },
+          {
+            "week": "Week 6",
+            "topic": "Section E: Suffix Stress Rules, Emphatic Stress & Syllables",
+            "subtopics_count": 3
+          }
+        ],
+        "excluded_weeks": []
+      }
     }
   },
   "overall_summary": {
-    "total_weeks_extracted": 637,
-    "total_teaching_weeks": 417,
+    "total_weeks_extracted": 655,
+    "total_teaching_weeks": 435,
     "total_excluded_weeks": 220,
     "total_anomalies_detected": 4
   },

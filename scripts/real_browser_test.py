@@ -137,6 +137,11 @@ async def run_tests():
         await asyncio.sleep(2)
 
         async def unlock_portal_gate():
+            for _ in range(50):
+                ready = await client.evaluate("Boolean(window.CBT_ANTI_CHEAT && document.getElementById('portal-gate-unlock-btn'))")
+                if ready:
+                    break
+                await asyncio.sleep(0.1)
             return await client.evaluate("""
                 (() => {
                     const pins = window.CBT_ANTI_CHEAT.getValidPins();
@@ -1723,6 +1728,96 @@ async def run_tests():
         else:
             test_results.append(("Test 11: Supervisor Startup Portal Access Gate", "FAIL", f"States: init={initial_gate_state}, bad={bad_gate_state}, refresh={relock_on_refresh}, after={relock_after_exam}"))
             print("    -> FAIL: Startup portal access gate failed.\n")
+
+        # ----------------------------------------------------------------------
+        # TEST 12: Shared Paper 5 (Diction / Oral English) Flow & Retake Lock
+        # ----------------------------------------------------------------------
+        print("[TEST 12] Testing Shared Paper 5 (Diction / Oral English) Exam Flow & Lock...")
+        await client.evaluate("localStorage.clear(); location.reload();")
+        await asyncio.sleep(0.5)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
+
+        p5_summary = await client.evaluate("""
+            (() => {
+                document.getElementById('student-name').value = 'ZAINAB ADAMU';
+                document.getElementById('reg-number').value = 'SHIS/SS2/077';
+                document.getElementById('class-select').value = 'SS2';
+                document.getElementById('class-select').dispatchEvent(new Event('change'));
+                document.getElementById('department-select').value = 'ARTS';
+                document.getElementById('department-select').dispatchEvent(new Event('change'));
+                document.getElementById('paper-select').value = '5';
+                document.getElementById('paper-select').dispatchEvent(new Event('change'));
+                return {
+                    desc: document.getElementById('paper-description').innerText,
+                    startDisabled: document.getElementById('start-btn').disabled
+                };
+            })()
+        """)
+        await asyncio.sleep(0.2)
+        await client.evaluate("document.getElementById('start-btn').click();")
+        await asyncio.sleep(0.4)
+
+        p5_exam = await client.evaluate("""
+            (() => {
+                const sess = JSON.parse(localStorage.getItem('SHIS_CBT_ACTIVE_SESSION'));
+                const tabs = document.querySelectorAll('.subject-tab-btn').length;
+                const matrix = document.querySelectorAll('.matrix-btn').length;
+                const timer = document.getElementById('timer-display').innerText;
+                const hasQ = sess && sess.examPaper && sess.examPaper.sections[0].questions.length;
+                const leaked = JSON.stringify(sess).includes('correct_option') || JSON.stringify(sess).includes('short_teacher_explanation');
+                // Answer first option and submit cleanly
+                const opt = document.querySelectorAll('.option-item')[0];
+                if (opt) opt.click();
+                document.getElementById('submit-exam-btn').click();
+                document.getElementById('modal-confirm-btn').click();
+                return { tabs, matrix, timer, hasQ, leaked };
+            })()
+        """)
+        await asyncio.sleep(0.4)
+        await client.evaluate("document.getElementById('new-exam-btn').click();")
+        await asyncio.sleep(0.3)
+        await unlock_portal_gate()
+        await asyncio.sleep(0.2)
+
+        p5_shared_lock = await client.evaluate("""
+            (() => {
+                document.getElementById('reg-number').value = 'SHIS/SS2/077';
+                document.getElementById('class-select').value = 'SS2';
+                document.getElementById('class-select').dispatchEvent(new Event('change'));
+                document.getElementById('department-select').value = 'SCIENCE';
+                document.getElementById('department-select').dispatchEvent(new Event('change'));
+                document.getElementById('paper-select').value = '5';
+                document.getElementById('paper-select').dispatchEvent(new Event('change'));
+                document.getElementById('reg-number').dispatchEvent(new Event('input'));
+                return {
+                    startDisabled: document.getElementById('start-btn').disabled,
+                    lockVisible: !document.getElementById('lock-error').classList.contains('hidden')
+                };
+            })()
+        """)
+        print(f"    - Paper 5 Summary: {p5_summary['desc'].replace(chr(10), ' ')[:95]}...")
+        print(f"    - Exam Launch -> Tabs: {p5_exam['tabs']}, Qs: {p5_exam['hasQ']}, Matrix: {p5_exam['matrix']}, Timer: {p5_exam['timer']}, Leaked: {p5_exam['leaked']}")
+        print(f"    - Cross-dept Science Paper 5 Lock -> Start disabled: {p5_shared_lock['startDisabled']}, Lock visible: {p5_shared_lock['lockVisible']}")
+
+        test12_pass = (
+            ('Diction (Oral English)' in p5_summary['desc']) and
+            ('15 Minutes' in p5_summary['desc']) and
+            (not p5_summary['startDisabled']) and
+            (p5_exam['tabs'] == 1) and
+            (p5_exam['hasQ'] == 20) and
+            (p5_exam['matrix'] == 20) and
+            (p5_exam['timer'] in ('15:00', '14:59', '14:58')) and
+            (not p5_exam['leaked']) and
+            p5_shared_lock['startDisabled'] and
+            p5_shared_lock['lockVisible']
+        )
+        if test12_pass:
+            test_results.append(("Test 12: Shared Paper 5 (Diction / Oral English)", "PASS", "20 Qs weighted from 25-item bank, 15:00 timer, zero leaks, SHARED_DICTION cross-dept lock enforced"))
+            print("    -> PASS: Paper 5 Diction (Oral English) verified end-to-end.\n")
+        else:
+            test_results.append(("Test 12: Shared Paper 5 (Diction / Oral English)", "FAIL", f"summary={p5_summary}, exam={p5_exam}, lock={p5_shared_lock}"))
+            print("    -> FAIL: Paper 5 Diction verification failed.\n")
 
         # ----------------------------------------------------------------------
         # FINAL REPORT GENERATION & SCREENSHOT SYNC

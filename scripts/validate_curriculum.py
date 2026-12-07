@@ -32,7 +32,8 @@ EXPECTED_SUBJECTS = [
     "Literature in English",
     "Financial Accounting",
     "Commerce",
-    "Marketing"
+    "Marketing",
+    "Diction (Oral English)"
 ]
 
 EXPECTED_CLASSES = ["SS1", "SS2", "SS3"]
@@ -157,7 +158,7 @@ def run_validation():
                 rep_t = rep.get("subjects", {}).get(subj, {}).get(cls, {}).get("teaching_weeks_count", 0)
                 if curr_t != rep_t:
                     errors.append(f"Count mismatch for {cls} {subj}: curriculum has {curr_t}, extraction report has {rep_t}")
-        print("\n[PASS] extraction_report.json is 100% consistent with curriculum.json across all 51 schemes")
+        print("\n[PASS] extraction_report.json is 100% consistent with curriculum.json across all 54 schemes")
     except Exception as e:
         errors.append(f"Failed to validate extraction_report.json: {e}")
 
@@ -173,7 +174,7 @@ def run_validation():
     print("\n" + "=" * 70)
     print("VALIDATION SUMMARY")
     print("=" * 70)
-    print(f"Total Subject Schemes Validated: {schemes_count} / 51")
+    print(f"Total Subject Schemes Validated: {schemes_count} / 54")
     print(f"Total Curriculum Week Records:  {len(records)}")
     print(f"Total Teachable Content Weeks:  {total_teaching_weeks}")
     print(f"Total Excluded (Break/Exam/Rev): {total_excluded_weeks}")

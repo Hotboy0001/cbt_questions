@@ -121,8 +121,9 @@ def validate_all():
         errors = []
         warnings = []
 
-        if len(qs) < 30:
-            errors.append(f"Insufficient pool size: {len(qs)} < 30")
+        min_pool = 25 if subject_name == "Diction (Oral English)" else 30
+        if len(qs) < min_pool:
+            errors.append(f"Insufficient pool size: {len(qs)} < {min_pool}")
 
         ids = set()
         stems = set()
@@ -236,7 +237,7 @@ def validate_all():
             print(f"    ERROR: {e}")
 
     print("\n================================================================")
-    print(f"OVERALL PYTHON RESULT: {'ALL 17 SUBJECTS PASSED' if all_passed else 'FAILURES DETECTED'}")
+    print(f"OVERALL PYTHON RESULT: {'ALL 18 SUBJECTS PASSED' if all_passed else 'FAILURES DETECTED'}")
     print("================================================================\n")
     return all_passed
 

@@ -73,6 +73,16 @@
         defaultQuestionsPerSubject: 20,
         sharedGroupKey: 'SHARED_MATH_DIGITAL',
         description: 'Universal cross-departmental paper covering general mathematical processes and modern computing technologies.'
+      },
+      {
+        paperNumber: 5,
+        id: 'sci_p5',
+        title: 'Paper 5: Diction (Oral English)',
+        subjects: ['Diction (Oral English)'],
+        durationMinutes: 15,
+        defaultQuestionsPerSubject: 20,
+        sharedGroupKey: 'SHARED_DICTION',
+        description: 'Universal cross-departmental oral phonology paper covering consonant sounds, consonant clusters, vowels, phonemic transcription, and stress patterns.'
       }
     ],
 
@@ -113,6 +123,16 @@
         defaultQuestionsPerSubject: 20,
         sharedGroupKey: 'SHARED_MATH_DIGITAL',
         description: 'Universal cross-departmental paper covering general mathematical processes and modern computing technologies.'
+      },
+      {
+        paperNumber: 5,
+        id: 'com_p5',
+        title: 'Paper 5: Diction (Oral English)',
+        subjects: ['Diction (Oral English)'],
+        durationMinutes: 15,
+        defaultQuestionsPerSubject: 20,
+        sharedGroupKey: 'SHARED_DICTION',
+        description: 'Universal cross-departmental oral phonology paper covering consonant sounds, consonant clusters, vowels, phonemic transcription, and stress patterns.'
       }
     ],
 
@@ -153,6 +173,16 @@
         defaultQuestionsPerSubject: 20,
         sharedGroupKey: 'SHARED_MATH_DIGITAL',
         description: 'Universal cross-departmental paper covering general mathematical processes and modern computing technologies.'
+      },
+      {
+        paperNumber: 5,
+        id: 'art_p5',
+        title: 'Paper 5: Diction (Oral English)',
+        subjects: ['Diction (Oral English)'],
+        durationMinutes: 15,
+        defaultQuestionsPerSubject: 20,
+        sharedGroupKey: 'SHARED_DICTION',
+        description: 'Universal cross-departmental oral phonology paper covering consonant sounds, consonant clusters, vowels, phonemic transcription, and stress patterns.'
       }
     ]
   };

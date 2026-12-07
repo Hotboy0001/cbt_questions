@@ -291,7 +291,7 @@ function analyzeClass(className, bank, allMandatoryFailures, allDiagnosticWarnin
 
 console.log('='.repeat(85));
 console.log('SHIS CBT 1,000-SEED WEEK-COUNT-NORMALIZED PROBABILITY VERIFICATION');
-console.log('Testing all 51 subject schemes with fail-closed curriculum validation');
+console.log('Testing all 54 subject schemes with fail-closed curriculum validation');
 console.log('='.repeat(85));
 
 const allMandatoryFailures = [];
@@ -301,7 +301,7 @@ const resSS1 = analyzeClass('SS1', global.QUESTION_BANK_SS1, allMandatoryFailure
 const resSS2 = analyzeClass('SS2', global.QUESTION_BANK_SS2, allMandatoryFailures, allDiagnosticWarnings);
 const resSS3 = analyzeClass('SS3', global.QUESTION_BANK_SS3, allMandatoryFailures, allDiagnosticWarnings);
 
-const totalSubjects = 51;
+const totalSubjects = 54;
 const totalMonotonic = resSS1.aggregate.monotonicSuccessCount + resSS2.aggregate.monotonicSuccessCount + resSS3.aggregate.monotonicSuccessCount;
 const totalNonZeroLate = resSS1.aggregate.nonZeroLateSuccessCount + resSS2.aggregate.nonZeroLateSuccessCount + resSS3.aggregate.nonZeroLateSuccessCount;
 const totalMaxPerWeek = resSS1.aggregate.maxPerWeekSuccessCount + resSS2.aggregate.maxPerWeekSuccessCount + resSS3.aggregate.maxPerWeekSuccessCount;
@@ -312,7 +312,7 @@ const overallStatus = allMandatoryFailures.length === 0 ? 'PASS' : 'FAIL';
 console.log('\n' + '='.repeat(85));
 console.log('FINAL PROBABILITY VERIFICATION AUDIT SUMMARY');
 console.log('='.repeat(85));
-console.log(`Total Subject Schemes Evaluated         : ${totalSubjects} / ${totalSubjects} (51,000 Simulated Exams)`);
+console.log(`Total Subject Schemes Evaluated         : ${totalSubjects} / ${totalSubjects} (54,000 Simulated Exams)`);
 console.log(`Monotonic Early > Mid > Late (Mandatory): ${totalMonotonic} / ${totalSubjects} (${((totalMonotonic / totalSubjects) * 100).toFixed(1)}%)`);
 console.log(`Non-Zero Late Opportunity (Mandatory)   : ${totalNonZeroLate} / ${totalSubjects} (${((totalNonZeroLate / totalSubjects) * 100).toFixed(1)}%)`);
 console.log(`Max <= 4 Qs / Single Week (Mandatory)   : ${totalMaxPerWeek} / ${totalSubjects} (${((totalMaxPerWeek / totalSubjects) * 100).toFixed(1)}%)`);

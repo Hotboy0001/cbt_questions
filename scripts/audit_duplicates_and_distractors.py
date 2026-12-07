@@ -108,6 +108,25 @@ def find_cross_class_duplicates(ss1, ss2, ss3):
     findings = []
     
     for subj in sorted(subjects):
+        # Shared SS1-SS3 Paper 5 Diction bank intentionally uses the common First Term pool;
+        # check for intra-pool duplicates rather than flagging cross-class sharing.
+        if subj == "Diction (Oral English)":
+            seen_ids = set()
+            seen_stems = set()
+            for q in ss1.get(subj, []):
+                norm = normalize_text_preservative(q["question_text"])
+                if q["id"] in seen_ids or norm in seen_stems:
+                    findings.append({
+                        "ratio": 1.0,
+                        "classification": "EXACT_DUPLICATE",
+                        "reason": "Duplicate within Diction (Oral English) pool.",
+                        "q1": {"class": "SS1", "subject": subj, "id": q["id"], "text": q["question_text"]},
+                        "q2": {"class": "SS1", "subject": subj, "id": q["id"], "text": q["question_text"]}
+                    })
+                seen_ids.add(q["id"])
+                seen_stems.add(norm)
+            continue
+
         subj_qs = []
         for cls_name, bank in [("SS1", ss1), ("SS2", ss2), ("SS3", ss3)]:
             if subj in bank:

@@ -48,9 +48,9 @@
   }
 
   // 1. Curriculum Data Validation
-  let expectedTeachable = 417;
+  let expectedTeachable = 435;
   let expectedExcluded = 220;
-  let expectedTotal = 637;
+  let expectedTotal = 655;
 
   if (isNode) {
     try {
@@ -90,12 +90,17 @@
 
   ['SCIENCE', 'COMMERCIAL', 'ARTS'].forEach(dept => {
     const deptPapers = papers.PAPER_COMBINATIONS[dept];
-    assert(deptPapers.length === 4, `${dept} contains exactly 4 examination papers`);
+    assert(deptPapers.length === 5, `${dept} contains exactly 5 examination papers`);
     
     // Check Paper 4 is General Mathematics + Digital Technologies
     const p4 = deptPapers.find(p => p.paperNumber === 4);
     assert(p4 && p4.subjects.includes('General Mathematics') && p4.subjects.includes('Digital Technologies'),
       `${dept} Paper 4 is General Mathematics + Digital Technologies (Shared Group)`);
+
+    // Check Paper 5 is Diction (Oral English)
+    const p5 = deptPapers.find(p => p.paperNumber === 5);
+    assert(p5 && p5.subjects.includes('Diction (Oral English)') && p5.sharedGroupKey === 'SHARED_DICTION',
+      `${dept} Paper 5 is Diction (Oral English) (Shared Group)`);
   });
 
   // 3. Question Bank Schema & Seed Validation

@@ -37,18 +37,18 @@ def verify_all():
         else:
             curr_js_data = json.loads(m.group(1))
             
-    if len(curr_json_data) != 637:
-        errors.append(f"curriculum.json expected 637 records, found {len(curr_json_data)}")
-    if len(curr_js_data) != 637:
-        errors.append(f"js/curriculum.js expected 637 records, found {len(curr_js_data)}")
+    if len(curr_json_data) != 655:
+        errors.append(f"curriculum.json expected 655 records, found {len(curr_json_data)}")
+    if len(curr_js_data) != 655:
+        errors.append(f"js/curriculum.js expected 655 records, found {len(curr_js_data)}")
         
     teachable_json = sum(1 for r in curr_json_data if r.get('has_teachable_content'))
     excluded_json = sum(1 for r in curr_json_data if not r.get('has_teachable_content'))
     teachable_js = sum(1 for r in curr_js_data if r.get('has_teachable_content'))
     excluded_js = sum(1 for r in curr_js_data if not r.get('has_teachable_content'))
     
-    if teachable_json != 417 or teachable_js != 417:
-        errors.append(f"Teachable weeks mismatch: json={teachable_json}, js={teachable_js}, expected 417")
+    if teachable_json != 435 or teachable_js != 435:
+        errors.append(f"Teachable weeks mismatch: json={teachable_json}, js={teachable_js}, expected 435")
     if excluded_json != 220 or excluded_js != 220:
         errors.append(f"Excluded weeks mismatch: json={excluded_json}, js={excluded_js}, expected 220")
         
@@ -58,13 +58,13 @@ def verify_all():
     if curr_canon_json != curr_canon_js:
         errors.append("Curriculum JSON and JS data structures are not canonically identical")
     else:
-        print(f"[PASS] Curriculum dataset 100% synchronized: 637 records (417 teachable, 220 excluded)")
+        print(f"[PASS] Curriculum dataset 100% synchronized: 655 records (435 teachable, 220 excluded)")
         
     # 2. Master question banks JSON vs JS
     bank_files = [
-        ("SS1", "question_bank_ss1.json", "question_bank_ss1.js", "QUESTION_BANK_SS1", 559),
-        ("SS2", "question_bank_ss2.json", "question_bank_ss2.js", "QUESTION_BANK_SS2", 564),
-        ("SS3", "question_bank_ss3.json", "question_bank_ss3.js", "QUESTION_BANK_SS3", 565),
+        ("SS1", "question_bank_ss1.json", "question_bank_ss1.js", "QUESTION_BANK_SS1", 584),
+        ("SS2", "question_bank_ss2.json", "question_bank_ss2.js", "QUESTION_BANK_SS2", 589),
+        ("SS3", "question_bank_ss3.json", "question_bank_ss3.js", "QUESTION_BANK_SS3", 590),
     ]
     
     total_bank_qs = 0
@@ -124,7 +124,12 @@ def verify_all():
         "download-offline-btn",
         "Need to use the CBT without internet?",
         "portal-gate-screen",
-        "portal-gate-pin-input"
+        "portal-gate-pin-input",
+        "SHARED_DICTION",
+        "Diction (Oral English)",
+        "Q_SS1_DIC_001",
+        "Q_SS2_DIC_001",
+        "Q_SS3_DIC_001"
     ]
     for sym in required_bundle_symbols:
         if sym not in bundle_content:
@@ -140,12 +145,12 @@ def verify_all():
         errors.append(f"normalized_probability_report.json overall_status is {prob_data.get('overall_status')} (expected PASS)")
     if len(prob_data.get("mandatory_failures", [])) != 0:
         errors.append(f"normalized_probability_report.json has mandatory failures: {prob_data.get('mandatory_failures')}")
-    if prob_data.get("mandatory_criteria", {}).get("monotonicity", {}).get("passed_subjects") != 51:
-        errors.append("normalized_probability_report.json monotonicity passed subjects != 51")
-    if prob_data.get("mandatory_criteria", {}).get("non_zero_late_opportunity", {}).get("passed_subjects") != 51:
-        errors.append("normalized_probability_report.json non_zero_late_opportunity passed subjects != 51")
+    if prob_data.get("mandatory_criteria", {}).get("monotonicity", {}).get("passed_subjects") != 54:
+        errors.append("normalized_probability_report.json monotonicity passed subjects != 54")
+    if prob_data.get("mandatory_criteria", {}).get("non_zero_late_opportunity", {}).get("passed_subjects") != 54:
+        errors.append("normalized_probability_report.json non_zero_late_opportunity passed subjects != 54")
         
-    print(f"[PASS] normalized_probability_report.json: status={prob_data.get('overall_status')}, 51/51 monotonic, 51/51 non-zero late opportunity, {len(prob_data.get('diagnostic_warnings', []))} diagnostic warnings")
+    print(f"[PASS] normalized_probability_report.json: status={prob_data.get('overall_status')}, 54/54 monotonic, 54/54 non-zero late opportunity, {len(prob_data.get('diagnostic_warnings', []))} diagnostic warnings")
     
     # 5. Duplicate Audit Report Verification
     audit_path = os.path.join(BASE_DIR, "scripts", "audit_findings.json")
@@ -170,8 +175,8 @@ def verify_all():
     if browser_data.get("overall_status") != "ALL_TESTS_PASSED":
         errors.append(f"real_browser_test_report.json overall_status is {browser_data.get('overall_status')}")
     tests_list = browser_data.get("tests", [])
-    if len(tests_list) != 11:
-        errors.append(f"real_browser_test_report.json has {len(tests_list)} tests, expected 11")
+    if len(tests_list) != 12:
+        errors.append(f"real_browser_test_report.json has {len(tests_list)} tests, expected 12")
     for t in tests_list:
         if t[1] != "PASS":
             errors.append(f"Browser test failure in {t[0]}: {t[2]}")

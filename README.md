@@ -19,7 +19,7 @@ The CBT platform is designed for flexible delivery in both web-hosted and offlin
   offline_cbt.html
   ```
 - **100% Offline:** Requires **no internet connection**, **no web server**, and **no installation**.
-- All styles, question banks (1,688 verified questions), curriculum alignment tables, deterministic selection logic, anti-cheat suspension, absolute deadline timers, and local storage scoring logic are inlined into this single 1.84 MB file.
+- All styles, question banks (1,763 verified questions across 18 subjects), curriculum alignment tables, deterministic selection logic, anti-cheat suspension, absolute deadline timers, and local storage scoring logic are inlined into this standalone file.
 - Double-click `offline_cbt.html` on any workstation running Microsoft Edge, Chrome, Firefox, or Safari to begin.
 
 ### Option C: Modular Source Repository
@@ -30,28 +30,32 @@ The CBT platform is designed for flexible delivery in both web-hosted and offlin
 
 ## 2. Departmental Examination Papers & Durations
 
-Examinations are organized by academic department (Science, Commercial, Arts) into 12 distinct papers. All question counts and exam durations are **dynamically computed**:
+Examinations are organized by academic department (Science, Commercial, Arts) into 15 paper entries (including universal shared Paper 4 and Paper 5). All question counts and exam durations are **dynamically computed**:
 
 - **Three-Subject Papers:** Contain **60 questions** (20 questions per subject) and last **45 minutes**.
 - **Two-Subject Papers:** Contain **40 questions** (20 questions per subject) and last **30 minutes**.
+- **Single-Subject Paper (Paper 5):** Contains **20 questions** drawn weighted from the 25-item Diction bank and lasts **15 minutes**.
 
 ### Science Department
 - **Paper 1 (45 mins • 60 Qs):** Citizenship and Heritage Studies + Biology + Agricultural Science
 - **Paper 2 (45 mins • 60 Qs):** English Language + Physics + Chemistry
 - **Paper 3 (45 mins • 60 Qs):** Economics + Further Mathematics + Geography
 - **Paper 4 (30 mins • 40 Qs):** General Mathematics + Digital Technologies *(Universal Shared Paper)*
+- **Paper 5 (15 mins • 20 Qs):** Diction (Oral English) *(Universal Shared Paper)*
 
 ### Commercial Department
 - **Paper 1 (30 mins • 40 Qs):** Citizenship and Heritage Studies + Financial Accounting
 - **Paper 2 (30 mins • 40 Qs):** English Language + Commerce
 - **Paper 3 (45 mins • 60 Qs):** Economics + Government + Marketing
 - **Paper 4 (30 mins • 40 Qs):** General Mathematics + Digital Technologies *(Universal Shared Paper)*
+- **Paper 5 (15 mins • 20 Qs):** Diction (Oral English) *(Universal Shared Paper)*
 
 ### Arts Department
 - **Paper 1 (30 mins • 40 Qs):** Citizenship and Heritage Studies + Christian Religious Studies
 - **Paper 2 (30 mins • 40 Qs):** English Language + Government
 - **Paper 3 (30 mins • 40 Qs):** Economics + Literature in English
 - **Paper 4 (30 mins • 40 Qs):** General Mathematics + Digital Technologies *(Universal Shared Paper)*
+- **Paper 5 (15 mins • 20 Qs):** Diction (Oral English) *(Universal Shared Paper)*
 
 ---
 
@@ -143,13 +147,13 @@ To ensure examination integrity, the system records completed and submitted pape
 
 ## 6. Question Bank & Curriculum Verification Summary
 
-- **SS1 Master Question Bank:** 559 questions across 17 subjects (100% NERDC First Term aligned).
-- **SS2 Master Question Bank:** 564 questions across 17 subjects (100% NERDC First Term aligned).
-- **SS3 Master Question Bank:** 565 questions across 17 subjects (100% NERDC First Term aligned).
-- **Total Master Repository:** **1,688 verified questions** with zero template duplicates and balanced option distributions (~25% each of A, B, C, D).
-- **Curriculum Classification:** 637 total week records evaluated (417 teachable weeks, 220 non-instructional excluded weeks).
+- **SS1 Master Question Bank:** 584 questions across 18 subjects (559 NERDC subjects + 25 Diction items).
+- **SS2 Master Question Bank:** 589 questions across 18 subjects (564 NERDC subjects + 25 Diction items).
+- **SS3 Master Question Bank:** 590 questions across 18 subjects (565 NERDC subjects + 25 Diction items).
+- **Total Master Repository:** **1,763 questions** (`18` subjects × `3` classes = `54` pools).
+- **Curriculum Classification:** 655 total week records evaluated (435 teachable weeks, 220 non-instructional excluded weeks).
 - **Fail-Closed Selection Gatekeeper:** Strict `matchCurriculumRecord` ensures questions without verified teachable curriculum records are rejected.
-- **Option Length Balancing:** Combined overall 26.9% (454 / 1,688) uniquely longest correct options, eliminating test-taking option-length bias.
+- **Option Length Balancing:** Combined overall 26.8% (472 / 1,763) uniquely longest correct options, eliminating test-taking option-length bias.
 
 ---
 
@@ -162,7 +166,7 @@ Administrators can recompile the single-file bundle at any time after making cha
 python scripts/build_offline_bundle.py
 ```
 
-The resulting `offline_cbt.html` file (1.84 MB) is completely self-contained and ready for offline distribution.
+The resulting `offline_cbt.html` file (1.90 MB) is completely self-contained and ready for offline distribution.
 
 ---
 
@@ -188,7 +192,7 @@ python scripts/validate_ss1_questions.py
 python scripts/validate_ss2_questions.py
 python scripts/validate_ss3_questions.py
 
-# Curriculum Alignment Verifier (1,688 questions vs NERDC First Term)
+# Curriculum Alignment Verifier (1,763 questions across 18 subjects)
 python scripts/curriculum_aligner.py
 
 # Cross-Class Duplicate and Template Audit
@@ -200,7 +204,7 @@ node scripts/verify_normalized_probability.js
 # Standalone Bundle & Artifact Consistency Audit
 python scripts/verify_artifact_consistency.py
 
-# Real Microsoft Edge Browser Automation Suite (CDP)
+# Real Microsoft Edge Browser Automation Suite (CDP) - 12 Tests (incl. Portal Gate & Paper 5 Diction)
 # Tests responsive layout across 1440px, 768px, 390px, 360px (zero overflow),
 # interactive exam flow, absolute deadline auto-submit, anti-cheat overlay, and retake locks.
 python scripts/real_browser_test.py

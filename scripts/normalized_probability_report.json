@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-04T09:37:12.154Z",
+  "timestamp": "2026-12-07T06:21:47.732Z",
   "simulation": {
     "seeds_per_subject": 1000,
-    "total_subjects": 51,
-    "total_exams_simulated": 51000,
-    "total_questions_selected": 1020000
+    "total_subjects": 54,
+    "total_exams_simulated": 54000,
+    "total_questions_selected": 1080000
   },
   "mandatory_criteria": {
     "monotonicity": {
       "required": true,
-      "passed_subjects": 51,
-      "total_subjects": 51,
+      "passed_subjects": 54,
+      "total_subjects": 54,
       "rate_percent": 100
     },
     "non_zero_late_opportunity": {
       "required": true,
-      "passed_subjects": 51,
-      "total_subjects": 51,
+      "passed_subjects": 54,
+      "total_subjects": 54,
       "rate_percent": 100
     },
     "max_four_questions_per_week": {
       "required": true,
-      "passed_subjects": 51,
-      "total_subjects": 51,
+      "passed_subjects": 54,
+      "total_subjects": 54,
       "rate_percent": 100
     }
   },
@@ -30,9 +30,9 @@
     "late_mean_threshold_1_2": {
       "required": false,
       "threshold_q_per_wk": 1.2,
-      "passed_subjects": 50,
-      "total_subjects": 51,
-      "rate_percent": 98
+      "passed_subjects": 53,
+      "total_subjects": 54,
+      "rate_percent": 98.1
     }
   },
   "mandatory_failures": [],
@@ -1365,22 +1365,86 @@
               "maxInAttempt": 4
             }
           }
+        },
+        {
+          "subject": "Diction (Oral English)",
+          "totalWeeks": 6,
+          "groupCounts": {
+            "early": 2,
+            "mid": 2,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.6,
+            "mid": 3.5,
+            "late": 2.91
+          },
+          "rawPercentages": {
+            "early": 36,
+            "mid": 35,
+            "late": 29.1
+          },
+          "avgDistinctWeeks": 6,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 99.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3663,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3533,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3784,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3208,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "5": {
+              "totalSelected": 3045,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2767,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
         }
       ],
       "aggregate": {
-        "meanEarly": 2.81,
-        "meanMid": 2.37,
-        "meanLate": 1.94,
-        "rawEarly": 41.35,
-        "rawMid": 36.94,
-        "rawLate": 21.7,
-        "avgDistinctWeeks": 8.06,
-        "avgMaxOneWeek": 3.78,
-        "monotonicSuccessCount": 17,
-        "nonZeroLateSuccessCount": 17,
-        "maxPerWeekSuccessCount": 17,
-        "diagnosticLateSuccessCount": 17,
-        "totalSubjects": 17
+        "meanEarly": 2.84,
+        "meanMid": 2.41,
+        "meanLate": 1.99,
+        "rawEarly": 41.05,
+        "rawMid": 36.83,
+        "rawLate": 22.11,
+        "avgDistinctWeeks": 7.95,
+        "avgMaxOneWeek": 3.79,
+        "monotonicSuccessCount": 18,
+        "nonZeroLateSuccessCount": 18,
+        "maxPerWeekSuccessCount": 18,
+        "diagnosticLateSuccessCount": 18,
+        "totalSubjects": 18
       }
     },
     "SS2": {
@@ -2683,22 +2747,86 @@
               "maxInAttempt": 4
             }
           }
+        },
+        {
+          "subject": "Diction (Oral English)",
+          "totalWeeks": 6,
+          "groupCounts": {
+            "early": 2,
+            "mid": 2,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.57,
+            "mid": 3.52,
+            "late": 2.91
+          },
+          "rawPercentages": {
+            "early": 35.7,
+            "mid": 35.3,
+            "late": 29.1
+          },
+          "avgDistinctWeeks": 6,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 99.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3648,
+              "appearances": 1000,
+              "minInAttempt": 2,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3486,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3799,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3251,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "5": {
+              "totalSelected": 3018,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2798,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
         }
       ],
       "aggregate": {
-        "meanEarly": 2.88,
-        "meanMid": 2.46,
-        "meanLate": 1.99,
-        "rawEarly": 40.71,
-        "rawMid": 37.64,
-        "rawLate": 21.65,
-        "avgDistinctWeeks": 7.85,
-        "avgMaxOneWeek": 3.82,
-        "monotonicSuccessCount": 17,
-        "nonZeroLateSuccessCount": 17,
-        "maxPerWeekSuccessCount": 17,
-        "diagnosticLateSuccessCount": 17,
-        "totalSubjects": 17
+        "meanEarly": 2.91,
+        "meanMid": 2.5,
+        "meanLate": 2.04,
+        "rawEarly": 40.43,
+        "rawMid": 37.51,
+        "rawLate": 22.06,
+        "avgDistinctWeeks": 7.75,
+        "avgMaxOneWeek": 3.83,
+        "monotonicSuccessCount": 18,
+        "nonZeroLateSuccessCount": 18,
+        "maxPerWeekSuccessCount": 18,
+        "diagnosticLateSuccessCount": 18,
+        "totalSubjects": 18
       }
     },
     "SS3": {
@@ -3965,22 +4093,86 @@
               "maxInAttempt": 4
             }
           }
+        },
+        {
+          "subject": "Diction (Oral English)",
+          "totalWeeks": 6,
+          "groupCounts": {
+            "early": 2,
+            "mid": 2,
+            "late": 2
+          },
+          "meanPerWeek": {
+            "early": 3.62,
+            "mid": 3.5,
+            "late": 2.88
+          },
+          "rawPercentages": {
+            "early": 36.2,
+            "mid": 35,
+            "late": 28.8
+          },
+          "avgDistinctWeeks": 6,
+          "avgMaxOneWeek": 4,
+          "overallMaxSingleWeek": 4,
+          "isMonotonic": true,
+          "hasNonZeroLateOpportunity": true,
+          "minLateAppearanceRatePct": 99.8,
+          "meetsDiagnostic1_2Threshold": true,
+          "weekStats": {
+            "1": {
+              "totalSelected": 3685,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "2": {
+              "totalSelected": 3546,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "3": {
+              "totalSelected": 3768,
+              "appearances": 1000,
+              "minInAttempt": 2,
+              "maxInAttempt": 4
+            },
+            "4": {
+              "totalSelected": 3231,
+              "appearances": 1000,
+              "minInAttempt": 1,
+              "maxInAttempt": 4
+            },
+            "5": {
+              "totalSelected": 2956,
+              "appearances": 999,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            },
+            "6": {
+              "totalSelected": 2814,
+              "appearances": 998,
+              "minInAttempt": 0,
+              "maxInAttempt": 4
+            }
+          }
         }
       ],
       "aggregate": {
-        "meanEarly": 3.08,
-        "meanMid": 2.57,
-        "meanLate": 2.04,
-        "rawEarly": 40.77,
-        "rawMid": 37.03,
-        "rawLate": 22.2,
-        "avgDistinctWeeks": 7.52,
-        "avgMaxOneWeek": 3.88,
-        "monotonicSuccessCount": 17,
-        "nonZeroLateSuccessCount": 17,
-        "maxPerWeekSuccessCount": 17,
-        "diagnosticLateSuccessCount": 16,
-        "totalSubjects": 17
+        "meanEarly": 3.1,
+        "meanMid": 2.61,
+        "meanLate": 2.08,
+        "rawEarly": 40.51,
+        "rawMid": 36.92,
+        "rawLate": 22.57,
+        "avgDistinctWeeks": 7.43,
+        "avgMaxOneWeek": 3.89,
+        "monotonicSuccessCount": 18,
+        "nonZeroLateSuccessCount": 18,
+        "maxPerWeekSuccessCount": 18,
+        "diagnosticLateSuccessCount": 17,
+        "totalSubjects": 18
       }
     }
   }

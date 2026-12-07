@@ -1,7 +1,7 @@
 {
   "browser": "Microsoft Edge (Headless CDP)",
   "app_target": "offline_cbt.html",
-  "timestamp": "2026-12-04T09:38:43Z",
+  "timestamp": "2026-12-07T06:30:10Z",
   "overall_status": "ALL_TESTS_PASSED",
   "tests": [
     [
@@ -58,6 +58,11 @@
       "Test 11: Supervisor Startup Portal Access Gate",
       "PASS",
       "Portal locked on load, registration and offline download hidden, bad PIN rejected, bypass blocked, re-locks on page refresh and after exam completion"
+    ],
+    [
+      "Test 12: Shared Paper 5 (Diction / Oral English)",
+      "PASS",
+      "20 Qs weighted from 25-item bank, 15:00 timer, zero leaks, SHARED_DICTION cross-dept lock enforced"
     ]
   ]
 }

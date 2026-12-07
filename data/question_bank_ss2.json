@@ -10184,5 +10184,457 @@
       "correct_option": "D",
       "short_teacher_explanation": "cPanel is a graphical web hosting control panel that simplifies managing website files, databases, subdomains, and email accounts."
     }
+  ],
+  "Diction (Oral English)": [
+    {
+      "id": "Q_SS2_DIC_001",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 1,
+      "exact_source_topic": "Section A: Consonant Sounds (Articulation & Contrasts)",
+      "difficulty": "easy",
+      "question_text": "Which of these words contains the voiceless sound /θ/?",
+      "options": {
+        "A": "smooth",
+        "B": "mouth",
+        "C": "breathe",
+        "D": "weather"
+      },
+      "correct_option": "B",
+      "short_teacher_explanation": "'mouth' ends with the voiceless dental fricative /θ/, whereas 'smooth', 'breathe', and 'weather' contain the voiced dental fricative /ð/."
+    },
+    {
+      "id": "Q_SS2_DIC_002",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 1,
+      "exact_source_topic": "Section A: Consonant Sounds (Articulation & Contrasts)",
+      "difficulty": "easy",
+      "question_text": "The letter 's' in 'treasure' represents the sound:",
+      "options": {
+        "A": "/ʒ/",
+        "B": "/z/",
+        "C": "/s/",
+        "D": "/ʃ/"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "In 'treasure' (/ˈtreʒə/), the medial letter 's' realizes the voiced palato-alveolar fricative /ʒ/."
+    },
+    {
+      "id": "Q_SS2_DIC_003",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 1,
+      "exact_source_topic": "Section A: Consonant Sounds (Articulation & Contrasts)",
+      "difficulty": "easy",
+      "question_text": "Which word contains the sound /ʃ/?",
+      "options": {
+        "A": "machine",
+        "B": "vision",
+        "C": "pleasure",
+        "D": "measure"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "'machine' (/məˈʃiːn/) has the voiceless palato-alveolar fricative /ʃ/ spelled 'ch', whereas 'vision', 'pleasure', and 'measure' contain voiced /ʒ/."
+    },
+    {
+      "id": "Q_SS2_DIC_004",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 1,
+      "exact_source_topic": "Section A: Consonant Sounds (Articulation & Contrasts)",
+      "difficulty": "moderate",
+      "question_text": "Which pair of words differs only in that one begins with a voiced consonant and the other a voiceless one?",
+      "options": {
+        "A": "beat - bit",
+        "B": "think - thank",
+        "C": "zeal - seal",
+        "D": "ship - sheep"
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "'zeal' (/ziːl/) and 'seal' (/siːl/) differ solely in the initial consonant: voiced alveolar fricative /z/ versus voiceless /s/, whereas the other pairs differ in vowel sounds."
+    },
+    {
+      "id": "Q_SS2_DIC_005",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 2,
+      "exact_source_topic": "Section A & B: Silent Letters, /j/ Glides & Consonant Clusters",
+      "difficulty": "easy",
+      "question_text": "In which word is the letter 'w' pronounced?",
+      "options": {
+        "A": "twig",
+        "B": "answer",
+        "C": "sword",
+        "D": "two"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "In 'twig' (/twɪɡ/), 'w' is articulated as the approximant /w/, whereas 'w' is silent in 'answer', 'sword', and 'two'."
+    },
+    {
+      "id": "Q_SS2_DIC_006",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 2,
+      "exact_source_topic": "Section A & B: Silent Letters, /j/ Glides & Consonant Clusters",
+      "difficulty": "moderate",
+      "question_text": "In which word is the first consonant followed by the sound /j/?",
+      "options": {
+        "A": "rule",
+        "B": "blue",
+        "C": "due",
+        "D": "true"
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "'due' (/djuː/) inserts the palatal glide /j/ after /d/, whereas 'rule', 'blue', and 'true' pass directly to the vowel /uː/."
+    },
+    {
+      "id": "Q_SS2_DIC_007",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 2,
+      "exact_source_topic": "Section A & B: Silent Letters, /j/ Glides & Consonant Clusters",
+      "difficulty": "moderate",
+      "question_text": "How many consonant sounds end the word 'glimpsed' (/glɪmpst/)?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "The final consonant cluster of 'glimpsed' (/glɪmpst/) consists of four distinct consonant sounds: /m/, /p/, /s/, and /t/ (/mpst/)."
+    },
+    {
+      "id": "Q_SS2_DIC_008",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 2,
+      "exact_source_topic": "Section A & B: Silent Letters, /j/ Glides & Consonant Clusters",
+      "difficulty": "moderate",
+      "question_text": "Which word ends with exactly three consonant sounds?",
+      "options": {
+        "A": "crafts",
+        "B": "hand",
+        "C": "cats",
+        "D": "mist"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "'crafts' (/krɑːfts/) terminates in the three-consonant cluster /fts/, whereas 'hand' (/nd/), 'cats' (/ts/), and 'mist' (/st/) each end with two consonant sounds."
+    },
+    {
+      "id": "Q_SS2_DIC_009",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 3,
+      "exact_source_topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+      "difficulty": "easy",
+      "question_text": "Which word contains the long vowel /iː/?",
+      "options": {
+        "A": "sat",
+        "B": "bit",
+        "C": "pet",
+        "D": "seat"
+      },
+      "correct_option": "D",
+      "short_teacher_explanation": "'seat' (/siːt/) has the long front vowel /iː/, contrasted with short vowels in 'sat' (/æ/), 'bit' (/ɪ/), and 'pet' (/e/)."
+    },
+    {
+      "id": "Q_SS2_DIC_010",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 3,
+      "exact_source_topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+      "difficulty": "easy",
+      "question_text": "Which word contains the short vowel /ɪ/?",
+      "options": {
+        "A": "ship",
+        "B": "leave",
+        "C": "sheep",
+        "D": "team"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "'ship' (/ʃɪp/) contains the short lax vowel /ɪ/, whereas 'leave', 'sheep', and 'team' all contain the long tense vowel /iː/."
+    },
+    {
+      "id": "Q_SS2_DIC_011",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 3,
+      "exact_source_topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+      "difficulty": "easy",
+      "question_text": "Which word contains the vowel /ɔː/?",
+      "options": {
+        "A": "caught",
+        "B": "coat",
+        "C": "cut",
+        "D": "cot"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "'caught' (/kɔːt/) has the long back vowel /ɔː/, whereas 'coat' (/əʊ/), 'cut' (/ʌ/), and 'cot' (/ɒ/) use different vowel phonemes."
+    },
+    {
+      "id": "Q_SS2_DIC_012",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 3,
+      "exact_source_topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+      "difficulty": "easy",
+      "question_text": "Which pair of words has the same vowel sound?",
+      "options": {
+        "A": "food - good",
+        "B": "pull - pool",
+        "C": "full - fool",
+        "D": "look - book"
+      },
+      "correct_option": "D",
+      "short_teacher_explanation": "Both 'look' (/lʊk/) and 'book' (/bʊk/) share the short rounded vowel /ʊ/, while each distractor pair contrasts /ʊ/ with long /uː/."
+    },
+    {
+      "id": "Q_SS2_DIC_013",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 3,
+      "exact_source_topic": "Section C: Vowel Sounds (Monophthongs & Diphthongs)",
+      "difficulty": "easy",
+      "question_text": "Which word contains the diphthong /eɪ/?",
+      "options": {
+        "A": "bad",
+        "B": "weight",
+        "C": "beat",
+        "D": "bed"
+      },
+      "correct_option": "B",
+      "short_teacher_explanation": "'weight' (/weɪt/) contains the closing diphthong /eɪ/, while 'bad' (/æ/), 'beat' (/iː/), and 'bed' (/e/) have pure monophthongs."
+    },
+    {
+      "id": "Q_SS2_DIC_014",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 4,
+      "exact_source_topic": "Section D: Phonemic Transcription & Sound Recognition",
+      "difficulty": "moderate",
+      "question_text": "The correct transcription of 'teacher' is:",
+      "options": {
+        "A": "/ˈtetʃɔː/",
+        "B": "/tiːˈtʃə/",
+        "C": "/ˈtiːtʃə/",
+        "D": "/ˈtiːtʃɜː/"
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "'teacher' (/ˈtiːtʃə/) carries primary stress on the first syllable with long /iː/, affricate /tʃ/, and final unstressed schwa /ə/."
+    },
+    {
+      "id": "Q_SS2_DIC_015",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 4,
+      "exact_source_topic": "Section D: Phonemic Transcription & Sound Recognition",
+      "difficulty": "easy",
+      "question_text": "The final unstressed syllable of 'mother' contains the vowel:",
+      "options": {
+        "A": "/ə/",
+        "B": "/ʌ/",
+        "C": "/ɜː/",
+        "D": "/ɔː/"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "In 'mother' (/ˈmʌðə/), the stressed first syllable contains /ʌ/ while the final unstressed '-er' syllable reduces to the weak central schwa /ə/."
+    },
+    {
+      "id": "Q_SS2_DIC_016",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 4,
+      "exact_source_topic": "Section D: Phonemic Transcription & Sound Recognition",
+      "difficulty": "easy",
+      "question_text": "The transcription /ʃɪp/ stands for the word:",
+      "options": {
+        "A": "ship",
+        "B": "sip",
+        "C": "chip",
+        "D": "sheep"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "/ʃ/ represents 'sh', /ɪ/ is the short vowel 'i', and /p/ is 'p', forming 'ship' ('sip' is /sɪp/, 'chip' is /tʃɪp/, and 'sheep' is /ʃiːp/)."
+    },
+    {
+      "id": "Q_SS2_DIC_017",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 4,
+      "exact_source_topic": "Section D: Phonemic Transcription & Sound Recognition",
+      "difficulty": "easy",
+      "question_text": "The transcription /θɪŋk/ stands for the word:",
+      "options": {
+        "A": "think",
+        "B": "thing",
+        "C": "sink",
+        "D": "drink"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "/θ/ is voiceless 'th', /ɪ/ is short 'i', /ŋ/ is 'n' before velar /k/, spelling 'think' ('thing' ends at /ŋ/ without /k/)."
+    },
+    {
+      "id": "Q_SS2_DIC_018",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 5,
+      "exact_source_topic": "Section E: Word Stress Placement",
+      "difficulty": "easy",
+      "question_text": "Which word carries its primary stress on the second syllable?",
+      "options": {
+        "A": "water",
+        "B": "doctor",
+        "C": "begin",
+        "D": "reason"
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "Disyllabic verb 'be-GIN' (/bɪˈɡɪn/) receives stress on the second syllable, whereas the disyllabic nouns 'WA-ter', 'DOC-tor', and 'REA-son' stress the first syllable."
+    },
+    {
+      "id": "Q_SS2_DIC_019",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 5,
+      "exact_source_topic": "Section E: Word Stress Placement",
+      "difficulty": "moderate",
+      "question_text": "In which sentence is 'present' stressed on the second syllable?",
+      "options": {
+        "A": "All members were present.",
+        "B": "This is a lovely present.",
+        "C": "They will present the award.",
+        "D": "The present chairman is absent."
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "As a verb ('will pre-SENT'), 'present' shifts stress to the second syllable (/prɪˈzent/); as a noun or adjective ('PRE-sent'), stress stays on the first syllable."
+    },
+    {
+      "id": "Q_SS2_DIC_020",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 5,
+      "exact_source_topic": "Section E: Word Stress Placement",
+      "difficulty": "easy",
+      "question_text": "Which word is stressed on the second syllable?",
+      "options": {
+        "A": "family",
+        "B": "beautiful",
+        "C": "minister",
+        "D": "exception"
+      },
+      "correct_option": "D",
+      "short_teacher_explanation": "'ex-CEP-tion' stresses the second syllable right before the '-tion' suffix; 'FA-mi-ly', 'BEAU-ti-ful', and 'MI-ni-ster' take initial-syllable stress."
+    },
+    {
+      "id": "Q_SS2_DIC_021",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 5,
+      "exact_source_topic": "Section E: Word Stress Placement",
+      "difficulty": "moderate",
+      "question_text": "The primary stress in 'legislation' falls on the ___ syllable.",
+      "options": {
+        "A": "first",
+        "B": "second",
+        "C": "third",
+        "D": "fourth"
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "In 'leg-is-LA-tion', primary stress falls on the third syllable ('-LA-'), the syllable immediately preceding '-tion'."
+    },
+    {
+      "id": "Q_SS2_DIC_022",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 6,
+      "exact_source_topic": "Section E: Suffix Stress Rules, Emphatic Stress & Syllables",
+      "difficulty": "moderate",
+      "question_text": "Words ending in '-tion' are normally stressed on:",
+      "options": {
+        "A": "the last syllable",
+        "B": "the suffix itself",
+        "C": "the first syllable always",
+        "D": "the syllable before the suffix"
+      },
+      "correct_option": "D",
+      "short_teacher_explanation": "By English suffix stress rules, '-tion' draws primary stress onto the immediately preceding (penultimate) syllable, as in 'na-TION' or 'ex-CEP-tion'."
+    },
+    {
+      "id": "Q_SS2_DIC_023",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 6,
+      "exact_source_topic": "Section E: Suffix Stress Rules, Emphatic Stress & Syllables",
+      "difficulty": "easy",
+      "question_text": "'Ibrahim bought a BLUE shirt, not a green one.' The emphatic stress is used to:",
+      "options": {
+        "A": "show contrast or correct information",
+        "B": "show politeness",
+        "C": "ask a question",
+        "D": "mark the end of a statement"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "Stressing 'BLUE' emphasizes colour contrast against 'green', highlighting corrective or contrastive focus."
+    },
+    {
+      "id": "Q_SS2_DIC_024",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 6,
+      "exact_source_topic": "Section E: Suffix Stress Rules, Emphatic Stress & Syllables",
+      "difficulty": "challenging",
+      "question_text": "Which word is stressed on its third syllable?",
+      "options": {
+        "A": "engineer",
+        "B": "secretary",
+        "C": "beautiful",
+        "D": "dictionary"
+      },
+      "correct_option": "A",
+      "short_teacher_explanation": "'en-gi-NEER' (/ˌendʒɪˈnɪə/) carries primary stress on its third syllable, whereas 'SEC-re-tar-y', 'BEAU-ti-ful', and 'DIC-tion-ar-y' carry stress on the first syllable."
+    },
+    {
+      "id": "Q_SS2_DIC_025",
+      "class": "SS2",
+      "subject": "Diction (Oral English)",
+      "term": "First Term",
+      "source_week": 6,
+      "exact_source_topic": "Section E: Suffix Stress Rules, Emphatic Stress & Syllables",
+      "difficulty": "easy",
+      "question_text": "How many syllables are in the word 'examination'?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "C",
+      "short_teacher_explanation": "'ex-am-i-na-tion' divides cleanly into five syllables: ex-am-i-na-tion."
+    }
   ]
 }

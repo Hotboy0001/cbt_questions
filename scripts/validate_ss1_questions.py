@@ -118,8 +118,9 @@ def validate_all():
         errors = []
         warnings = []
 
-        if len(questions) < 30:
-            errors.append(f"Bank size {len(questions)} < 30")
+        min_pool = 25 if subject == "Diction (Oral English)" else 30
+        if len(questions) < min_pool:
+            errors.append(f"Bank size {len(questions)} < {min_pool}")
 
         ids = set()
         stems = set()

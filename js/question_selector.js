@@ -75,7 +75,10 @@
     'Literature in English/Literature': 'Literature in English',
     'Christian Religious Studies/CRS': 'Christian Religious Studies',
     'Citizenship and Heritage Studies/Citizenship': 'Citizenship and Heritage Studies',
-    'Digital Technologies/Computer Studies': 'Digital Technologies'
+    'Digital Technologies/Computer Studies': 'Digital Technologies',
+    'Diction': 'Diction (Oral English)',
+    'Oral English': 'Diction (Oral English)',
+    'Diction/Oral English': 'Diction (Oral English)'
   };
 
   /**

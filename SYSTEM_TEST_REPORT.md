@@ -2,7 +2,7 @@
 ## Offline Computer-Based Testing System (`cbt_questions_v2`)
 
 > **Application Status:** PRODUCTION-READY, CURRICULUM-ALIGNED, FAIL-CLOSED & ANTI-CHEAT ENFORCED  
-> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.84 MB / 1,929,679 bytes)  
+> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.90 MB / 1,996,561 bytes)  
 > **Target Environment:** Microsoft Edge & Google Chrome (Offline, Zero-Dependency)  
 > **Target School:** Standard Height International School  
 > **Curriculum Standard:** NERDC Nigerian Senior Secondary Curriculum (First Term)  
@@ -16,11 +16,11 @@ This report provides the authoritative, current verification record for the `cbt
 
 ### Key Milestones Verified:
 1. **Curriculum Classification & Architecture:**
-   - Evaluated all 637 First Term week records across all 51 schemes (17 subjects × 3 senior classes).
+   - Evaluated all 655 First Term week records across all 54 schemes (18 subjects × 3 senior classes, including shared Diction (Oral English)).
    - Reclassified all non-instructional weeks (revision, examination, midterm, closing) to `has_teachable_content: false`.
-   - Authoritative totals: **637 Total Curriculum Weeks Extracted = 417 Teachable Content Weeks + 220 Excluded Weeks**.
-   - Curriculum consistency: [`scripts/validate_curriculum.js`](file:///C:/Users/joema/cbt_questions_v2/scripts/validate_curriculum.js) passed **21 / 21 Assertions (0 Failures)**.
-   - Python curriculum validator: [`scripts/validate_curriculum.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/validate_curriculum.py) passed **51 / 51 Schemes (0 Errors, 0 Warnings)**.
+   - Authoritative totals: **655 Total Curriculum Weeks Extracted = 435 Teachable Content Weeks + 220 Excluded Weeks**.
+   - Curriculum consistency: [`scripts/validate_curriculum.js`](file:///C:/Users/joema/cbt_questions_v2/scripts/validate_curriculum.js) passed **24 / 24 Assertions (0 Failures)**.
+   - Python curriculum validator: [`scripts/validate_curriculum.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/validate_curriculum.py) passed **54 / 54 Schemes (0 Errors, 0 Warnings)**.
 
 2. **Fail-Closed Curriculum Gatekeeper (`js/question_selector.js`):**
    - Replaced permissive fallback behavior and unauthenticated question acceptance with a single, strict `matchCurriculumRecord` engine.
@@ -40,11 +40,11 @@ This report provides the authoritative, current verification record for the `cbt
      - **False Positives:** **6** (standardized framing phrases)
 
 4. **Week-Count-Normalized Probability Verification:**
-   - Implemented week-count-normalized mean selections per week ($\text{Early} \ge \text{Middle} \ge \text{Late}$) across 1,000 seeds per subject (51,000 student exams; 1,020,000 questions selected).
+   - Implemented week-count-normalized mean selections per week ($\text{Early} \ge \text{Middle} \ge \text{Late}$) across 1,000 seeds per subject (54,000 student exams; 1,080,000 questions selected).
    - Distinguished mandatory criteria (monotonicity, non-zero late opportunity, max $\le 4$ questions/week) from optional advisory diagnostic guidelines (1.2 q/wk threshold).
-   - Mandatory monotonicity adherence: **51 / 51 Subjects (100.0%)**.
-   - Non-zero late opportunity preserved: **51 / 51 Subjects (100.0%)** (zero hard exclusions; all late weeks appear regularly).
-   - Max questions from any single week $\le 4$: **51 / 51 Subjects (100.0%)**.
+   - Mandatory monotonicity adherence: **54 / 54 Subjects (100.0%)**.
+   - Non-zero late opportunity preserved: **54 / 54 Subjects (100.0%)** (zero hard exclusions; all late weeks appear regularly).
+   - Max questions from any single week $\le 4$: **54 / 54 Subjects (100.0%)**.
    - Overall probability verification status: **PASS**.
 
 5. **Native Anti-Cheat Focus-Loss Suspension & Invigilator Authorization (`js/anti_cheat.js`):**
@@ -61,11 +61,11 @@ This report provides the authoritative, current verification record for the `cbt
    - Unit test suite ([`scripts/test_anti_cheat.js`](file:///C:/Users/joema/cbt_questions_v2/scripts/test_anti_cheat.js)): **132 / 132 Assertions Passed (100%)** across PIN math, state gating, modal bypass closure, storage sanitization, reload audit hydration, sequential resets, identity/paper mismatch isolation, behavioral fullscreen re-entry, expired session auto-submission, and Startup Portal Gate isolation.
 
 6. **Standalone Offline Bundle Compilation (`offline_cbt.html`):**
-   - Single zero-dependency executable file (1.84 MB / 1,929,679 bytes).
-   - Verified that `offline_cbt.html` inlines the complete fail-closed selector (`matchCurriculumRecord`, `isQuestionEligible`, `filterEligibleQuestions`, `CBT_CURRICULUM_MATCHER`), updated native anti-cheat engine (`CBT_ANTI_CHEAT`), Startup Portal Gate (`portal-gate-screen`), repaired master banks, and the start page offline download section.
+   - Single zero-dependency executable file (1.90 MB / 1,996,561 bytes).
+   - Verified that `offline_cbt.html` inlines the complete fail-closed selector (`matchCurriculumRecord`, `isQuestionEligible`, `filterEligibleQuestions`, `CBT_CURRICULUM_MATCHER`), updated native anti-cheat engine (`CBT_ANTI_CHEAT`), Startup Portal Gate (`portal-gate-screen`), shared Paper 5 Diction (`SHARED_DICTION`), repaired master banks, and the start page offline download section.
 
 7. **Real Browser CDP Testing (Microsoft Edge):**
-   - Genuine headless Microsoft Edge test suite ([`scripts/real_browser_test.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/real_browser_test.py)): **All 11 Test Suites Passed**.
+   - Genuine headless Microsoft Edge test suite ([`scripts/real_browser_test.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/real_browser_test.py)): **All 12 Test Suites Passed**.
    - Bounding-box verification across 360px and 390px mobile viewports confirmed zero horizontal overflow and strict element containment across Login, Exam, Result, and Security Overlay screens.
 
 ---
@@ -304,6 +304,7 @@ Headless Microsoft Edge automation ([`scripts/real_browser_test.py`](file:///C:/
 | **Test 9: Absence of Discard Button** | Confirmed zero candidate-facing discard attempt buttons in DOM | **PASS** |
 | **Test 10: Anti-Cheat Focus-Loss, PIN Authorization & Responsive Overlay** | Focus-loss lock triggered, mobile 360/390 layout verified without overflow, incorrect PIN rejected, reload restored lock directly, valid PIN unlocked, submission-modal bypass prevented, audit history preserved across reload/resume, sequential Candidate B attempt started with zero violations, Candidate C expired reload auto-submission with preserved violations and failed PINs without PIN prompt, Candidate D fullscreen exit, PIN unlock, and graceful rejection handling without lock loops, Statement of Result security audit verification, active lock cleared | **PASS** |
 | **Test 11: Supervisor Startup Portal Access Gate** | Portal locked on initial load concealing registration and offline download, bad PIN rejected, `start-btn` bypass blocked cleanly, valid PIN reveals controls, reloads/refreshes and post-exam resets re-lock automatically | **PASS** |
+| **Test 12: Shared Paper 5 (Diction / Oral English)** | Dynamic `20 Qs / 15 Minutes` config, weighted draw from 25-item bank, `15:00` countdown, zero answer leaks, and `SHARED_DICTION` cross-department lock enforced | **PASS** |
 
 ### Verified Mobile Screenshots (360px and 390px Viewports)
 ````carousel
@@ -332,16 +333,16 @@ Every validator and test runner in the codebase executes with zero failures:
 
 1. `node scripts/test_anti_cheat.js` -> **132 / 132 PASSED** (16 security areas including Section J Startup Portal Access Gate, PIN math, rollover, submission-modal bypass closure, zero leaks, reload history hydration, sequential reset, identity/paper mismatch protection, decoupled fullscreen re-entry & rejection handling without lock loops, and expired-session auto-submission preservation)
 2. `node scripts/test_curriculum_matcher.js` -> **18 / 18 PASSED** (Fail-closed matching & multi-week range support)
-3. `node scripts/validate_curriculum.js` -> **21 / 21 PASSED** (Curriculum structure & authoritative counts: 417 teachable, 220 excluded)
-4. `python scripts/validate_curriculum.py` -> **51 / 51 Schemes PASSED** (0 errors, 0 warnings across all subjects)
-5. `python scripts/validate_ss1_questions.py` -> **17 / 17 Subjects PASSED** (559 questions valid)
-6. `python scripts/validate_ss2_questions.py` -> **17 / 17 Subjects PASSED** (564 questions valid)
-7. `python scripts/validate_ss3_questions.py` -> **17 / 17 Subjects PASSED** (565 questions valid)
-8. `python scripts/curriculum_aligner.py` -> **1,688 / 1,688 Aligned (0 Misaligned)**
+3. `node scripts/validate_curriculum.js` -> **24 / 24 PASSED** (Curriculum structure & authoritative counts: 435 teachable, 220 excluded, Paper 4 & Paper 5 shared)
+4. `python scripts/validate_curriculum.py` -> **54 / 54 Schemes PASSED** (0 errors, 0 warnings across all subjects)
+5. `python scripts/validate_ss1_questions.py` -> **18 / 18 Subjects PASSED** (584 questions valid)
+6. `python scripts/validate_ss2_questions.py` -> **18 / 18 Subjects PASSED** (589 questions valid)
+7. `python scripts/validate_ss3_questions.py` -> **18 / 18 Subjects PASSED** (590 questions valid)
+8. `python scripts/curriculum_aligner.py` -> **1,763 / 1,763 Aligned (0 Misaligned)**
 9. `python scripts/audit_duplicates_and_distractors.py` -> **0 Duplicates (0 Exact, 0 Changed-Number, 0 Changed-Word)**
-10. `node scripts/verify_normalized_probability.js` -> **51 / 51 Subjects Monotonic (1,020,000 Questions Sampled, Exit Code 0)**
+10. `node scripts/verify_normalized_probability.js` -> **54 / 54 Subjects Monotonic (1,080,000 Questions Sampled, Exit Code 0)**
 11. `python scripts/verify_artifact_consistency.py` -> **ALL ARTIFACTS 100% SYNCHRONIZED & CONSISTENT**
-12. `python scripts/real_browser_test.py` -> **11 / 11 Browser Test Suites PASSED** (Genuine Edge CDP testing)
+12. `python scripts/real_browser_test.py` -> **12 / 12 Browser Test Suites PASSED** (Genuine Edge CDP testing)
 
 ---
 
