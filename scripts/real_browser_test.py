@@ -910,8 +910,9 @@ async def run_tests():
                     sec.questions.forEach(q => {
                         const studentChoice = session.answers ? session.answers[q.id] : null;
                         const masterQ = bankPool.find(item => item.id === q.id);
-                        const authenticKey = masterQ ? masterQ.correct_option : null;
-                        if (studentChoice && authenticKey && studentChoice === authenticKey) {
+                        const selectedText = (studentChoice && q.options && q.options[studentChoice]) ? String(q.options[studentChoice]).trim() : null;
+                        const authenticText = (masterQ && masterQ.options && masterQ.correct_option) ? String(masterQ.options[masterQ.correct_option]).trim() : null;
+                        if (selectedText && authenticText && selectedText === authenticText) {
                             secCorrect++;
                         }
                     });
@@ -1818,6 +1819,90 @@ async def run_tests():
         else:
             test_results.append(("Test 12: Shared Paper 5 (Diction / Oral English)", "FAIL", f"summary={p5_summary}, exam={p5_exam}, lock={p5_shared_lock}"))
             print("    -> FAIL: Paper 5 Diction verification failed.\n")
+
+        # ----------------------------------------------------------------------
+        # TEST 13: Per-Start Random Draw, Question Order & Option Shuffling + Grading
+        # ----------------------------------------------------------------------
+        print("[TEST 13] Testing Per-Start Random Selection, Shuffling & Option-Text Grading...")
+        run_orders = []
+        run_opt_sigs = []
+        for run_idx in range(2):
+            await client.evaluate("localStorage.clear(); location.reload();")
+            await asyncio.sleep(0.4)
+            await unlock_portal_gate()
+            await asyncio.sleep(0.2)
+            await client.evaluate("""
+                (() => {
+                    document.getElementById('student-name').value = 'TEST SHUFFLE USER';
+                    document.getElementById('reg-number').value = 'SHIS/SS1/088';
+                    document.getElementById('class-select').value = 'SS1';
+                    document.getElementById('class-select').dispatchEvent(new Event('change'));
+                    document.getElementById('department-select').value = 'ARTS';
+                    document.getElementById('department-select').dispatchEvent(new Event('change'));
+                    document.getElementById('paper-select').value = '5';
+                    document.getElementById('paper-select').dispatchEvent(new Event('change'));
+                    document.getElementById('start-btn').click();
+                })()
+            """)
+            await asyncio.sleep(0.4)
+            info = await client.evaluate("""
+                (() => {
+                    const sess = JSON.parse(localStorage.getItem('SHIS_CBT_ACTIVE_SESSION'));
+                    const qs = sess.examPaper.sections[0].questions;
+                    const ids = qs.map(q => q.id);
+                    const sig = qs.map(q => q.id + ':' + q.options.A + '|' + q.options.B).join(';');
+                    return { ids, sig };
+                })()
+            """)
+            run_orders.append(info['ids'])
+            run_opt_sigs.append(info['sig'])
+
+        # Answer first 5 questions with their authentic true answer text (even under shuffled letters) and submit
+        grade_check = await client.evaluate("""
+            (() => {
+                const sess = JSON.parse(localStorage.getItem('SHIS_CBT_ACTIVE_SESSION'));
+                const qs = sess.examPaper.sections[0].questions;
+                const masterPool = window.QUESTION_BANK_SS1['Diction (Oral English)'];
+                for (let i = 0; i < 5; i++) {
+                    const q = qs[i];
+                    const masterQ = masterPool.find(m => m.id === q.id);
+                    const trueText = masterQ.options[masterQ.correct_option].trim();
+                    const matchedLetter = ['A','B','C','D'].find(l => q.options[l].trim() === trueText);
+                    sess.answers[q.id] = matchedLetter;
+                }
+                localStorage.setItem('SHIS_CBT_ACTIVE_SESSION', JSON.stringify(sess));
+                return true;
+            })()
+        """)
+        await client.evaluate("location.reload();")
+        for _ in range(50):
+            ready_res = await client.evaluate("Boolean(document.getElementById('resume-confirm-btn') && !document.getElementById('resume-modal-overlay')?.classList.contains('hidden'))")
+            if ready_res:
+                break
+            await asyncio.sleep(0.1)
+        # Resume interrupted attempt and submit via UI
+        await client.evaluate("document.getElementById('resume-confirm-btn').click();")
+        await asyncio.sleep(0.3)
+        await client.evaluate("document.getElementById('submit-exam-btn').click(); document.getElementById('modal-confirm-btn').click();")
+        await asyncio.sleep(0.4)
+        shuffled_score = await client.evaluate("""
+            (() => ({
+                resultVisible: !document.getElementById('result-screen').classList.contains('hidden'),
+                overallText: document.getElementById('overall-score-box').innerText
+            }))()
+        """)
+        diff_orders = (run_orders[0] != run_orders[1])
+        diff_opts = (run_opt_sigs[0] != run_opt_sigs[1])
+        exact_5_score = ('5 / 20' in shuffled_score['overallText'])
+        print(f"    - Distinct start orders: {diff_orders} | Distinct option placements: {diff_opts}")
+        print(f"    - Graded result after 5 shuffled true answers: {'5 / 20' if exact_5_score else shuffled_score['overallText']}")
+
+        if diff_orders and diff_opts and shuffled_score['resultVisible'] and exact_5_score:
+            test_results.append(("Test 13: Per-Start Random Draw & Option Shuffling", "PASS", "Each exam start draws random weighted questions, shuffles question order & A-D options, and grades shuffled answers accurately (5/20)"))
+            print("    -> PASS: Random per-start selection, question/option shuffling, and grading verified.\n")
+        else:
+            test_results.append(("Test 13: Per-Start Random Draw & Option Shuffling", "FAIL", f"diff_orders={diff_orders}, diff_opts={diff_opts}, score={shuffled_score}"))
+            print("    -> FAIL: Per-start random shuffle verification failed.\n")
 
         # ----------------------------------------------------------------------
         # FINAL REPORT GENERATION & SCREENSHOT SYNC

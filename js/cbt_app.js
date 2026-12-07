@@ -411,13 +411,15 @@
     // Load and prepare paper
     try {
       const questionBank = getBankForClass(studentClass);
+      const attemptSeed = `${regNumber}_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
       const rawPaper = window.CBT_QUESTION_SELECTOR.selectPaperQuestions({
         department,
         paperNumber,
         class: studentClass,
-        seed: regNumber,
+        seed: attemptSeed,
         questionBank,
-        shuffleOptions: false
+        shuffleQuestions: true,
+        shuffleOptions: true
       });
 
       // Security Encapsulation:
@@ -451,7 +453,7 @@
         paper: Object.assign({}, rawPaper.paper, { totalQuestions, durationMinutes }),
         department,
         studentClass,
-        seedUsed: regNumber,
+        seedUsed: attemptSeed,
         sections: sanitizedSections,
         totalQuestions
       };
@@ -1127,11 +1129,16 @@
 
       sec.questions.forEach(q => {
         const studentChoice = state.answers[q.id];
-        // Look up true correct_option from the master class bank
+        // Look up true answer text from the master class bank (supports shuffled option letters)
         const masterQ = bankSubjectPool.find(item => item.id === q.id);
-        const authenticKey = masterQ ? masterQ.correct_option : null;
+        const selectedText = (studentChoice && q.options && q.options[studentChoice])
+          ? String(q.options[studentChoice]).trim()
+          : null;
+        const authenticText = (masterQ && masterQ.options && masterQ.correct_option && masterQ.options[masterQ.correct_option])
+          ? String(masterQ.options[masterQ.correct_option]).trim()
+          : null;
 
-        if (studentChoice && authenticKey && studentChoice === authenticKey) {
+        if (selectedText && authenticText && selectedText === authenticText) {
           secCorrect++;
         }
       });

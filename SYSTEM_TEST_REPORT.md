@@ -2,7 +2,7 @@
 ## Offline Computer-Based Testing System (`cbt_questions_v2`)
 
 > **Application Status:** PRODUCTION-READY, CURRICULUM-ALIGNED, FAIL-CLOSED & ANTI-CHEAT ENFORCED  
-> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.90 MB / 1,996,561 bytes)  
+> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.91 MB / 1,997,589 bytes)  
 > **Target Environment:** Microsoft Edge & Google Chrome (Offline, Zero-Dependency)  
 > **Target School:** Standard Height International School  
 > **Curriculum Standard:** NERDC Nigerian Senior Secondary Curriculum (First Term)  
@@ -61,11 +61,11 @@ This report provides the authoritative, current verification record for the `cbt
    - Unit test suite ([`scripts/test_anti_cheat.js`](file:///C:/Users/joema/cbt_questions_v2/scripts/test_anti_cheat.js)): **132 / 132 Assertions Passed (100%)** across PIN math, state gating, modal bypass closure, storage sanitization, reload audit hydration, sequential resets, identity/paper mismatch isolation, behavioral fullscreen re-entry, expired session auto-submission, and Startup Portal Gate isolation.
 
 6. **Standalone Offline Bundle Compilation (`offline_cbt.html`):**
-   - Single zero-dependency executable file (1.90 MB / 1,996,561 bytes).
-   - Verified that `offline_cbt.html` inlines the complete fail-closed selector (`matchCurriculumRecord`, `isQuestionEligible`, `filterEligibleQuestions`, `CBT_CURRICULUM_MATCHER`), updated native anti-cheat engine (`CBT_ANTI_CHEAT`), Startup Portal Gate (`portal-gate-screen`), shared Paper 5 Diction (`SHARED_DICTION`), repaired master banks, and the start page offline download section.
+   - Single zero-dependency executable file (1.91 MB / 1,997,589 bytes).
+   - Verified that `offline_cbt.html` inlines the complete fail-closed selector (`matchCurriculumRecord`, `isQuestionEligible`, `filterEligibleQuestions`, `CBT_CURRICULUM_MATCHER`), per-start random draw + question/option shuffling (`shuffleQuestions`, `shuffleOptions`) with text-matched grading, updated native anti-cheat engine (`CBT_ANTI_CHEAT`), Startup Portal Gate (`portal-gate-screen`), shared Paper 5 Diction (`SHARED_DICTION`), repaired master banks, and the start page offline download section.
 
 7. **Real Browser CDP Testing (Microsoft Edge):**
-   - Genuine headless Microsoft Edge test suite ([`scripts/real_browser_test.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/real_browser_test.py)): **All 12 Test Suites Passed**.
+   - Genuine headless Microsoft Edge test suite ([`scripts/real_browser_test.py`](file:///C:/Users/joema/cbt_questions_v2/scripts/real_browser_test.py)): **All 13 Test Suites Passed**.
    - Bounding-box verification across 360px and 390px mobile viewports confirmed zero horizontal overflow and strict element containment across Login, Exam, Result, and Security Overlay screens.
 
 ---
@@ -305,6 +305,7 @@ Headless Microsoft Edge automation ([`scripts/real_browser_test.py`](file:///C:/
 | **Test 10: Anti-Cheat Focus-Loss, PIN Authorization & Responsive Overlay** | Focus-loss lock triggered, mobile 360/390 layout verified without overflow, incorrect PIN rejected, reload restored lock directly, valid PIN unlocked, submission-modal bypass prevented, audit history preserved across reload/resume, sequential Candidate B attempt started with zero violations, Candidate C expired reload auto-submission with preserved violations and failed PINs without PIN prompt, Candidate D fullscreen exit, PIN unlock, and graceful rejection handling without lock loops, Statement of Result security audit verification, active lock cleared | **PASS** |
 | **Test 11: Supervisor Startup Portal Access Gate** | Portal locked on initial load concealing registration and offline download, bad PIN rejected, `start-btn` bypass blocked cleanly, valid PIN reveals controls, reloads/refreshes and post-exam resets re-lock automatically | **PASS** |
 | **Test 12: Shared Paper 5 (Diction / Oral English)** | Dynamic `20 Qs / 15 Minutes` config, weighted draw from 25-item bank, `15:00` countdown, zero answer leaks, and `SHARED_DICTION` cross-department lock enforced | **PASS** |
+| **Test 13: Per-Start Random Draw & Option Shuffling** | Each exam start picks random weighted questions, shuffles question presentation order & `A–D` option letters, and grades shuffled answers accurately (`5 / 20`) | **PASS** |
 
 ### Verified Mobile Screenshots (360px and 390px Viewports)
 ````carousel
@@ -342,7 +343,7 @@ Every validator and test runner in the codebase executes with zero failures:
 9. `python scripts/audit_duplicates_and_distractors.py` -> **0 Duplicates (0 Exact, 0 Changed-Number, 0 Changed-Word)**
 10. `node scripts/verify_normalized_probability.js` -> **54 / 54 Subjects Monotonic (1,080,000 Questions Sampled, Exit Code 0)**
 11. `python scripts/verify_artifact_consistency.py` -> **ALL ARTIFACTS 100% SYNCHRONIZED & CONSISTENT**
-12. `python scripts/real_browser_test.py` -> **12 / 12 Browser Test Suites PASSED** (Genuine Edge CDP testing)
+12. `python scripts/real_browser_test.py` -> **13 / 13 Browser Test Suites PASSED** (Genuine Edge CDP testing)
 
 ---
 

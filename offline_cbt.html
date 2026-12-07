@@ -46484,6 +46484,7 @@ window.QUESTION_BANK_SS3 = {
       class: studentClass,
       seed = 'SHIS/DEFAULT/001',
       questionBank = (studentClass === 'SS3' ? (global.QUESTION_BANK_SS3 || {}) : (studentClass === 'SS2' ? (global.QUESTION_BANK_SS2 || {}) : (global.QUESTION_BANK_SS1 || {}))),
+      shuffleQuestions = false,
       shuffleOptions = false
     } = options;
 
@@ -46520,10 +46521,22 @@ window.QUESTION_BANK_SS3 = {
       // Select exactly 20 questions using weighted random sampling
       const selected = selectSubjectQuestions(subjectPool, seed, studentClass, paperGroup, subjectName);
 
+      // Shuffle selected question presentation order (Fisher-Yates) if enabled
+      const orderedSelection = selected.slice();
+      if (shuffleQuestions) {
+        const qOrderPRNG = createPRNG(`QORDER_${seed}_${subjectName}`);
+        for (let i = orderedSelection.length - 1; i > 0; i--) {
+          const j = Math.floor(qOrderPRNG() * (i + 1));
+          const tmp = orderedSelection[i];
+          orderedSelection[i] = orderedSelection[j];
+          orderedSelection[j] = tmp;
+        }
+      }
+
       // PRNG for option shuffling if enabled
       const optPRNG = createPRNG(`OPT_${seed}_${subjectName}`);
 
-      const processedQuestions = selected.map(q => {
+      const processedQuestions = orderedSelection.map(q => {
         overallIndex++;
         const itemCopy = JSON.parse(JSON.stringify(q));
         itemCopy.overallIndex = overallIndex;
@@ -47797,13 +47810,15 @@ window.QUESTION_BANK_SS3 = {
     // Load and prepare paper
     try {
       const questionBank = getBankForClass(studentClass);
+      const attemptSeed = `${regNumber}_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
       const rawPaper = window.CBT_QUESTION_SELECTOR.selectPaperQuestions({
         department,
         paperNumber,
         class: studentClass,
-        seed: regNumber,
+        seed: attemptSeed,
         questionBank,
-        shuffleOptions: false
+        shuffleQuestions: true,
+        shuffleOptions: true
       });
 
       // Security Encapsulation:
@@ -47837,7 +47852,7 @@ window.QUESTION_BANK_SS3 = {
         paper: Object.assign({}, rawPaper.paper, { totalQuestions, durationMinutes }),
         department,
         studentClass,
-        seedUsed: regNumber,
+        seedUsed: attemptSeed,
         sections: sanitizedSections,
         totalQuestions
       };
@@ -48513,11 +48528,16 @@ window.QUESTION_BANK_SS3 = {
 
       sec.questions.forEach(q => {
         const studentChoice = state.answers[q.id];
-        // Look up true correct_option from the master class bank
+        // Look up true answer text from the master class bank (supports shuffled option letters)
         const masterQ = bankSubjectPool.find(item => item.id === q.id);
-        const authenticKey = masterQ ? masterQ.correct_option : null;
+        const selectedText = (studentChoice && q.options && q.options[studentChoice])
+          ? String(q.options[studentChoice]).trim()
+          : null;
+        const authenticText = (masterQ && masterQ.options && masterQ.correct_option && masterQ.options[masterQ.correct_option])
+          ? String(masterQ.options[masterQ.correct_option]).trim()
+          : null;
 
-        if (studentChoice && authenticKey && studentChoice === authenticKey) {
+        if (selectedText && authenticText && selectedText === authenticText) {
           secCorrect++;
         }
       });

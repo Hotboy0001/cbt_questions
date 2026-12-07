@@ -175,8 +175,8 @@ def verify_all():
     if browser_data.get("overall_status") != "ALL_TESTS_PASSED":
         errors.append(f"real_browser_test_report.json overall_status is {browser_data.get('overall_status')}")
     tests_list = browser_data.get("tests", [])
-    if len(tests_list) != 12:
-        errors.append(f"real_browser_test_report.json has {len(tests_list)} tests, expected 12")
+    if len(tests_list) != 13:
+        errors.append(f"real_browser_test_report.json has {len(tests_list)} tests, expected 13")
     for t in tests_list:
         if t[1] != "PASS":
             errors.append(f"Browser test failure in {t[0]}: {t[2]}")

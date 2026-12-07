@@ -296,6 +296,7 @@
       class: studentClass,
       seed = 'SHIS/DEFAULT/001',
       questionBank = (studentClass === 'SS3' ? (global.QUESTION_BANK_SS3 || {}) : (studentClass === 'SS2' ? (global.QUESTION_BANK_SS2 || {}) : (global.QUESTION_BANK_SS1 || {}))),
+      shuffleQuestions = false,
       shuffleOptions = false
     } = options;
 
@@ -332,10 +333,22 @@
       // Select exactly 20 questions using weighted random sampling
       const selected = selectSubjectQuestions(subjectPool, seed, studentClass, paperGroup, subjectName);
 
+      // Shuffle selected question presentation order (Fisher-Yates) if enabled
+      const orderedSelection = selected.slice();
+      if (shuffleQuestions) {
+        const qOrderPRNG = createPRNG(`QORDER_${seed}_${subjectName}`);
+        for (let i = orderedSelection.length - 1; i > 0; i--) {
+          const j = Math.floor(qOrderPRNG() * (i + 1));
+          const tmp = orderedSelection[i];
+          orderedSelection[i] = orderedSelection[j];
+          orderedSelection[j] = tmp;
+        }
+      }
+
       // PRNG for option shuffling if enabled
       const optPRNG = createPRNG(`OPT_${seed}_${subjectName}`);
 
-      const processedQuestions = selected.map(q => {
+      const processedQuestions = orderedSelection.map(q => {
         overallIndex++;
         const itemCopy = JSON.parse(JSON.stringify(q));
         itemCopy.overallIndex = overallIndex;

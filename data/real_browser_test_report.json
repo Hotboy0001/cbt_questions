@@ -1,7 +1,7 @@
 {
   "browser": "Microsoft Edge (Headless CDP)",
   "app_target": "offline_cbt.html",
-  "timestamp": "2026-12-07T06:30:10Z",
+  "timestamp": "2026-12-07T08:36:10Z",
   "overall_status": "ALL_TESTS_PASSED",
   "tests": [
     [
@@ -63,6 +63,11 @@
       "Test 12: Shared Paper 5 (Diction / Oral English)",
       "PASS",
       "20 Qs weighted from 25-item bank, 15:00 timer, zero leaks, SHARED_DICTION cross-dept lock enforced"
+    ],
+    [
+      "Test 13: Per-Start Random Draw & Option Shuffling",
+      "PASS",
+      "Each exam start draws random weighted questions, shuffles question order & A-D options, and grades shuffled answers accurately (5/20)"
     ]
   ]
 }

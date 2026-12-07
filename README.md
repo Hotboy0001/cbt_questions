@@ -166,7 +166,7 @@ Administrators can recompile the single-file bundle at any time after making cha
 python scripts/build_offline_bundle.py
 ```
 
-The resulting `offline_cbt.html` file (1.90 MB) is completely self-contained and ready for offline distribution.
+The resulting `offline_cbt.html` file (1.91 MB) is completely self-contained and ready for offline distribution.
 
 ---
 
@@ -204,7 +204,7 @@ node scripts/verify_normalized_probability.js
 # Standalone Bundle & Artifact Consistency Audit
 python scripts/verify_artifact_consistency.py
 
-# Real Microsoft Edge Browser Automation Suite (CDP) - 12 Tests (incl. Portal Gate & Paper 5 Diction)
+# Real Microsoft Edge Browser Automation Suite (CDP) - 13 Tests (incl. Portal Gate, Paper 5 Diction & Random Shuffling)
 # Tests responsive layout across 1440px, 768px, 390px, 360px (zero overflow),
 # interactive exam flow, absolute deadline auto-submit, anti-cheat overlay, and retake locks.
 python scripts/real_browser_test.py
