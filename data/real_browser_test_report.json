@@ -1,7 +1,7 @@
 {
   "browser": "Microsoft Edge (Headless CDP)",
   "app_target": "offline_cbt.html",
-  "timestamp": "2026-12-07T08:36:10Z",
+  "timestamp": "2026-12-08T10:50:24Z",
   "overall_status": "ALL_TESTS_PASSED",
   "tests": [
     [

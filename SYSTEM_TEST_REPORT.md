@@ -2,7 +2,7 @@
 ## Offline Computer-Based Testing System (`cbt_questions_v2`)
 
 > **Application Status:** PRODUCTION-READY, CURRICULUM-ALIGNED, FAIL-CLOSED & ANTI-CHEAT ENFORCED  
-> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.91 MB / 1,997,589 bytes)  
+> **Standalone Executable:** [`offline_cbt.html`](file:///C:/Users/joema/cbt_questions_v2/offline_cbt.html) (1.91 MB / 1,997,642 bytes)  
 > **Target Environment:** Microsoft Edge & Google Chrome (Offline, Zero-Dependency)  
 > **Target School:** Standard Height International School  
 > **Curriculum Standard:** NERDC Nigerian Senior Secondary Curriculum (First Term)  
@@ -61,7 +61,7 @@ This report provides the authoritative, current verification record for the `cbt
    - Unit test suite ([`scripts/test_anti_cheat.js`](file:///C:/Users/joema/cbt_questions_v2/scripts/test_anti_cheat.js)): **132 / 132 Assertions Passed (100%)** across PIN math, state gating, modal bypass closure, storage sanitization, reload audit hydration, sequential resets, identity/paper mismatch isolation, behavioral fullscreen re-entry, expired session auto-submission, and Startup Portal Gate isolation.
 
 6. **Standalone Offline Bundle Compilation (`offline_cbt.html`):**
-   - Single zero-dependency executable file (1.91 MB / 1,997,589 bytes).
+   - Single zero-dependency executable file (1.91 MB / 1,997,642 bytes).
    - Verified that `offline_cbt.html` inlines the complete fail-closed selector (`matchCurriculumRecord`, `isQuestionEligible`, `filterEligibleQuestions`, `CBT_CURRICULUM_MATCHER`), per-start random draw + question/option shuffling (`shuffleQuestions`, `shuffleOptions`) with text-matched grading, updated native anti-cheat engine (`CBT_ANTI_CHEAT`), Startup Portal Gate (`portal-gate-screen`), shared Paper 5 Diction (`SHARED_DICTION`), repaired master banks, and the start page offline download section.
 
 7. **Real Browser CDP Testing (Microsoft Edge):**

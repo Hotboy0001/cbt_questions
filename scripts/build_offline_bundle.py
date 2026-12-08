@@ -23,7 +23,7 @@ def build_bundle():
 
     # Replace <link rel="stylesheet" href="css/style.css"> with inlined <style>
     style_tag = f"<style>\n{css}\n</style>"
-    html = re.sub(r'<link\s+rel=["\']stylesheet["\']\s+href=["\']css/style\.css["\']\s*>', lambda m: style_tag, html)
+    html = re.sub(r'<link\s+rel=["\']stylesheet["\']\s+href=["\']css/style\.css(?:\?[^"\']*)?["\']\s*>', lambda m: style_tag, html)
 
     # List of JS files in execution order
     js_files = [

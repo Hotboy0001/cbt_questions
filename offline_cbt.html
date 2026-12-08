@@ -47605,7 +47605,7 @@ window.QUESTION_BANK_SS3 = {
     papers.forEach(p => {
       const opt = document.createElement('option');
       opt.value = p.paperNumber;
-      const duration = p.subjects.length === 3 ? 45 : 30;
+      const duration = p.subjects.length === 3 ? 45 : (p.subjects.length === 2 ? 30 : p.subjects.length * 15);
       const totalQ = p.subjects.length * 20;
       opt.textContent = `${p.title} (${totalQ} Qs • ${duration} mins)`;
       el.paperSelect.appendChild(opt);

@@ -1741,20 +1741,31 @@ async def run_tests():
 
         p5_summary = await client.evaluate("""
             (() => {
-                document.getElementById('student-name').value = 'ZAINAB ADAMU';
-                document.getElementById('reg-number').value = 'SHIS/SS2/077';
+                const classesCheck = ['SS1', 'SS2', 'SS3'].every(cls => {
+                    document.getElementById('class-select').value = cls;
+                    document.getElementById('class-select').dispatchEvent(new Event('change'));
+                    document.getElementById('department-select').value = 'ARTS';
+                    document.getElementById('department-select').dispatchEvent(new Event('change'));
+                    const p5Opt = Array.from(document.getElementById('paper-select').options).find(o => o.value === '5');
+                    return p5Opt && p5Opt.textContent.includes('15 mins') && p5Opt.textContent.includes('Diction');
+                });
                 document.getElementById('class-select').value = 'SS2';
                 document.getElementById('class-select').dispatchEvent(new Event('change'));
                 document.getElementById('department-select').value = 'ARTS';
                 document.getElementById('department-select').dispatchEvent(new Event('change'));
                 document.getElementById('paper-select').value = '5';
                 document.getElementById('paper-select').dispatchEvent(new Event('change'));
+                const dlBtn = document.getElementById('download-offline-btn');
+                const dlRect = dlBtn ? dlBtn.getBoundingClientRect() : null;
                 return {
+                    classesCheck,
+                    dlVisible: Boolean(dlRect && dlRect.width > 0 && dlRect.height > 0),
                     desc: document.getElementById('paper-description').innerText,
                     startDisabled: document.getElementById('start-btn').disabled
                 };
             })()
         """)
+        await client.evaluate("document.getElementById('student-name').value = 'ZAINAB ADAMU'; document.getElementById('reg-number').value = 'SHIS/SS2/077';")
         await asyncio.sleep(0.2)
         await client.evaluate("document.getElementById('start-btn').click();")
         await asyncio.sleep(0.4)
@@ -1802,6 +1813,8 @@ async def run_tests():
         print(f"    - Cross-dept Science Paper 5 Lock -> Start disabled: {p5_shared_lock['startDisabled']}, Lock visible: {p5_shared_lock['lockVisible']}")
 
         test12_pass = (
+            p5_summary.get('classesCheck') and
+            p5_summary.get('dlVisible') and
             ('Diction (Oral English)' in p5_summary['desc']) and
             ('15 Minutes' in p5_summary['desc']) and
             (not p5_summary['startDisabled']) and
